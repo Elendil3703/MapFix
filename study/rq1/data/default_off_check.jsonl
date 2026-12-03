@@ -1,0 +1,117 @@
+{"server": "docker:ghcr.io/github/github-mcp-server", "repo": "beardofedu/github-copilot-example-files", "status": "off", "reason": "no --toolsets; list_workflow_runs merged into actions_list"}
+{"server": "npm:task-master-ai", "repo": "abhaskumarrr/SmartMarketOOPS", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "accolver/dead-mans-switch", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "addehd/valle-sagrado", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "ahmed-sufi7/Project-GeoFence", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "ArringtonC/trading-helper-bot", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "aryan2090/WADL_V2", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "aurintex/pai-os", "status": "off", "reason": "TASK_MASTER_TOOLS=None/standard does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "bboute/rbihf-development", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "BiscuitNick/jarvis", "status": "off", "reason": "TASK_MASTER_TOOLS=core does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "Cordycepsers/proposal_master", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "cyx-darren/freshdesk-kb-mcp-v1.2", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "damien-schneider/claude-code-desktop", "status": "enabled", "reason": "TASK_MASTER_TOOLS=all"}
+{"server": "npm:task-master-ai", "repo": "danilomartinelli/usecapsule-api-gateway", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "dbawebdesign/lailms", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "dishank19/leadgen-agent", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "dutradotdev/mcp-portal-transparencia", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "e2sway/shira-video-refactor", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "EGAdams/planner", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "ekaprasasti/oop-animal-kingdom", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "future3OOO/room4render", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "gaoxt/zhouwenwang", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "gar6920/3D-AI-GAME", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "GCUGrayArea/delicious-lotus", "status": "off", "reason": "TASK_MASTER_TOOLS=core does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "HaoZhangSid/factory", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "hjsteven96/yotube-caption", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "hyminix/Ojyx-Mobile", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "jairodriguez/PostCrafter", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "jeonggyohoon/invoice-web", "status": "off", "reason": "TASK_MASTER_TOOLS=core does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "Juganof/gantt-chart-app", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "Jul352mf/MyCLI", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "Jzineldin/Tale-Forge-Reborn-v2", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "kavindaking/medmind", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "kaytee319/my-naksh", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "khulnasoft-bot/claude-task", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "kl-homecheck/vue-canvas-highlighter", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "ljluestc/go-microservice", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "mamba-mental/mirg-multi-ide-rules-generator", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "markosandalj/digidex", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "MatthewHA233/CSI300_Compare", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "MementoRC/hb-candles-feed", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "miladyboy/wingman", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "nmarchand73/ad_generator", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "oofangoo/personal-finance-planner", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "p3LZ3r/kontist-eur-report-generator", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "PeresvetS/prompter", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "PowerAppsDarren/luxury-watch-trader", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "przbadu/aura", "status": "off", "reason": "TASK_MASTER_TOOLS=core does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "quentinjeon/hunminai", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "Ragnarok99/yttomp3", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "Rahat-ch/SalatSync", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "rastamansp/taskmaster-ai", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "rept0rix/kosmoi", "status": "off", "reason": "TASK_MASTER_TOOLS=core does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "ridwanv/ApplicationPortfolio", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "Santos-Enoque/magents", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "SEISMIC-GROUP/multi-agent-orchestrator", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "sensiblefolk/clone_is_sample", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "serendipity1004/realtime-fc", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "snarktank/code-editing-agent", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "Some19ice/ngdi-metadata-portal", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "stephane-segning/yoopta-tests", "status": "off", "reason": "TASK_MASTER_TOOLS=core does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "Stonelukas/nextjs-pack-list", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "successbank/ultrav", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "sudat/excel-matching", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "SukbeomH/bok-economic-analyst", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "talchaimdamri/COD_V01", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "team-telnyx/Competitor-Monitor", "status": "off", "reason": "TASK_MASTER_TOOLS=core does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "Tiberriver256/azdo-process-export", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "Tronkss27/here-re-go", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "urnlabs-ai/urnlabs", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "VENTURE-AI-LABS/sports-predictor-ai", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "vibehat/claude-task-manager", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "voca9204/db2", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "websitetalkingheadsvideo/VbN", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "wilson323/llmchat", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "wjparker-js/snotify-cursor", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "wysRocket/dao-copilot", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:task-master-ai", "repo": "yann-pourcenoux/SmoothMyStrategy", "status": "off", "reason": "TASK_MASTER_TOOLS=None does not load these tools"}
+{"server": "npm:nx-mcp", "repo": "adyba/ai-adventure", "status": "enabled", "reason": "nx.json at repo root (Nx workspace)"}
+{"server": "npm:nx-mcp", "repo": "ag-ui-protocol/ag-ui", "status": "enabled", "reason": "nx.json at repo root (Nx workspace)"}
+{"server": "npm:nx-mcp", "repo": "alvarofrancogs/IPTV", "status": "enabled", "reason": "nx.json at repo root (Nx workspace)"}
+{"server": "npm:nx-mcp", "repo": "andre-goldmann/jdg.digital", "status": "unknown", "reason": "no nx.json at repo root"}
+{"server": "npm:nx-mcp", "repo": "bailejl/Product-Outcomes", "status": "enabled", "reason": "nx.json at repo root (Nx workspace)"}
+{"server": "npm:nx-mcp", "repo": "braxtondiggs/Blastoise", "status": "enabled", "reason": "nx.json at repo root (Nx workspace)"}
+{"server": "npm:nx-mcp", "repo": "chinhanxt/NaN-EcoNet", "status": "unknown", "reason": "no nx.json at repo root"}
+{"server": "npm:nx-mcp", "repo": "Decentral-America/DecentralChain", "status": "enabled", "reason": "nx.json at repo root (Nx workspace)"}
+{"server": "npm:nx-mcp", "repo": "DeveloperAcademy-POSTECH/2025-C6-M4-DanDan-BE", "status": "enabled", "reason": "nx.json at repo root (Nx workspace)"}
+{"server": "npm:nx-mcp", "repo": "dopsonbr/reactive-test", "status": "enabled", "reason": "nx.json at repo root (Nx workspace)"}
+{"server": "npm:nx-mcp", "repo": "Evanion/libraries", "status": "enabled", "reason": "nx.json at repo root (Nx workspace)"}
+{"server": "npm:nx-mcp", "repo": "luzumi/raeuberbude", "status": "unknown", "reason": "no nx.json at repo root"}
+{"server": "npm:nx-mcp", "repo": "morganabel/daily-workout", "status": "enabled", "reason": "nx.json at repo root (Nx workspace)"}
+{"server": "npm:nx-mcp", "repo": "muhammad1992/km-nx", "status": "enabled", "reason": "nx.json at repo root (Nx workspace)"}
+{"server": "npm:nx-mcp", "repo": "nartc/agent-code-reviewer", "status": "enabled", "reason": "nx.json at repo root (Nx workspace)"}
+{"server": "npm:nx-mcp", "repo": "philiplehmann/container", "status": "enabled", "reason": "nx.json at repo root (Nx workspace)"}
+{"server": "npm:nx-mcp", "repo": "raymondboles-2O/monorepo-gha", "status": "unknown", "reason": "no nx.json at repo root"}
+{"server": "npm:nx-mcp", "repo": "Snapwave333/carbon_cast", "status": "enabled", "reason": "nx.json at repo root (Nx workspace)"}
+{"server": "npm:nx-mcp", "repo": "timer24/giorgi-vakhtangishvili-tbc-it-academy", "status": "unknown", "reason": "no nx.json at repo root"}
+{"server": "npm:nx-mcp", "repo": "tundraray/rwa", "status": "enabled", "reason": "nx.json at repo root (Nx workspace)"}
+{"server": "npm:nx-mcp", "repo": "unboxedjs/portfolio2025", "status": "enabled", "reason": "nx.json at repo root (Nx workspace)"}
+{"server": "npm:nx-mcp", "repo": "Unicorn/Radium", "status": "enabled", "reason": "nx.json at repo root (Nx workspace)"}
+{"server": "npm:nx-mcp", "repo": "ValentinGanchevA1/randomvp", "status": "unknown", "reason": "no nx.json at repo root"}
+{"server": "npm:nx-mcp", "repo": "WolfSoko/wol-sok-mono", "status": "enabled", "reason": "nx.json at repo root (Nx workspace)"}
+{"server": "npm:nx-mcp", "repo": "Woriworiwa/layout", "status": "enabled", "reason": "nx.json at repo root (Nx workspace)"}
+{"server": "npm:nx-mcp", "repo": "xpert-ai/xpert-plugins", "status": "unknown", "reason": "no nx.json at repo root"}
+{"server": "npm:nx-mcp", "repo": "yupokevinlin/my-website", "status": "enabled", "reason": "nx.json at repo root (Nx workspace)"}
+{"server": "npm:nx-mcp", "repo": "Yusufkotavom/AiToEarn", "status": "unknown", "reason": "no nx.json at repo root"}
+{"server": "npm:@claude-flow/cli", "repo": "kingkillery/ruflo-codex", "status": "unknown", "reason": "browser tools need agent-browser on the user's machine"}
+{"server": "npm:@claude-flow/cli", "repo": "navigotechsolutions-labs/claude-agent-skills-hub", "status": "unknown", "reason": "browser tools need agent-browser on the user's machine"}
+{"server": "npm:@claude-flow/cli", "repo": "ziyabicilecommerce-hub/ai-cash-machine", "status": "unknown", "reason": "browser tools need agent-browser on the user's machine"}
+{"server": "npm:firebase-tools", "repo": "hudibaba0001/mobile-app", "status": "enabled", "reason": "app depends on Crashlytics (auto-enabled)"}
+{"server": "npm:firebase-tools", "repo": "liviulica/apps-tooling", "status": "enabled", "reason": "--only crashlytics"}
+{"server": "npm:firebase-tools", "repo": "nharan/SafeChain-Android", "status": "enabled", "reason": "app depends on Crashlytics (auto-enabled)"}
+{"server": "npm:xcodebuildmcp", "repo": "Alex-Painter/pyomlete", "status": "off", "reason": "no enabled-workflows setting"}
+{"server": "npm:xcodebuildmcp", "repo": "trentmcnitt/opentask", "status": "off", "reason": "no enabled-workflows setting"}
+{"server": "npm:mongodb-mcp-server", "repo": "CellixJs/cellixjs", "status": "off", "reason": "no Atlas API credentials"}
+{"server": "npm:mongodb-mcp-server", "repo": "iusztinpaul/building-agentic-systems", "status": "enabled", "reason": "Atlas API credentials set"}
+{"server": "npm:mongodb-mcp-server", "repo": "simnova/agent-courses-grok-build-gidich", "status": "off", "reason": "no Atlas API credentials"}

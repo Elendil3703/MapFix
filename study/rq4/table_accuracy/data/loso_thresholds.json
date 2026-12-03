@@ -1,0 +1,2446 @@
+{
+ "full": {
+  "docker:ghcr.io/github/github-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "docker:hashicorp/terraform-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "git:https://github.com/oraios/serena": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@21st-dev/magic": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@angular/cli": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@azure-devops/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@azure/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@browsermcp/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@claude-flow/cli": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@magicuidesign/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@mastra/mcp-docs-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@modelcontextprotocol/server-puppeteer": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@notionhq/notion-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@playwright/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@shopify/dev-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@supabase/mcp-server-supabase": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@upstash/context7-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:chrome-devtools-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:exa-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:figma-developer-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:firebase-tools": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:firecrawl-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:mongodb-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:next-devtools-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:nx-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:playwright": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:task-master-ai": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:tavily-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:xcodebuildmcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "pypi:blender-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "pypi:mcp-server-git": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  }
+ },
+ "description_only": {
+  "docker:ghcr.io/github/github-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "docker:hashicorp/terraform-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "git:https://github.com/oraios/serena": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:@21st-dev/magic": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:@angular/cli": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:@azure-devops/mcp": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:@azure/mcp": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:@browsermcp/mcp": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:@claude-flow/cli": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:@magicuidesign/mcp": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:@mastra/mcp-docs-server": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:@modelcontextprotocol/server-puppeteer": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:@notionhq/notion-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:@playwright/mcp": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:@shopify/dev-mcp": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:@supabase/mcp-server-supabase": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:@upstash/context7-mcp": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:chrome-devtools-mcp": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:exa-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:figma-developer-mcp": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:firebase-tools": {
+   "tau": 0.78,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:firecrawl-mcp": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:mongodb-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:next-devtools-mcp": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:nx-mcp": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:playwright": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:task-master-ai": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.88,
+   "tau_rep": 0.5
+  },
+  "npm:tavily-mcp": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "npm:xcodebuildmcp": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "pypi:blender-mcp": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  },
+  "pypi:mcp-server-git": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 0.5
+  }
+ },
+ "single_target": {
+  "docker:ghcr.io/github/github-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.88,
+   "tau_rep": 9.0
+  },
+  "docker:hashicorp/terraform-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "git:https://github.com/oraios/serena": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@21st-dev/magic": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@angular/cli": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@azure-devops/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@azure/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@browsermcp/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@claude-flow/cli": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@magicuidesign/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@mastra/mcp-docs-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@modelcontextprotocol/server-puppeteer": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@notionhq/notion-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@playwright/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@shopify/dev-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@supabase/mcp-server-supabase": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@upstash/context7-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:chrome-devtools-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:exa-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:figma-developer-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:firebase-tools": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:firecrawl-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:mongodb-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:next-devtools-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:nx-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:playwright": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:task-master-ai": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:tavily-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:xcodebuildmcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "pypi:blender-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "pypi:mcp-server-git": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  }
+ },
+ "no_extension_rule": {
+  "docker:ghcr.io/github/github-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "docker:hashicorp/terraform-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "git:https://github.com/oraios/serena": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@21st-dev/magic": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@angular/cli": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@azure-devops/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@azure/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@browsermcp/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@claude-flow/cli": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@magicuidesign/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@mastra/mcp-docs-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@modelcontextprotocol/server-puppeteer": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@notionhq/notion-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@playwright/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@shopify/dev-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@supabase/mcp-server-supabase": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@upstash/context7-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:chrome-devtools-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:exa-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:figma-developer-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:firebase-tools": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:firecrawl-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:mongodb-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:next-devtools-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:nx-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:playwright": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:task-master-ai": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:tavily-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:xcodebuildmcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "pypi:blender-mcp": {
+   "tau": 0.8,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "pypi:mcp-server-git": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  }
+ },
+ "no_replacement_rule": {
+  "docker:ghcr.io/github/github-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.92,
+   "tau_rep": 9.0
+  },
+  "docker:hashicorp/terraform-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "git:https://github.com/oraios/serena": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@21st-dev/magic": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@angular/cli": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@azure-devops/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@azure/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@browsermcp/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@claude-flow/cli": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@magicuidesign/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@mastra/mcp-docs-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@modelcontextprotocol/server-puppeteer": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@notionhq/notion-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@playwright/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@shopify/dev-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@supabase/mcp-server-supabase": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:@upstash/context7-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:chrome-devtools-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:exa-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:figma-developer-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:firebase-tools": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:firecrawl-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:mongodb-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:next-devtools-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:nx-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:playwright": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:task-master-ai": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:tavily-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "npm:xcodebuildmcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "pypi:blender-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  },
+  "pypi:mcp-server-git": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 9.0
+  }
+ },
+ "no_rules": {
+  "docker:ghcr.io/github/github-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "docker:hashicorp/terraform-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "git:https://github.com/oraios/serena": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@21st-dev/magic": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@angular/cli": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@azure-devops/mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@azure/mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@browsermcp/mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@claude-flow/cli": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@magicuidesign/mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@mastra/mcp-docs-server": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@modelcontextprotocol/server-puppeteer": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@notionhq/notion-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@playwright/mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@shopify/dev-mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@supabase/mcp-server-supabase": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@upstash/context7-mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:chrome-devtools-mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:exa-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:figma-developer-mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:firebase-tools": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:firecrawl-mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:mongodb-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:next-devtools-mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:nx-mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:playwright": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:task-master-ai": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:tavily-mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:xcodebuildmcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "pypi:blender-mcp": {
+   "tau": 0.8,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "pypi:mcp-server-git": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  }
+ },
+ "rules_only": {
+  "docker:ghcr.io/github/github-mcp-server": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "docker:hashicorp/terraform-mcp-server": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "git:https://github.com/oraios/serena": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:@21st-dev/magic": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:@angular/cli": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:@azure-devops/mcp": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:@azure/mcp": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:@browsermcp/mcp": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:@claude-flow/cli": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:@magicuidesign/mcp": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:@mastra/mcp-docs-server": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:@modelcontextprotocol/server-puppeteer": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:@notionhq/notion-mcp-server": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:@playwright/mcp": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:@shopify/dev-mcp": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:@supabase/mcp-server-supabase": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:@upstash/context7-mcp": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:chrome-devtools-mcp": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:exa-mcp-server": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:figma-developer-mcp": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:firebase-tools": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:firecrawl-mcp": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:mongodb-mcp-server": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:next-devtools-mcp": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:nx-mcp": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:playwright": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:task-master-ai": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:tavily-mcp": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "npm:xcodebuildmcp": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "pypi:blender-mcp": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  },
+  "pypi:mcp-server-git": {
+   "tau": 9.0,
+   "w_name": 0.0,
+   "tau_unch": 9.0,
+   "tau_rep": 9.0
+  }
+ },
+ "no_option_rule": {
+  "docker:ghcr.io/github/github-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "docker:hashicorp/terraform-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "git:https://github.com/oraios/serena": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@21st-dev/magic": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@angular/cli": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@azure-devops/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@azure/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@browsermcp/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@claude-flow/cli": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@magicuidesign/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@mastra/mcp-docs-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@modelcontextprotocol/server-puppeteer": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@notionhq/notion-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@playwright/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@shopify/dev-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@supabase/mcp-server-supabase": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@upstash/context7-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:chrome-devtools-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:exa-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:figma-developer-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:firebase-tools": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:firecrawl-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:mongodb-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:next-devtools-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:nx-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:playwright": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:task-master-ai": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:tavily-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:xcodebuildmcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "pypi:blender-mcp": {
+   "tau": 0.84,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "pypi:mcp-server-git": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  }
+ },
+ "no_mention_rule": {
+  "docker:ghcr.io/github/github-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "docker:hashicorp/terraform-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "git:https://github.com/oraios/serena": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@21st-dev/magic": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@angular/cli": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@azure-devops/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@azure/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@browsermcp/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@claude-flow/cli": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@magicuidesign/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@mastra/mcp-docs-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@modelcontextprotocol/server-puppeteer": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@notionhq/notion-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@playwright/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@shopify/dev-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@supabase/mcp-server-supabase": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@upstash/context7-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:chrome-devtools-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:exa-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:figma-developer-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:firebase-tools": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:firecrawl-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:mongodb-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:next-devtools-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:nx-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:playwright": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:task-master-ai": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:tavily-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:xcodebuildmcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "pypi:blender-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "pypi:mcp-server-git": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  }
+ },
+ "no_namespace_rule": {
+  "docker:ghcr.io/github/github-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "docker:hashicorp/terraform-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "git:https://github.com/oraios/serena": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@21st-dev/magic": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@angular/cli": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@azure-devops/mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@azure/mcp": {
+   "tau": 0.74,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@browsermcp/mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@claude-flow/cli": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@magicuidesign/mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@mastra/mcp-docs-server": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@modelcontextprotocol/server-puppeteer": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@notionhq/notion-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@playwright/mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@shopify/dev-mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@supabase/mcp-server-supabase": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@upstash/context7-mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:chrome-devtools-mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:exa-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:figma-developer-mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:firebase-tools": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:firecrawl-mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:mongodb-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:next-devtools-mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:nx-mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:playwright": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:task-master-ai": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:tavily-mcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:xcodebuildmcp": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "pypi:blender-mcp": {
+   "tau": 0.8,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "pypi:mcp-server-git": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  }
+ },
+ "with_backward_edges": {
+  "docker:ghcr.io/github/github-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.0,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "docker:hashicorp/terraform-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "git:https://github.com/oraios/serena": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@21st-dev/magic": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@angular/cli": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@azure-devops/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@azure/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@browsermcp/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@claude-flow/cli": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@magicuidesign/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@mastra/mcp-docs-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@modelcontextprotocol/server-puppeteer": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@notionhq/notion-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@playwright/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@shopify/dev-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@supabase/mcp-server-supabase": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:@upstash/context7-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:chrome-devtools-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:exa-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:figma-developer-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:firebase-tools": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:firecrawl-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:mongodb-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:next-devtools-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:nx-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:playwright": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:task-master-ai": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:tavily-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "npm:xcodebuildmcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "pypi:blender-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "pypi:mcp-server-git": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  }
+ },
+ "compete_loose": {
+  "docker:ghcr.io/github/github-mcp-server": {
+   "tau": 0.74,
+   "w_name": 0.2,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "docker:hashicorp/terraform-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "git:https://github.com/oraios/serena": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@21st-dev/magic": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@angular/cli": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@azure-devops/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@azure/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@browsermcp/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@claude-flow/cli": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@magicuidesign/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@mastra/mcp-docs-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@modelcontextprotocol/server-puppeteer": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@notionhq/notion-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@playwright/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@shopify/dev-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@supabase/mcp-server-supabase": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@upstash/context7-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:chrome-devtools-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:exa-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:figma-developer-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:firebase-tools": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:firecrawl-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:mongodb-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:next-devtools-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:nx-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:playwright": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:task-master-ai": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:tavily-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:xcodebuildmcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "pypi:blender-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "pypi:mcp-server-git": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  }
+ },
+ "compete_strict": {
+  "docker:ghcr.io/github/github-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "docker:hashicorp/terraform-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "git:https://github.com/oraios/serena": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@21st-dev/magic": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@angular/cli": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@azure-devops/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@azure/mcp": {
+   "tau": 0.76,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@browsermcp/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@claude-flow/cli": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@magicuidesign/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@mastra/mcp-docs-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@modelcontextprotocol/server-puppeteer": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@notionhq/notion-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@playwright/mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@shopify/dev-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@supabase/mcp-server-supabase": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:@upstash/context7-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:chrome-devtools-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:exa-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:figma-developer-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:firebase-tools": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:firecrawl-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:mongodb-mcp-server": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:next-devtools-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:nx-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:playwright": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:task-master-ai": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:tavily-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "npm:xcodebuildmcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 9.0,
+   "tau_rep": 0.5
+  },
+  "pypi:blender-mcp": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  },
+  "pypi:mcp-server-git": {
+   "tau": 0.78,
+   "w_name": 0.1,
+   "tau_unch": 0.96,
+   "tau_rep": 0.5
+  }
+ }
+}

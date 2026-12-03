@@ -1,0 +1,835 @@
+{
+ "server": "npm:figma-developer-mcp",
+ "stage": "stage2",
+ "version": "0.13.2",
+ "notes": [],
+ "updates": [
+  {
+   "from": "0.1.5",
+   "to": "0.1.6",
+   "dropped": 3,
+   "still_missing": 3
+  }
+ ],
+ "removed_names": [
+  "get_file",
+  "get_image",
+  "get_node"
+ ],
+ "fetch_failures": [],
+ "argset": [
+  "--figma-api-key=dummy-not-a-real-key",
+  "--stdio"
+ ],
+ "default_tools": [
+  "download_figma_images",
+  "get_figma_data"
+ ],
+ "default_network": "offline",
+ "removed_back_by_default_start": [],
+ "candidates_total": 8,
+ "candidates_history": 0,
+ "cut": [],
+ "cut_count": 0,
+ "accepted_by_no_start": [],
+ "status": "ok",
+ "switches": [],
+ "primary": null,
+ "starts": 66,
+ "starts_new": 65,
+ "settings_tested": 8,
+ "responsive": [
+  "arg:--format",
+  "arg:--proxy",
+  "arg:--skip-image-downloads"
+ ],
+ "candidates_log": [
+  {
+   "setting": "arg:--format",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "s",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "to",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "the",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "current",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "working",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "json",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "yaml",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "cli",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "figma-developer-mcp",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "default",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "tree",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "env",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get_file,get_image,get_node",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get_file",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get_image",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    }
+   ]
+  },
+  {
+   "setting": "arg:--image-dir",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "s",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "to",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "the",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "current",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "working",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "directory",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "default",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "explicit",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "env",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "stdio",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "http",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "get_file,get_image,get_node",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get_file",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_image",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--env",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "get_file,get_image,get_node",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get_file",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_image",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--proxy",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get_file,get_image,get_node",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get_file",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get_image",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    }
+   ]
+  },
+  {
+   "setting": "arg:--skip-image-downloads",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 1
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 1
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 1
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 1
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 1
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 1
+    },
+    {
+     "value": "get_file,get_image,get_node",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 1
+    },
+    {
+     "value": "get_file",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 1
+    },
+    {
+     "value": "get_image",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 1
+    }
+   ]
+  },
+  {
+   "setting": "arg:--original-width",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "cover",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "no-repeat",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "contain",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "repeat",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "auto",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "fill",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "get_file,get_image,get_node",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get_file",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_image",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:DO_NOT_TRACK",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "off",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "json",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "tree",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "cli",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "env",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "default",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "get_file,get_image,get_node",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get_file",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_image",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:FRAMELINK_TELEMETRY",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "off",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "json",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "tree",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "cli",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "env",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "default",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "get_file,get_image,get_node",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get_file",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_image",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  }
+ ],
+ "removed_back": [],
+ "seconds": 266
+}

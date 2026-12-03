@@ -1,0 +1,111 @@
+{"env": {}, "args": ["--caps", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--caps"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--caps", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--caps", "close"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {"BROWSER_MCP_EXTENSION_IDS": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser"], "error": null}
+{"env": {"BROWSER_MCP_EXTENSION_IDS": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser"], "error": null}
+{"env": {"BROWSER_MCP_EXTENSION_IDS": "daemon.starting.json"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser"], "error": null}
+{"env": {"BROWSER_MCP_EXTENSION_IDS": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser"], "error": null}
+{"env": {"BROWSER_MCP_EXTENSION_IDS": "bjfgambnhccakkhmkepdoekmckoijdlc"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser"], "error": null}
+{"env": {"BROWSER_MCP_HOME": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser"], "error": null}
+{"env": {}, "args": ["--caps", "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {"BROWSER_MCP_HOME": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser"], "error": null}
+{"env": {"BROWSER_MCP_HOME": "win32"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser"], "error": null}
+{"env": {"BROWSER_MCP_HOME": "daemon.json"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser"], "error": null}
+{"env": {"BROWSER_MCP_HOME": "fs"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser"], "error": null}
+{"env": {"BROWSER_MCP_HOME": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser"], "error": null}
+{"env": {}, "args": ["--stderr"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--stderr", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--stderr", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--stderr", "bin"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {"RELAY_PORTS": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser"], "error": null}
+{"env": {"RELAY_PORTS": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser"], "error": null}
+{"env": {"RELAY_PORTS": "daemon.json"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser"], "error": null}
+{"env": {}, "args": ["--stderr", "browsermcp-daemon"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {"RELAY_PORTS": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser"], "error": null}
+{"env": {}, "args": ["--stderr", "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--full", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--full", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--full"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--full", "body"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--full", "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--body"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--body", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--body", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--body", "pending"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--body", "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--button", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--button"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--button", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--button", "left"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--button", "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--config"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--config", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--config", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--config", "module"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--config", "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--depth"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--depth", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--depth", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--depth", "ref"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--depth", "hover"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--depth", "ai"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--double"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--depth", "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--double", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--double", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--double", "back"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--double", "commit"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--double", "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--errors"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--errors", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--errors", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--errors", "error"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--errors", "console"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--errors", "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--gone"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--gone", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--gone", "filechooser"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--gone", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--gone", "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--max"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--max", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--max", "snapshot"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--max", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--max", "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--modifiers"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--modifiers", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--modifiers", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--modifiers", "hover"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--modifiers", "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--modifiers", "left"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--slowly"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--slowly", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--slowly", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--slowly", "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--slowly", "type"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--static", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--static"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--static", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--static", "errors"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--submit", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--submit"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--submit", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--static", "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--submit", "fill"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--text"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--text", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--submit", "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--text", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--text", "hover"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--text", "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--text", "filechooser"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--timeout", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--timeout", "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--timeout"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--timeout", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--no", "module"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--no"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--no", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--no", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--no", "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}

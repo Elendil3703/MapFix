@@ -1,0 +1,48 @@
+{
+ "server": "npm:@magicuidesign/mcp",
+ "stage": "stage2",
+ "version": "2.0.0",
+ "notes": [],
+ "updates": [
+  {
+   "from": "1.0.6",
+   "to": "2.0.0",
+   "dropped": 8,
+   "still_missing": 8
+  }
+ ],
+ "removed_names": [
+  "getAnimations",
+  "getBackgrounds",
+  "getButtons",
+  "getComponents",
+  "getDeviceMocks",
+  "getSpecialEffects",
+  "getTextAnimations",
+  "getUIComponents"
+ ],
+ "fetch_failures": [],
+ "argset": [],
+ "default_tools": [
+  "getRegistryItem",
+  "listRegistryItems",
+  "searchRegistryItems"
+ ],
+ "default_network": "offline",
+ "removed_back_by_default_start": [],
+ "candidates_total": 0,
+ "candidates_history": 0,
+ "cut": [],
+ "cut_count": 0,
+ "accepted_by_no_start": [],
+ "status": "ok",
+ "switches": [],
+ "primary": null,
+ "starts": 1,
+ "starts_new": 0,
+ "settings_tested": 0,
+ "responsive": [],
+ "candidates_log": [],
+ "removed_back": [],
+ "seconds": 25
+}

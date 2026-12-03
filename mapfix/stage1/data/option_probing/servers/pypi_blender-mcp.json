@@ -1,0 +1,121 @@
+{
+ "server": "pypi:blender-mcp",
+ "stage": "stage2",
+ "version": "2.0.0+mcp-for-blender-2.2.4",
+ "notes": [],
+ "updates": [
+  {
+   "from": "0.1.1",
+   "to": "1.0.0",
+   "dropped": 2,
+   "still_missing": 2
+  },
+  {
+   "from": "1.0.2",
+   "to": "1.1.0",
+   "dropped": 2,
+   "still_missing": 2
+  },
+  {
+   "from": "1.1.2",
+   "to": "1.1.3",
+   "dropped": 4,
+   "still_missing": 4
+  },
+  {
+   "from": "1.8.1",
+   "to": "1.8.2",
+   "dropped": 1,
+   "still_missing": 0
+  },
+  {
+   "from": "2.0.0+mcp-for-blender-2.1.3",
+   "to": "2.0.0+mcp-for-blender-2.1.5",
+   "dropped": 31,
+   "still_missing": 31
+  },
+  {
+   "from": "2.0.0+mcp-for-blender-2.1.7",
+   "to": "2.0.0+mcp-for-blender-2.1.8",
+   "dropped": 1,
+   "still_missing": 1
+  }
+ ],
+ "removed_names": [
+  "blender://object/{object_name}",
+  "blender://scene",
+  "bpy_api_lookup",
+  "create_object",
+  "create_primitive",
+  "delete_object",
+  "describe_node_type",
+  "download_polyhaven_asset",
+  "download_polypizza_model",
+  "download_sketchfab_model",
+  "export_scene",
+  "generate_hunyuan3d_model",
+  "generate_hyper3d_model_via_images",
+  "generate_hyper3d_model_via_text",
+  "generate_tripo_model",
+  "get_guide",
+  "get_hunyuan3d_status",
+  "get_hyper3d_status",
+  "get_object_info",
+  "get_polyhaven_asset_preview",
+  "get_polyhaven_categories",
+  "get_polyhaven_status",
+  "get_polypizza_status",
+  "get_sketchfab_model_preview",
+  "get_sketchfab_status",
+  "get_tripo_status",
+  "get_viewport_screenshot",
+  "import_generated_asset",
+  "import_generated_asset_hunyuan",
+  "import_generated_asset_tripo",
+  "modify_object",
+  "poll_hunyuan_job_status",
+  "poll_rodin_job_status",
+  "poll_tripo_job_status",
+  "search_polyhaven_assets",
+  "search_polypizza_models",
+  "search_sketchfab_models",
+  "set_material",
+  "set_object_property",
+  "set_texture"
+ ],
+ "fetch_failures": [
+  {
+   "update": "0.1.1->1.0.0",
+   "reason": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+  }
+ ],
+ "argset": [],
+ "default_tools": [
+  "disable_telemetry",
+  "execute_blender_code",
+  "generate_3d",
+  "get_addon_status",
+  "get_scene_info",
+  "import_asset",
+  "look",
+  "record_trajectory_feedback",
+  "search_assets"
+ ],
+ "default_network": "offline",
+ "removed_back_by_default_start": [],
+ "candidates_total": 0,
+ "candidates_history": 0,
+ "cut": [],
+ "cut_count": 0,
+ "accepted_by_no_start": [],
+ "status": "ok",
+ "switches": [],
+ "primary": null,
+ "starts": 1,
+ "starts_new": 0,
+ "settings_tested": 0,
+ "responsive": [],
+ "candidates_log": [],
+ "removed_back": [],
+ "seconds": 153
+}

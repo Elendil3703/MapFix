@@ -1,0 +1,117 @@
+{
+ "docker:ghcr.io/github/github-mcp-server": {
+  "kind": "arg",
+  "flag": "--toolsets",
+  "args": [
+   "--toolsets",
+   "{value}"
+  ],
+  "all": "all",
+  "groups": [],
+  "per_tool": false,
+  "join": ","
+ },
+ "git:https://github.com/oraios/serena": {
+  "kind": "arg",
+  "flag": "--agent-interface",
+  "args": [
+   "--agent-interface",
+   "{value}"
+  ],
+  "all": "tools",
+  "groups": [],
+  "per_tool": false,
+  "join": ",",
+  "default_groups": [
+   "repl"
+  ]
+ },
+ "npm:@angular/cli": {
+  "kind": "arg",
+  "flag": "--experimental-tool",
+  "args": [
+   "--experimental-tool",
+   "{value}"
+  ],
+  "all": "all",
+  "groups": [
+   "build",
+   "e2e",
+   "modernize",
+   "test"
+  ],
+  "per_tool": false,
+  "join": ",",
+  "groups_add_to_default": true
+ },
+ "npm:exa-mcp-server": {
+  "kind": "env",
+  "key": "ENABLED_TOOLS",
+  "all": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_fetch_exa,web_search,web_search_exa,wikipedia_search_exa",
+  "groups": [],
+  "per_tool": true,
+  "join": ","
+ },
+ "npm:firebase-tools": {
+  "kind": "arg",
+  "flag": "--only",
+  "args": [
+   "--only",
+   "{value}"
+  ],
+  "all": "functions,storage,database,apphosting,crashlytics",
+  "groups": [
+   "crashlytics"
+  ],
+  "per_tool": false,
+  "join": ","
+ },
+ "npm:@playwright/mcp": {
+  "kind": "arg",
+  "flag": "--caps",
+  "args": [
+   "--caps",
+   "{value}"
+  ],
+  "all": "vision,pdf",
+  "groups": [
+   "pdf",
+   "vision"
+  ],
+  "per_tool": false,
+  "join": ",",
+  "groups_add_to_default": true
+ },
+ "npm:task-master-ai": {
+  "kind": "env",
+  "key": "TASK_MASTER_TOOLS",
+  "all": "all",
+  "groups": [
+   "standard"
+  ],
+  "per_tool": true,
+  "join": ",",
+  "default_value": "core"
+ },
+ "npm:xcodebuildmcp": {
+  "kind": "env",
+  "key": "XCODEBUILDMCP_ENABLED_WORKFLOWS",
+  "all": "coverage,debugging,device,macos,project-discovery,project-scaffolding,simulator,simulator-management,swift-package,ui-automation,utilities,xcode-ide",
+  "groups": [
+   "debugging",
+   "device",
+   "macos",
+   "project-discovery",
+   "project-scaffolding",
+   "simulator-management",
+   "swift-package",
+   "ui-automation",
+   "xcode-ide"
+  ],
+  "per_tool": false,
+  "join": ",",
+  "default_groups": [
+   "simulator"
+  ]
+ }
+}

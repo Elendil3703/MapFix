@@ -1,0 +1,3379 @@
+{
+ "server": "npm:@angular/cli",
+ "stage": "stage2",
+ "version": "21.2.28",
+ "notes": [],
+ "updates": [
+  {
+   "from": "20.1.3",
+   "to": "20.1.4",
+   "dropped": 1,
+   "still_missing": 0
+  },
+  {
+   "from": "21.0.0",
+   "to": "21.0.1",
+   "dropped": 1,
+   "still_missing": 1
+  },
+  {
+   "from": "21.2.14",
+   "to": "22.0.0",
+   "dropped": 1,
+   "still_missing": 0
+  },
+  {
+   "from": "22.0.7",
+   "to": "22.0.8",
+   "dropped": 3,
+   "still_missing": 3
+  }
+ ],
+ "removed_names": [
+  "devserver.start",
+  "devserver.stop",
+  "devserver.wait_for_build",
+  "onpush-zoneless-migration"
+ ],
+ "fetch_failures": [
+  {
+   "update": "21.2.14->22.0.0",
+   "reason": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+  }
+ ],
+ "argset": [
+  "mcp"
+ ],
+ "default_tools": [
+  "ai_tutor",
+  "find_examples",
+  "get_best_practices",
+  "list_projects",
+  "onpush_zoneless_migration",
+  "search_documentation"
+ ],
+ "default_network": "offline",
+ "removed_back_by_default_start": [],
+ "candidates_total": 58,
+ "candidates_history": 0,
+ "cut": [
+  {
+   "setting": "arg:--filter",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--headless",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--ignore-scripts",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--ignore-unknown",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--interactive",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--package-options",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--path",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--porcelain",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--save-dev",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--save-exact",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--save-tilde",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--show-toplevel",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--skip-confirmation",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--strict-peer-dependencies",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--tilde",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--to",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--write",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:BROWSERSLIST_IGNORE_OLD_DATA",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:INSERT_IMAGE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:JS_BINARY__RUNFILES",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MOCK_RECIPES",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:NG_CLI_ANALYTICS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:NG_FORCE_AUTOCOMPLETE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:NG_FORCE_TTY",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:NG_MCP_CODE_EXAMPLES",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:NG_MCP_EXAMPLES_DIR",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:NG_SCHEMATIC_REDIRECT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PREFIX",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  }
+ ],
+ "cut_count": 28,
+ "accepted_by_no_start": [
+  "arg:--name-only",
+  "arg:--all",
+  "arg:--allow-dirty",
+  "arg:--exclude-standard",
+  "arg:--migrate-only",
+  "arg:--mode",
+  "arg:--next",
+  "arg:--configuration",
+  "arg:--global",
+  "arg:--depth",
+  "arg:--from",
+  "arg:--get-yargs-completions",
+  "arg:--json-help",
+  "arg:--name",
+  "arg:--project",
+  "arg:--registry",
+  "arg:--browsers",
+  "arg:--collection",
+  "arg:--create-commits",
+  "arg:--defaults",
+  "arg:--dev",
+  "arg:--development",
+  "arg:--exact",
+  "arg:--fields"
+ ],
+ "status": "ok",
+ "switches": [
+  {
+   "setting": "arg:--experimental-tool",
+   "spec": {
+    "kind": "arg",
+    "flag": "--experimental-tool",
+    "args": [
+     "--experimental-tool",
+     "{value}"
+    ],
+    "all": "all",
+    "groups": [
+     "build",
+     "e2e",
+     "modernize",
+     "test"
+    ],
+    "per_tool": true,
+    "join": ","
+   },
+   "unknown_value_loads": "fails to start",
+   "found_by": [
+    "newest"
+   ],
+   "history_updates": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "files": [
+    "package/src/commands/mcp/cli.js"
+   ],
+   "values_gaining": {
+    "all": {
+     "gained": 7,
+     "lost": 0,
+     "removed_back": [
+      "devserver.start",
+      "devserver.stop",
+      "devserver.wait_for_build"
+     ],
+     "source": "generic"
+    },
+    "e2e": {
+     "gained": 1,
+     "lost": 0,
+     "removed_back": [],
+     "source": "directory"
+    },
+    "build": {
+     "gained": 1,
+     "lost": 0,
+     "removed_back": [],
+     "source": "directory"
+    },
+    "modernize": {
+     "gained": 1,
+     "lost": 0,
+     "removed_back": [],
+     "source": "directory"
+    },
+    "test": {
+     "gained": 1,
+     "lost": 0,
+     "removed_back": [],
+     "source": "directory"
+    },
+    "devserver.start": {
+     "gained": 1,
+     "lost": 0,
+     "removed_back": [
+      "devserver.start"
+     ],
+     "source": "removed-name"
+    },
+    "devserver.stop": {
+     "gained": 1,
+     "lost": 0,
+     "removed_back": [
+      "devserver.stop"
+     ],
+     "source": "removed-name"
+    },
+    "devserver.wait_for_build": {
+     "gained": 1,
+     "lost": 0,
+     "removed_back": [
+      "devserver.wait_for_build"
+     ],
+     "source": "joined"
+    }
+   },
+   "removed_back": [
+    "devserver.start",
+    "devserver.stop",
+    "devserver.wait_for_build"
+   ],
+   "other_gained": [
+    "build",
+    "e2e",
+    "modernize",
+    "test"
+   ]
+  }
+ ],
+ "primary": {
+  "kind": "arg",
+  "flag": "--experimental-tool",
+  "args": [
+   "--experimental-tool",
+   "{value}"
+  ],
+  "all": "all",
+  "groups": [
+   "build",
+   "e2e",
+   "modernize",
+   "test"
+  ],
+  "per_tool": true,
+  "join": ","
+ },
+ "starts": 200,
+ "starts_new": 199,
+ "settings_tested": 30,
+ "responsive": [
+  "arg:--local-only",
+  "arg:--read-only",
+  "arg:--experimental-tool"
+ ],
+ "candidates_log": [
+  {
+   "setting": "arg:--local-only",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 1
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 1
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "mcp",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "read-only",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "local-only",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "experimental-tool",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    }
+   ]
+  },
+  {
+   "setting": "arg:--read-only",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "angular-cli",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "command",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "npx",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "args",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "mcp",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "read-only",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "local-only",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "experimental-tool",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    }
+   ]
+  },
+  {
+   "setting": "arg:--name-only",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "install",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "info",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "npm",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--all",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "pkg",
+     "source": "code-list",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "name",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "view",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--allow-dirty",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "from",
+     "source": "code-list",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "migrate-only",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "name",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "to",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "allow-dirty",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "verbose",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "create-commits",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--exclude-standard",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "ls-files",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "add",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "commit",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--experimental-tool",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 7,
+     "lost": 0
+    },
+    {
+     "value": "ai-tutor",
+     "source": "directory",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "best-practices",
+     "source": "directory",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "build",
+     "source": "directory",
+     "status": "ok",
+     "gained": 1,
+     "lost": 0
+    },
+    {
+     "value": "doc-search",
+     "source": "directory",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "e2e",
+     "source": "directory",
+     "status": "ok",
+     "gained": 1,
+     "lost": 0
+    },
+    {
+     "value": "modernize",
+     "source": "directory",
+     "status": "ok",
+     "gained": 1,
+     "lost": 0
+    },
+    {
+     "value": "projects",
+     "source": "directory",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "test",
+     "source": "directory",
+     "status": "ok",
+     "gained": 1,
+     "lost": 0
+    },
+    {
+     "value": "tool-registry",
+     "source": "directory",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "mcp",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "read-only",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "local-only",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "experimental-tool",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 1,
+     "lost": 0
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 1,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "arg:--migrate-only",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "to",
+     "source": "code-list",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "from",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "force",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "next",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "migrate-only",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "name",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--mode",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "yarn",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "yarn.lock",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "install",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "info",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "npm",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:NG_DEBUG",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:NG_DISABLE_VERSION_CHECK",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "cli",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "version-info",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--next",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "next",
+     "source": "code-compare",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "long-description.md",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "packages",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "force",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "migrate-only",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "name",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--configuration",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "ts-config",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "configuration",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "poll",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "watch",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "angular.json",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "assets",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "project",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "configurations",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "c",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:UPPER_SNAKE_CASE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mock-recipes.ts",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "console.log",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "description",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "set",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "app.ts",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "recipe",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--global",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "json-path",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "value",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "global",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "g",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "local",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "disable",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "off",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--depth",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "pkg",
+     "source": "code-list",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "name",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "file:",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "install",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "view",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "info",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "pnpm-workspace.yaml",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--from",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "yarn",
+     "source": "code-compare",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "to",
+     "source": "code-list",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "from",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "migrate-only",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "name",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--get-yargs-completions",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "completion",
+     "source": "code-compare",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "update",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "cli",
+     "source": "directory",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "long-description",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "ps",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "ng",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--json-help",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "version",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "ng",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "populate--",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "unknown-options-as-args",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "dot-notation",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "boolean-negation",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "strip-aliased",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "strip-dashed",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "camel-case-expansion",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "json-help",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "help",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "inside",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "outside",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--name",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "to",
+     "source": "code-list",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "from",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "next",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "migrate-only",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "name",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "s",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--project",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "ng",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "generate",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "list_projects",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--registry",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "package-lock.json",
+     "source": "code-list",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "npm-shrinkwrap.json",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "pkg",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "get",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "name",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "pm",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "ls",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "long-description.md",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "ng-add",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "collection",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "registry",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "verbose",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "skip-confirmation",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "install",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "view",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "info",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--browsers",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "ng",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "test",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "success",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "failure",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "unit-test",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--collection",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "ng-new",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "new",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "long-description.md",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "collection",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "c",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--create-commits",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "from",
+     "source": "code-list",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "migrate-only",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "name",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "allow-dirty",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "verbose",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "create-commits",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--defaults",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "interactive",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dry-run",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "d",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "defaults",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "force",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--dev",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "yarn",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "yarn.lock",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "install",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "info",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "npm",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "yarn-classic",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--development",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "bun.lockb",
+     "source": "code-list",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "bun.lock",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "pm",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "ls",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "bun",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "add",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "install",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "bunfig.toml",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "view",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--exact",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "bun.lockb",
+     "source": "code-list",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "bun.lock",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "pm",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "ls",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "yarn",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "yarn.lock",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "install",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "info",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "npm",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "yarn-classic",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "bun",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "bunfig.toml",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--fields",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "info",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "npm",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "yarn-classic",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "yarn",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "devserver.start",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "devserver.stop",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  }
+ ],
+ "removed_back": [
+  "devserver.start",
+  "devserver.stop",
+  "devserver.wait_for_build"
+ ],
+ "seconds": 532
+}

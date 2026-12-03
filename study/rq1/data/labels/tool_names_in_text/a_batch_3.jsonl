@@ -1,0 +1,162 @@
+{"id": "p0003", "code": "yes", "reason": "Skill tells model to call GitHub MCP get_job_logs tool."}
+{"id": "p0007", "code": "yes", "reason": "Agent file lists Terraform MCP tools in policy discovery workflow."}
+{"id": "p0011", "code": "yes", "reason": "Instructs using Serena's replace_regex for refactoring."}
+{"id": "p0015", "code": "yes", "reason": "Lists Serena MCP tools like find_symbol to use."}
+{"id": "p0019", "code": "yes", "reason": "Serena skill lists replace_symbol_body as editing tool."}
+{"id": "p0023", "code": "yes", "reason": "Uses Angular CLI MCP devserver.start and get_best_practices tools."}
+{"id": "p0027", "code": "yes", "reason": "Refers to get_best_practices from Angular CLI MCP server."}
+{"id": "p0031", "code": "yes", "reason": "Tells agent to use Angular MCP list_projects and get_best_practices."}
+{"id": "p0035", "code": "yes", "reason": "Azure DevOps MCP testplan tools named for agent to use."}
+{"id": "p0039", "code": "yes", "reason": "Tool aliases section lists Azure DevOps MCP wit_ tools."}
+{"id": "p0043", "code": "yes", "reason": "Procedure tells agent to call wit_work_item MCP tool."}
+{"id": "p0047", "code": "yes", "reason": "repo_file call used to read Azure DevOps service."}
+{"id": "p0051", "code": "yes", "reason": "Azure MCP documentation command microsoft_docs_search used in skill."}
+{"id": "p0055", "code": "yes", "reason": "Azure MCP documentation tool invoked with microsoft_docs_search command."}
+{"id": "p0059", "code": "yes", "reason": "allowed-tools lists Azure MCP/get_bestpractices."}
+{"id": "p0063", "code": "yes", "reason": "Ruflo MCP server provides agent_execute, listed as tool."}
+{"id": "p0067", "code": "yes", "reason": "CLAUDE.md table of Ruflo MCP tools includes hive-mind_spawn."}
+{"id": "p0071", "code": "yes", "reason": "MCP Tools table lists hooks_route."}
+{"id": "p0075", "code": "yes", "reason": "Claude-flow MCP tool table lists swarm_status."}
+{"id": "p0079", "code": "yes", "reason": "Agent code calls mcpTools.swarm_status of claude-flow MCP."}
+{"id": "p0083", "code": "yes", "reason": "CLAUDE.md MCP tools table lists swarm_status."}
+{"id": "p0087", "code": "yes", "reason": "Cursor rule maps scrape to playwright_get_visible_text tool."}
+{"id": "p0091", "code": "yes", "reason": "Skill says brave-search MCP offers brave_web_search tool."}
+{"id": "p0095", "code": "no", "reason": "read_file is geopandas gpd.read_file Python function."}
+{"id": "p0099", "code": "no", "reason": "list_issues is linear server tool in mcporter example."}
+{"id": "p0103", "code": "no", "reason": "get_issue refers to jira_client function / Atlassian, not GitHub."}
+{"id": "p0107", "code": "yes", "reason": "Rule tells model to use memory MCP create_entities."}
+{"id": "p0111", "code": "yes", "reason": "Lists available puppeteer tools including puppeteer_fill."}
+{"id": "p0115", "code": "no", "reason": "Tools belong to playwright-test server (run-test-mcp-server), a different alias."}
+{"id": "p0119", "code": "yes", "reason": "shopify-dev-mcp described as providing validate_theme."}
+{"id": "p0123", "code": "yes", "reason": "Mandates calling learn_shopify_api tool."}
+{"id": "p0127", "code": "yes", "reason": "Use MCP get_advisors as fallback."}
+{"id": "p0131", "code": "yes", "reason": "Supabase MCP tools list includes list_edge_functions."}
+{"id": "p0135", "code": "yes", "reason": "AGENTS.md describes Svelte MCP playground-link tool and when to call it."}
+{"id": "p0139", "code": "yes", "reason": "Svelte MCP Tools section requires get-documentation."}
+{"id": "p0143", "code": "yes", "reason": "Lists available Svelte MCP tools including get-documentation."}
+{"id": "p0147", "code": "yes", "reason": "Validate with Svelte MCP svelte-autofixer tool."}
+{"id": "p0151", "code": "yes", "reason": "Svelte MCP section mandates svelte-autofixer tool."}
+{"id": "p0155", "code": "yes", "reason": "Skill tells model to call playground-link and svelte-autofixer tools."}
+{"id": "p0159", "code": "yes", "reason": "AGENTS.md describes Svelte MCP svelte-autofixer tool."}
+{"id": "p0163", "code": "yes", "reason": "Svelte MCP Server section lists svelte-autofixer."}
+{"id": "p0167", "code": "yes", "reason": "Describes Svelte MCP playground-link tool usage."}
+{"id": "p0171", "code": "yes", "reason": "Agent lists available MCP tools including get-documentation."}
+{"id": "p0175", "code": "yes", "reason": "Svelte MCP Tools section: use get-documentation."}
+{"id": "p0179", "code": "yes", "reason": "CLAUDE.md lists Svelte MCP playground-link tool."}
+{"id": "p0183", "code": "yes", "reason": "Run Svelte MCP svelte-autofixer on components."}
+{"id": "p0187", "code": "yes", "reason": "Svelte MCP workflow: list-sections then get-documentation."}
+{"id": "p0191", "code": "yes", "reason": "Skill uses Context7 MCP tools resolve-library-id and query-docs."}
+{"id": "p0195", "code": "yes", "reason": "Drive app via MCP: list_pages then select_page."}
+{"id": "p0199", "code": "yes", "reason": "AGENTS.md table of chrome-devtools tools includes performance_analyze_insight."}
+{"id": "p0203", "code": "no", "reason": "new_page is Playwright Python browser.new_page() method."}
+{"id": "p0207", "code": "yes", "reason": "Gather via official Convex MCP: functionSpec, envSet tools."}
+{"id": "p0211", "code": "yes", "reason": "Prefer the Convex MCP envSet tool; runOneoffQuery for checks."}
+{"id": "p0215", "code": "yes", "reason": "Figma MCP exposes get_figma_data and download_figma_images."}
+{"id": "p0219", "code": "yes", "reason": "Consult developerknowledge_search_documents MCP tool."}
+{"id": "p0223", "code": "yes", "reason": "Consult developerknowledge_search_documents MCP tool."}
+{"id": "p0227", "code": "yes", "reason": "Call Firebase MCP crashlytics_list_events for sample stacks."}
+{"id": "p0231", "code": "yes", "reason": "Consult developerknowledge_search_documents MCP tool."}
+{"id": "p0235", "code": "yes", "reason": "If Firecrawl MCP available use firecrawl_map; lists firecrawl tools."}
+{"id": "p0239", "code": "yes", "reason": "Use the firecrawl_scrape MCP tool."}
+{"id": "p0243", "code": "yes", "reason": "Firecrawl MCP firecrawl_scrape is the approved extraction path."}
+{"id": "p0247", "code": "yes", "reason": "Prompt tools list names mongodb/list-databases; same server, case-only alias difference."}
+{"id": "p0251", "code": "yes", "reason": "delete-many named as MongoDB MCP write tool needing confirmation."}
+{"id": "p0255", "code": "yes", "reason": "Skill refers to calling nx_docs Nx MCP tool."}
+{"id": "p0259", "code": "yes", "reason": "Nx MCP server tools; check nx_docs."}
+{"id": "p0263", "code": "yes", "reason": "Nx MCP guidance: when to use nx_docs tool."}
+{"id": "p0267", "code": "yes", "reason": "Nx MCP guidance: when to use nx_docs tool."}
+{"id": "p0271", "code": "yes", "reason": "Nx MCP guidance: when to use nx_docs tool."}
+{"id": "p0275", "code": "yes", "reason": "Nx MCP guidance: when to use nx_docs tool."}
+{"id": "p0279", "code": "yes", "reason": "Cursor rule uses nx_project_details tool; nx_docs guidance."}
+{"id": "p0283", "code": "yes", "reason": "Use the nx_workspace tool first."}
+{"id": "p0287", "code": "yes", "reason": "Nx MCP guidance: check nx_docs tool."}
+{"id": "p0291", "code": "yes", "reason": "Use the nx_docs tool for up-to-date docs."}
+{"id": "p0295", "code": "yes", "reason": "Nx MCP guidance: check nx_docs tool."}
+{"id": "p0299", "code": "yes", "reason": "Nx MCP guidance: check nx_docs tool."}
+{"id": "p0303", "code": "yes", "reason": "Skill points to MCP nx_workspace and nx_project_details tools."}
+{"id": "p0307", "code": "yes", "reason": "Nx MCP guidance: check nx_docs tool."}
+{"id": "p0311", "code": "yes", "reason": "Use the nx_workspace tool first."}
+{"id": "p0315", "code": "yes", "reason": "Generation flow uses nx_generators tool."}
+{"id": "p0319", "code": "yes", "reason": "Use nx_docs / nx_workspace Nx MCP tools."}
+{"id": "p0323", "code": "yes", "reason": "Use the nx_docs tool for up-to-date docs."}
+{"id": "p0327", "code": "yes", "reason": "Use the nx_project_details mcp tool."}
+{"id": "p0331", "code": "yes", "reason": "Nx MCP guidance: check nx_docs tool."}
+{"id": "p0335", "code": "yes", "reason": "Playwright test MCP workflow: prefer browser_snapshot over browser_take_screenshot."}
+{"id": "p0339", "code": "yes", "reason": "Agents use Playwright MCP browser_snapshot and browser_navigate."}
+{"id": "p0343", "code": "yes", "reason": "Using Playwright MCP tools: browser_navigate etc."}
+{"id": "p0347", "code": "yes", "reason": "shadcn MCP tools -> search_items_in_registries."}
+{"id": "p0351", "code": "yes", "reason": "Lists Taskmaster MCP tool expand_all alongside CLI equivalent."}
+{"id": "p0355", "code": "yes", "reason": "MCP Tool: rename_tag; move_task listed as MCP tool."}
+{"id": "p0359", "code": "yes", "reason": "MCP Tool: fix_dependencies; expand_task as AI-powered MCP tool."}
+{"id": "p0363", "code": "yes", "reason": "MCP Tool: delete_tag documented in Taskmaster rule."}
+{"id": "p0367", "code": "yes", "reason": "MCP Tool: add_tag; initialize_project tool referenced."}
+{"id": "p0371", "code": "yes", "reason": "MCP server exposes tools e.g. add_subtask; MCP Tool: initialize_project."}
+{"id": "p0375", "code": "yes", "reason": "MCP Tool: set_task_status."}
+{"id": "p0379", "code": "yes", "reason": "update_task listed among AI-powered MCP tools."}
+{"id": "p0383", "code": "yes", "reason": "MCP Tool: complexity_report."}
+{"id": "p0387", "code": "yes", "reason": "MCP Tool: complexity_report."}
+{"id": "p0391", "code": "yes", "reason": "MCP Tool: next_task; MCP server exposes add_subtask."}
+{"id": "p0395", "code": "yes", "reason": "Workflow uses set_task_status Taskmaster tool with CLI alternative."}
+{"id": "p0399", "code": "yes", "reason": "Essential MCP Tools list includes add_tag."}
+{"id": "p0403", "code": "yes", "reason": "MCP Tool: validate_dependencies."}
+{"id": "p0407", "code": "yes", "reason": "add_task listed among AI-powered MCP tools."}
+{"id": "p0411", "code": "yes", "reason": "add_task listed among AI-powered MCP tools."}
+{"id": "p0415", "code": "no", "reason": "Names are Tavily CLI skill names and skill-file links, not MCP tools."}
+{"id": "p0419", "code": "yes", "reason": "MCP server tavily-mcp tools like tavily-map listed."}
+{"id": "p0423", "code": "yes", "reason": "Prefer xcodebuildmcp MCP tools list_devices over CLI."}
+{"id": "p0427", "code": "yes", "reason": "Build with XcodeBuildMCP, call session_show_defaults first; test_sim named as its tool."}
+{"id": "p0431", "code": "yes", "reason": "Skill uses XcodeBuildMCP launch_app_sim and snapshot_ui tools."}
+{"id": "p0435", "code": "yes", "reason": "XcodeBuildMCP tools: use describe_ui for UI hierarchy."}
+{"id": "p0439", "code": "yes", "reason": "Use get_viewport_screenshot via Blender MCP."}
+{"id": "p0443", "code": "yes", "reason": "Commands call get_scene_info, execute_blender_code Blender MCP tools."}
+{"id": "p0447", "code": "yes", "reason": "code-review-graph MCP rules: run semantic_search_nodes_tool."}
+{"id": "p0451", "code": "yes", "reason": "Graph tools table and skill use refactor_tool."}
+{"id": "p0455", "code": "yes", "reason": "Graph tools table lists refactor_tool."}
+{"id": "p0459", "code": "yes", "reason": "Graph tools table lists refactor_tool."}
+{"id": "p0463", "code": "yes", "reason": "Knowledge-graph tools: apply_refactor_tool after preview."}
+{"id": "p0467", "code": "yes", "reason": "Skill: use apply_refactor_tool; table lists refactor_tool."}
+{"id": "p0471", "code": "yes", "reason": "code-review-graph MCP tools: semantic_search_nodes_tool."}
+{"id": "p0475", "code": "yes", "reason": "Use detect_changes_tool for code review."}
+{"id": "p0479", "code": "yes", "reason": "Skills use code-review-graph MCP tools like detect_changes_tool."}
+{"id": "p0483", "code": "yes", "reason": "Graph tools table lists refactor_tool."}
+{"id": "p0487", "code": "yes", "reason": "code-review-graph MCP get_architecture_overview_tool with repo_root."}
+{"id": "p0491", "code": "yes", "reason": "Graph tools table lists refactor_tool."}
+{"id": "p0495", "code": "yes", "reason": "Graph tools table lists refactor_tool."}
+{"id": "p0499", "code": "yes", "reason": "Skill: use apply_refactor_tool after refactor_tool preview."}
+{"id": "p0503", "code": "yes", "reason": "Graph tools table lists refactor_tool."}
+{"id": "p0507", "code": "yes", "reason": "Graph tools table lists refactor_tool."}
+{"id": "p0511", "code": "yes", "reason": "Use detect_changes_tool + get_review_context_tool for review."}
+{"id": "p0515", "code": "yes", "reason": "Graph tools table lists refactor_tool."}
+{"id": "p0519", "code": "yes", "reason": "Cursor rule lists code-review-graph MCP tools like query_graph_tool."}
+{"id": "p0523", "code": "yes", "reason": "Skills run detect_changes_tool, get_impact_radius_tool."}
+{"id": "p0527", "code": "yes", "reason": "Table: git MCP (git_blame, git_diff) for diff analysis."}
+{"id": "p0531", "code": "yes", "reason": "Use GitHub MCP list_pull_requests to query PRs."}
+{"id": "p0535", "code": "no", "reason": "[prefix]:get_project is a Stitch design MCP tool, not GitHub."}
+{"id": "p0539", "code": "yes", "reason": "If Context7 MCP installed, use get-library-docs."}
+{"id": "p0543", "code": "yes", "reason": "Exa MCP core tool web_search_exa documented for use."}
+{"id": "p0547", "code": "yes", "reason": "Exa MCP tool get_code_context_exa documented."}
+{"id": "p0551", "code": "no", "reason": "web_search means generic web search, not Exa tool."}
+{"id": "p0555", "code": "yes", "reason": "Research table names web_search_exa / web_fetch_exa."}
+{"id": "p0559", "code": "yes", "reason": "Exa MCP tools company_research_exa, web_search_exa documented."}
+{"id": "p0563", "code": "yes", "reason": "Exa MCP tools get_code_context_exa documented for use."}
+{"id": "p0567", "code": "yes", "reason": "Agent forbids raw Supabase MCP execute_sql on live project; apply_migration guidance."}
+{"id": "p0571", "code": "yes", "reason": "Lists Supabase MCP tools incl. deploy_edge_function."}
+{"id": "p0575", "code": "yes", "reason": "Use MCP search_docs tool first."}
+{"id": "p0579", "code": "yes", "reason": "Supabase skill: MCP search_docs tool preferred."}
+{"id": "p0583", "code": "yes", "reason": "Use MCP get_advisors as fallback."}
+{"id": "p0587", "code": "yes", "reason": "Do not use apply_migration; regenerate types with MCP generate_typescript_types."}
+{"id": "p0591", "code": "yes", "reason": "Available Svelte MCP tools: list-sections."}
+{"id": "p0595", "code": "yes", "reason": "Svelte MCP svelte-autofixer tool described."}
+{"id": "p0599", "code": "yes", "reason": "Svelte MCP playground-link tool described."}
+{"id": "p0603", "code": "yes", "reason": "Available Svelte MCP tools: list-sections."}
+{"id": "p0607", "code": "yes", "reason": "Svelte MCP Server Tools section lists list-sections."}
+{"id": "p0611", "code": "yes", "reason": "Svelte MCP playground-link tool described."}
+{"id": "p0615", "code": "yes", "reason": "Svelte MCP server tools list includes list-sections."}
+{"id": "p0619", "code": "yes", "reason": "Use Svelte MCP tools: list-sections first."}
+{"id": "p0623", "code": "yes", "reason": "Available Svelte MCP tools: list-sections."}
+{"id": "p0627", "code": "yes", "reason": "Svelte MCP svelte-autofixer tool described."}
+{"id": "p0631", "code": "yes", "reason": "Svelte MCP tools list includes playground-link."}
+{"id": "p0635", "code": "yes", "reason": "Svelte MCP svelte-autofixer tool described."}
+{"id": "p0639", "code": "yes", "reason": "Svelte MCP Tools section lists list-sections."}
+{"id": "p0643", "code": "no", "reason": "Names are @sveltejs/mcp CLI subcommands run via npx, not MCP tool calls."}
+{"id": "p0647", "code": "yes", "reason": "Use the Svelte MCP tools: svelte-autofixer."}

@@ -1,0 +1,210 @@
+{"pair": 3, "tool": "browser_generate_playwright_test", "code": "deleted", "targets": [], "note": "No test-generation tool remains; added browser_evaluate is unrelated."}
+{"pair": 3, "tool": "browser_pdf_save", "code": "deleted", "targets": [], "note": "No PDF save capability in new tool list."}
+{"pair": 3, "summary": "Playwright MCP dropped test generation and PDF save and added a JavaScript evaluate tool."}
+{"pair": 11, "tool": "take_memory_snapshot", "code": "rename", "targets": ["take_heapsnapshot"], "note": "Identical description and params, only name changed."}
+{"pair": 11, "summary": "chrome-devtools-mcp renamed its heap snapshot tool."}
+{"pair": 12, "tool": "enable_branching", "code": "deleted", "targets": [], "note": "No tool enables branching; create_branch does not mention enabling."}
+{"pair": 12, "summary": "Supabase MCP removed the enable_branching tool with no replacement."}
+{"pair": 14, "tool": "get_logs", "code": "rename_params", "targets": ["query_logs"], "note": "Log retrieval now via query_logs; service param replaced by required sql."}
+{"pair": 14, "summary": "Supabase MCP replaced per-service get_logs with a SQL-based query_logs tool."}
+{"pair": 15, "tool": "playwright", "code": "rename", "targets": ["browser_eval"], "note": "Same Playwright automation description, no params; only name changed."}
+{"pair": 15, "summary": "next-devtools-mcp renamed its playwright tool to browser_eval."}
+{"pair": 16, "tool": "nextjs_runtime", "code": "split", "targets": ["nextjs_index", "nextjs_call"], "note": "Discovery went to nextjs_index, tool invocation to nextjs_call."}
+{"pair": 16, "summary": "next-devtools-mcp split nextjs_runtime into discovery (nextjs_index) and invocation (nextjs_call) tools."}
+{"pair": 37, "tool": "browser_run_code", "code": "rename", "targets": ["browser_run_code_unsafe"], "note": "Same params and function; renamed with unsafe suffix."}
+{"pair": 37, "summary": "Playwright renamed browser_run_code to browser_run_code_unsafe and added annotation, drop, highlight and request-detail tools."}
+{"pair": 49, "tool": "azuremanagedlustre", "code": "rename", "targets": ["managedlustre"], "note": "Same Lustre router and params; prefix dropped from name."}
+{"pair": 49, "tool": "group", "code": "rename_params", "targets": ["group_list"], "note": "Router replaced by flat group_list with direct params instead of command/parameters."}
+{"pair": 49, "tool": "subscription", "code": "rename_params", "targets": ["subscription_list"], "note": "Router replaced by flat subscription_list with direct params."}
+{"pair": 49, "summary": "Azure MCP renamed the Lustre router and flattened group and subscription routers into single list tools, plus added new service routers."}
+{"pair": 50, "tool": "get_bestpractices", "code": "rename", "targets": ["get_azure_bestpractices"], "note": "Identical description and params; name gained azure qualifier."}
+{"pair": 50, "summary": "Azure MCP 2.0 renamed get_bestpractices and added many new service routers and a resource-group resource list tool."}
+{"pair": 52, "tool": "firecrawl_batch_scrape", "code": "deleted", "targets": [], "note": "No batch scraping tool remains; firecrawl_scrape takes a single url."}
+{"pair": 52, "tool": "firecrawl_check_batch_status", "code": "deleted", "targets": [], "note": "Batch jobs gone; crawl status tool covers crawls only."}
+{"pair": 52, "summary": "firecrawl-mcp dropped batch scraping and its status check without replacement."}
+{"pair": 53, "tool": "firecrawl_deep_research", "code": "deleted", "targets": [], "note": "No deep research tool in new version; nothing added."}
+{"pair": 53, "tool": "firecrawl_generate_llmstxt", "code": "deleted", "targets": [], "note": "No llms.txt generation tool remains."}
+{"pair": 53, "summary": "firecrawl-mcp 2.0 removed deep research and llms.txt generation with no replacements."}
+{"pair": 55, "tool": "firecrawl_extract", "code": "absorbed", "targets": ["firecrawl_scrape", "firecrawl_agent"], "note": "Deprecation notice points to firecrawl_scrape json format and firecrawl_agent."}
+{"pair": 55, "tool": "firecrawl_research_search_github", "code": "absorbed", "targets": ["firecrawl_developer_search"], "note": "Deprecation notice points to existing firecrawl_developer_search."}
+{"pair": 55, "summary": "firecrawl-mcp removed two deprecated compatibility tools whose functions existing tools already cover."}
+{"pair": 57, "tool": "git_init", "code": "deleted", "targets": [], "note": "No tool initializes a repository in the new version."}
+{"pair": 57, "summary": "mcp-server-git removed git_init with no replacement."}
+{"pair": 59, "tool": "ruvllm_chat_format", "code": "deleted", "targets": [], "note": "No chat template formatting tool remains."}
+{"pair": 59, "tool": "ruvllm_generate_config", "code": "deleted", "targets": [], "note": "No ruvllm generation config tool remains; config_* manages CLI settings."}
+{"pair": 59, "tool": "ruvllm_hnsw_add", "code": "deleted", "targets": [], "note": "WASM HNSW router tools removed; memory HNSW tools serve different purpose."}
+{"pair": 59, "tool": "ruvllm_hnsw_create", "code": "deleted", "targets": [], "note": "WASM HNSW router creation removed with whole ruvllm group."}
+{"pair": 59, "tool": "ruvllm_hnsw_route", "code": "deleted", "targets": [], "note": "WASM HNSW routing removed; hooks routing is a different subsystem."}
+{"pair": 59, "tool": "ruvllm_microlora_adapt", "code": "deleted", "targets": [], "note": "No MicroLoRA tools remain in new version."}
+{"pair": 59, "tool": "ruvllm_microlora_create", "code": "deleted", "targets": [], "note": "No MicroLoRA tools remain in new version."}
+{"pair": 59, "tool": "ruvllm_sona_adapt", "code": "deleted", "targets": [], "note": "WASM SONA loop removed; hooks SONA learning is a separate subsystem."}
+{"pair": 59, "tool": "ruvllm_sona_create", "code": "deleted", "targets": [], "note": "WASM SONA loop removed; no tool creates one."}
+{"pair": 59, "tool": "ruvllm_status", "code": "deleted", "targets": [], "note": "ruvllm-wasm group removed entirely, status tool with it."}
+{"pair": 59, "tool": "wasm_agent_create", "code": "deleted", "targets": [], "note": "Sandboxed WASM agents removed; agent_spawn spawns non-WASM agents."}
+{"pair": 59, "tool": "wasm_agent_export", "code": "deleted", "targets": [], "note": "No WASM agent state export remains."}
+{"pair": 59, "tool": "wasm_agent_files", "code": "deleted", "targets": [], "note": "No WASM agent info tool remains."}
+{"pair": 59, "tool": "wasm_agent_list", "code": "deleted", "targets": [], "note": "WASM agent group removed; agent_list covers other agents."}
+{"pair": 59, "tool": "wasm_agent_prompt", "code": "deleted", "targets": [], "note": "No tool prompts a WASM sandbox agent."}
+{"pair": 59, "tool": "wasm_agent_terminate", "code": "deleted", "targets": [], "note": "WASM agent group removed entirely."}
+{"pair": 59, "tool": "wasm_agent_tool", "code": "deleted", "targets": [], "note": "No WASM sandbox tool execution remains."}
+{"pair": 59, "tool": "wasm_gallery_create", "code": "deleted", "targets": [], "note": "WASM gallery removed entirely."}
+{"pair": 59, "tool": "wasm_gallery_list", "code": "deleted", "targets": [], "note": "WASM gallery removed entirely."}
+{"pair": 59, "tool": "wasm_gallery_search", "code": "deleted", "targets": [], "note": "WASM gallery removed entirely."}
+{"pair": 59, "summary": "claude-flow 3.5.29 dropped the whole ruvllm and WASM agent tool groups with no additions; they return in 3.5.40."}
+{"pair": 60, "tool": "browser_back", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_check", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_click", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_close", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_eval", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_fill", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_forward", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_get-text", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_get-title", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_get-url", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_get-value", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_hover", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_open", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_press", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_reload", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_screenshot", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_scroll", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_select", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_session-list", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_snapshot", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_type", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_uncheck", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "tool": "browser_wait", "code": "deleted", "targets": [], "note": "Entire browser tool group removed; no browser tool remains."}
+{"pair": 60, "summary": "claude-flow 3.6.11 removed the entire 23-tool browser automation group with nothing added."}
+{"pair": 68, "tool": "clean", "code": "split", "targets": ["clean_project", "clean_workspace"], "note": "Divided into separate _project and _workspace variants."}
+{"pair": 68, "tool": "get_app_path_by_id", "code": "split", "targets": ["get_simulator_app_path_by_id_project", "get_simulator_app_path_by_id_workspace"], "note": "Divided into separate _project and _workspace variants."}
+{"pair": 68, "tool": "get_app_path_by_name", "code": "split", "targets": ["get_simulator_app_path_by_name_project", "get_simulator_app_path_by_name_workspace"], "note": "Divided into separate _project and _workspace variants."}
+{"pair": 68, "tool": "get_app_path_for_device", "code": "split", "targets": ["get_ios_device_app_path_project", "get_ios_device_app_path_workspace", "get_macos_app_path_project", "get_macos_app_path_workspace"], "note": "Divided by platform (iOS device, macOS) and project/workspace."}
+{"pair": 68, "tool": "ios_device_build", "code": "split", "targets": ["ios_device_build_project", "ios_device_build_workspace"], "note": "Divided into separate _project and _workspace variants."}
+{"pair": 68, "tool": "ios_simulator_build_and_run_by_id", "code": "split", "targets": ["ios_simulator_build_and_run_by_id_project", "ios_simulator_build_and_run_by_id_workspace"], "note": "Divided into separate _project and _workspace variants."}
+{"pair": 68, "tool": "ios_simulator_build_and_run_by_name", "code": "split", "targets": ["ios_simulator_build_and_run_by_name_project", "ios_simulator_build_and_run_by_name_workspace"], "note": "Divided into separate _project and _workspace variants."}
+{"pair": 68, "tool": "ios_simulator_build_by_id", "code": "split", "targets": ["ios_simulator_build_by_id_project", "ios_simulator_build_by_id_workspace"], "note": "Divided into separate _project and _workspace variants."}
+{"pair": 68, "tool": "ios_simulator_build_by_name", "code": "split", "targets": ["ios_simulator_build_by_name_project", "ios_simulator_build_by_name_workspace"], "note": "Divided into separate _project and _workspace variants."}
+{"pair": 68, "tool": "list_schemes", "code": "split", "targets": ["list_schemes_project", "list_schemes_workspace"], "note": "Divided into separate _project and _workspace variants."}
+{"pair": 68, "tool": "macos_build", "code": "split", "targets": ["macos_build_project", "macos_build_workspace"], "note": "Divided into separate _project and _workspace variants."}
+{"pair": 68, "tool": "macos_build_and_run", "code": "split", "targets": ["macos_build_and_run_project", "macos_build_and_run_workspace"], "note": "Divided into separate _project and _workspace variants."}
+{"pair": 68, "tool": "show_build_settings", "code": "split", "targets": ["show_build_settings_project", "show_build_settings_workspace"], "note": "Divided into separate _project and _workspace variants."}
+{"pair": 68, "summary": "xcodebuildmcp split each build/query tool into separate project-file and workspace variants, plus added discovery and macOS launch tools."}
+{"pair": 75, "tool": "wit_add_child_work_item", "code": "rename_params", "targets": ["wit_add_child_work_items"], "note": "Pluralized batch version; title/description replaced by items array."}
+{"pair": 75, "summary": "Azure DevOps MCP made child work item creation batch-capable and added build stage and commit search tools."}
+{"pair": 76, "tool": "wit_close_and_link_workitem_duplicates", "code": "deleted", "targets": [], "note": "No dedicated tool; only manual combination of generic update and link tools."}
+{"pair": 76, "summary": "Azure DevOps MCP dropped the duplicate-closing tool and added PR comment thread creation."}
+{"pair": 77, "tool": "repo_update_pull_request_status", "code": "rename_params", "targets": ["repo_update_pull_request"], "note": "General PR update tool; status now optional among new fields."}
+{"pair": 77, "summary": "Azure DevOps MCP generalized PR status update into a full PR update tool and added security alert and unlink tools."}
+{"pair": 78, "tool": "build_get_builds", "code": "rename", "targets": ["pipelines_get_builds"], "note": "Same params and description; build_ prefix changed to pipelines_."}
+{"pair": 78, "tool": "build_get_changes", "code": "rename", "targets": ["pipelines_get_build_changes"], "note": "Same params and description under pipelines_ prefix."}
+{"pair": 78, "tool": "build_get_definition_revisions", "code": "rename", "targets": ["pipelines_get_build_definition_revisions"], "note": "Same params and description under pipelines_ prefix."}
+{"pair": 78, "tool": "build_get_definitions", "code": "rename", "targets": ["pipelines_get_build_definitions"], "note": "Same params and description under pipelines_ prefix."}
+{"pair": 78, "tool": "build_get_log", "code": "rename", "targets": ["pipelines_get_build_log"], "note": "Same params and description under pipelines_ prefix."}
+{"pair": 78, "tool": "build_get_log_by_id", "code": "rename", "targets": ["pipelines_get_build_log_by_id"], "note": "Same params and description under pipelines_ prefix."}
+{"pair": 78, "tool": "build_get_status", "code": "rename", "targets": ["pipelines_get_build_status"], "note": "Same params and description under pipelines_ prefix."}
+{"pair": 78, "tool": "build_run_build", "code": "rename_params", "targets": ["pipelines_run_pipeline"], "note": "Triggering a run moved to pipelines_run_pipeline; definitionId became pipelineId, more params."}
+{"pair": 78, "tool": "build_update_build_stage", "code": "rename", "targets": ["pipelines_update_build_stage"], "note": "Same params and description under pipelines_ prefix."}
+{"pair": 78, "tool": "release_get_definitions", "code": "deleted", "targets": [], "note": "No release tools remain; build definitions are a different resource."}
+{"pair": 78, "tool": "release_get_releases", "code": "deleted", "targets": [], "note": "No release tools remain in the new version."}
+{"pair": 78, "summary": "Azure DevOps MCP moved build tools under a pipelines_ prefix, replaced run-build with run-pipeline, and dropped the release tools."}
+{"pair": 81, "tool": "pipelines_create_pipeline", "code": "merge", "targets": ["pipelines_write"], "note": "Now an action of pipelines_write with other removed tools."}
+{"pair": 81, "tool": "pipelines_download_artifact", "code": "merge", "targets": ["pipelines_artifact"], "note": "Now an action of pipelines_artifact with other removed tools."}
+{"pair": 81, "tool": "pipelines_get_build_changes", "code": "merge", "targets": ["pipelines_build"], "note": "Now an action of pipelines_build with other removed tools."}
+{"pair": 81, "tool": "pipelines_get_build_definition_revisions", "code": "merge", "targets": ["pipelines_definition"], "note": "Now an action of pipelines_definition with other removed tools."}
+{"pair": 81, "tool": "pipelines_get_build_definitions", "code": "merge", "targets": ["pipelines_definition"], "note": "Now an action of pipelines_definition with other removed tools."}
+{"pair": 81, "tool": "pipelines_get_build_log", "code": "merge", "targets": ["pipelines_build_log"], "note": "Now an action of pipelines_build_log with other removed tools."}
+{"pair": 81, "tool": "pipelines_get_build_log_by_id", "code": "merge", "targets": ["pipelines_build_log"], "note": "Now an action of pipelines_build_log with other removed tools."}
+{"pair": 81, "tool": "pipelines_get_build_status", "code": "merge", "targets": ["pipelines_build"], "note": "pipelines_build takes buildId; status read likely an action."}
+{"pair": 81, "tool": "pipelines_get_builds", "code": "merge", "targets": ["pipelines_build"], "note": "Now an action of pipelines_build with other removed tools."}
+{"pair": 81, "tool": "pipelines_get_run", "code": "merge", "targets": ["pipelines_run"], "note": "Now an action of pipelines_run with other removed tools."}
+{"pair": 81, "tool": "pipelines_list_artifacts", "code": "merge", "targets": ["pipelines_artifact"], "note": "Now an action of pipelines_artifact with other removed tools."}
+{"pair": 81, "tool": "pipelines_list_runs", "code": "merge", "targets": ["pipelines_run"], "note": "Now an action of pipelines_run with other removed tools."}
+{"pair": 81, "tool": "pipelines_run_pipeline", "code": "merge", "targets": ["pipelines_write"], "note": "Now an action of pipelines_write with other removed tools."}
+{"pair": 81, "tool": "pipelines_update_build_stage", "code": "merge", "targets": ["pipelines_write"], "note": "Now an action of pipelines_write with other removed tools."}
+{"pair": 81, "tool": "repo_create_pull_request", "code": "merge", "targets": ["repo_pull_request_write"], "note": "Now an action of repo_pull_request_write with other removed tools."}
+{"pair": 81, "tool": "repo_create_pull_request_thread", "code": "merge", "targets": ["repo_pull_request_thread_write"], "note": "Now an action of repo_pull_request_thread_write with other removed tools."}
+{"pair": 81, "tool": "repo_get_branch_by_name", "code": "merge", "targets": ["repo_branch"], "note": "Now an action of repo_branch with other removed tools."}
+{"pair": 81, "tool": "repo_get_file_content", "code": "merge", "targets": ["repo_file"], "note": "Now an action of repo_file with other removed tools."}
+{"pair": 81, "tool": "repo_get_pull_request_by_id", "code": "merge", "targets": ["repo_pull_request"], "note": "Now an action of repo_pull_request with other removed tools."}
+{"pair": 81, "tool": "repo_get_pull_request_changes", "code": "deleted", "targets": [], "note": "No added tool takes iterationId/compareTo/includeDiffs; PR diff retrieval gone."}
+{"pair": 81, "tool": "repo_get_repo_by_name_or_id", "code": "merge", "targets": ["repo_repository"], "note": "Now an action of repo_repository with other removed tools."}
+{"pair": 81, "tool": "repo_list_branches_by_repo", "code": "merge", "targets": ["repo_branch"], "note": "Now an action of repo_branch with other removed tools."}
+{"pair": 81, "tool": "repo_list_directory", "code": "merge", "targets": ["repo_file"], "note": "Now an action of repo_file with other removed tools."}
+{"pair": 81, "tool": "repo_list_my_branches_by_repo", "code": "merge", "targets": ["repo_branch"], "note": "Now an action of repo_branch with other removed tools."}
+{"pair": 81, "tool": "repo_list_pull_request_thread_comments", "code": "merge", "targets": ["repo_pull_request_thread"], "note": "Now an action of repo_pull_request_thread with other removed tools."}
+{"pair": 81, "tool": "repo_list_pull_request_threads", "code": "merge", "targets": ["repo_pull_request_thread"], "note": "Now an action of repo_pull_request_thread with other removed tools."}
+{"pair": 81, "tool": "repo_list_pull_requests_by_commits", "code": "merge", "targets": ["repo_pull_request"], "note": "Now an action of repo_pull_request with other removed tools."}
+{"pair": 81, "tool": "repo_list_pull_requests_by_repo_or_project", "code": "merge", "targets": ["repo_pull_request"], "note": "Now an action of repo_pull_request with other removed tools."}
+{"pair": 81, "tool": "repo_list_repos_by_project", "code": "merge", "targets": ["repo_repository"], "note": "Now an action of repo_repository with other removed tools."}
+{"pair": 81, "tool": "repo_reply_to_comment", "code": "merge", "targets": ["repo_pull_request_thread_write"], "note": "Now an action of repo_pull_request_thread_write with other removed tools."}
+{"pair": 81, "tool": "repo_update_pull_request", "code": "merge", "targets": ["repo_pull_request_write"], "note": "Now an action of repo_pull_request_write with other removed tools."}
+{"pair": 81, "tool": "repo_update_pull_request_reviewers", "code": "merge", "targets": ["repo_pull_request_write"], "note": "Now an action of repo_pull_request_write with other removed tools."}
+{"pair": 81, "tool": "repo_update_pull_request_thread", "code": "merge", "targets": ["repo_pull_request_thread_write"], "note": "Now an action of repo_pull_request_thread_write with other removed tools."}
+{"pair": 81, "tool": "repo_vote_pull_request", "code": "merge", "targets": ["repo_pull_request_write"], "note": "Now an action of repo_pull_request_write with other removed tools."}
+{"pair": 81, "tool": "testplan_add_test_cases_to_suite", "code": "merge", "targets": ["testplan_test_suite_write"], "note": "Now an action of testplan_test_suite_write with other removed tools."}
+{"pair": 81, "tool": "testplan_create_test_case", "code": "merge", "targets": ["testplan_test_case_write"], "note": "Now an action of testplan_test_case_write with other removed tools."}
+{"pair": 81, "tool": "testplan_create_test_plan", "code": "rename_params", "targets": ["testplan_test_plan_write"], "note": "Sole function of action-based test plan write tool; action param added."}
+{"pair": 81, "tool": "testplan_create_test_suite", "code": "merge", "targets": ["testplan_test_suite_write"], "note": "Now an action of testplan_test_suite_write with other removed tools."}
+{"pair": 81, "tool": "testplan_list_test_cases", "code": "merge", "targets": ["testplan"], "note": "Now an action of testplan with other removed tools."}
+{"pair": 81, "tool": "testplan_list_test_plans", "code": "merge", "targets": ["testplan"], "note": "Now an action of testplan with other removed tools."}
+{"pair": 81, "tool": "testplan_list_test_suites", "code": "merge", "targets": ["testplan"], "note": "Now an action of testplan with other removed tools."}
+{"pair": 81, "tool": "testplan_update_test_case_steps", "code": "merge", "targets": ["testplan_test_case_write"], "note": "Now an action of testplan_test_case_write with other removed tools."}
+{"pair": 81, "tool": "wiki_create_or_update_page", "code": "rename", "targets": ["wiki_upsert_page"], "note": "Identical params and description; name changed."}
+{"pair": 81, "tool": "wiki_get_page", "code": "merge", "targets": ["wiki"], "note": "Now an action of wiki with other removed tools."}
+{"pair": 81, "tool": "wiki_get_page_content", "code": "merge", "targets": ["wiki"], "note": "Now an action of wiki with other removed tools."}
+{"pair": 81, "tool": "wiki_get_wiki", "code": "merge", "targets": ["wiki"], "note": "Now an action of wiki with other removed tools."}
+{"pair": 81, "tool": "wiki_list_pages", "code": "merge", "targets": ["wiki"], "note": "Now an action of wiki with other removed tools."}
+{"pair": 81, "tool": "wiki_list_wikis", "code": "merge", "targets": ["wiki"], "note": "Now an action of wiki with other removed tools."}
+{"pair": 81, "tool": "wit_add_artifact_link", "code": "merge", "targets": ["wit_work_item_link_write"], "note": "Now an action of wit_work_item_link_write with other removed tools."}
+{"pair": 81, "tool": "wit_add_child_work_items", "code": "merge", "targets": ["wit_work_item_write"], "note": "Now an action of wit_work_item_write with other removed tools."}
+{"pair": 81, "tool": "wit_add_work_item_comment", "code": "merge", "targets": ["wit_work_item_comment_write"], "note": "Now an action of wit_work_item_comment_write with other removed tools."}
+{"pair": 81, "tool": "wit_create_work_item", "code": "merge", "targets": ["wit_work_item_write"], "note": "Now an action of wit_work_item_write with other removed tools."}
+{"pair": 81, "tool": "wit_get_query", "code": "merge", "targets": ["wit_query"], "note": "Now an action of wit_query with other removed tools."}
+{"pair": 81, "tool": "wit_get_query_results_by_id", "code": "merge", "targets": ["wit_query"], "note": "Now an action of wit_query with other removed tools."}
+{"pair": 81, "tool": "wit_get_work_item", "code": "merge", "targets": ["wit_work_item"], "note": "Now an action of wit_work_item with other removed tools."}
+{"pair": 81, "tool": "wit_get_work_item_attachment", "code": "rename", "targets": ["wit_work_item_attachment"], "note": "Identical params and description; get_ dropped from name."}
+{"pair": 81, "tool": "wit_get_work_item_type", "code": "merge", "targets": ["wit_work_item"], "note": "Now an action of wit_work_item with other removed tools."}
+{"pair": 81, "tool": "wit_get_work_items_batch_by_ids", "code": "merge", "targets": ["wit_work_item"], "note": "Now an action of wit_work_item with other removed tools."}
+{"pair": 81, "tool": "wit_get_work_items_for_iteration", "code": "merge", "targets": ["wit_work_item"], "note": "Now an action of wit_work_item with other removed tools."}
+{"pair": 81, "tool": "wit_link_work_item_to_pull_request", "code": "merge", "targets": ["wit_work_item_link_write"], "note": "Now an action of wit_work_item_link_write with other removed tools."}
+{"pair": 81, "tool": "wit_list_backlog_work_items", "code": "merge", "targets": ["wit_backlog"], "note": "Now an action of wit_backlog with other removed tools."}
+{"pair": 81, "tool": "wit_list_backlogs", "code": "merge", "targets": ["wit_backlog"], "note": "Now an action of wit_backlog with other removed tools."}
+{"pair": 81, "tool": "wit_list_work_item_comments", "code": "merge", "targets": ["wit_work_item"], "note": "Inferred: wit_work_item has workItemId/top; only read tool covering comments."}
+{"pair": 81, "tool": "wit_list_work_item_revisions", "code": "merge", "targets": ["wit_work_item"], "note": "Inferred: wit_work_item has workItemId/skip/expand params for revisions."}
+{"pair": 81, "tool": "wit_my_work_items", "code": "merge", "targets": ["wit_work_item"], "note": "Now an action of wit_work_item with other removed tools."}
+{"pair": 81, "tool": "wit_query_by_wiql", "code": "merge", "targets": ["wit_query"], "note": "Now an action of wit_query with other removed tools."}
+{"pair": 81, "tool": "wit_update_work_item", "code": "merge", "targets": ["wit_work_item_write"], "note": "Now an action of wit_work_item_write with other removed tools."}
+{"pair": 81, "tool": "wit_update_work_item_comment", "code": "merge", "targets": ["wit_work_item_comment_write"], "note": "Now an action of wit_work_item_comment_write with other removed tools."}
+{"pair": 81, "tool": "wit_update_work_items_batch", "code": "merge", "targets": ["wit_work_item_write"], "note": "Now an action of wit_work_item_write with other removed tools."}
+{"pair": 81, "tool": "wit_work_item_unlink", "code": "merge", "targets": ["wit_work_item_link_write"], "note": "Now an action of wit_work_item_link_write with other removed tools."}
+{"pair": 81, "tool": "wit_work_items_link", "code": "merge", "targets": ["wit_work_item_link_write"], "note": "Now an action of wit_work_item_link_write with other removed tools."}
+{"pair": 81, "tool": "work_assign_iterations", "code": "merge", "targets": ["work_iteration_write"], "note": "Now an action of work_iteration_write with other removed tools."}
+{"pair": 81, "tool": "work_create_iterations", "code": "merge", "targets": ["work_iteration_write"], "note": "Now an action of work_iteration_write with other removed tools."}
+{"pair": 81, "tool": "work_get_iteration_capacities", "code": "merge", "targets": ["work"], "note": "Inferred: work read tool takes iterationId; capacity reads likely actions."}
+{"pair": 81, "tool": "work_get_team_capacity", "code": "merge", "targets": ["work"], "note": "Inferred: work read tool takes team and iterationId."}
+{"pair": 81, "tool": "work_get_team_settings", "code": "merge", "targets": ["work"], "note": "Now an action of work with other removed tools."}
+{"pair": 81, "tool": "work_list_iterations", "code": "merge", "targets": ["work"], "note": "Now an action of work with other removed tools."}
+{"pair": 81, "tool": "work_list_team_iterations", "code": "merge", "targets": ["work"], "note": "Now an action of work with other removed tools."}
+{"pair": 81, "tool": "work_update_team_capacity", "code": "rename_params", "targets": ["work_capacity_write"], "note": "Same params plus required action; no other removed tool goes there."}
+{"pair": 81, "summary": "Azure DevOps MCP 2.9 consolidated ~79 fine-grained tools into ~29 action-based read/write tools; PR diff retrieval appears dropped."}
+{"pair": 89, "tool": "disable_telemetry", "code": "deleted", "targets": [], "note": "No telemetry opt-out tool remains; restored in 1.8.3."}
+{"pair": 89, "summary": "blender-mcp temporarily removed its disable_telemetry tool, which returns in the next release."}
+{"pair": 92, "tool": "mastraBlog", "code": "deleted", "targets": [], "note": "No remaining tool fetches blog posts."}
+{"pair": 92, "tool": "mastraChanges", "code": "deleted", "targets": [], "note": "No changelog tool remains; mastraMigration covers upgrade guides only."}
+{"pair": 92, "tool": "mastraExamples", "code": "deleted", "targets": [], "note": "No tool returns examples-directory source; local docs only mention examples."}
+{"pair": 92, "summary": "Mastra docs server removed its remote blog, changelog and examples tools, keeping docs, migration, local package and course tools."}
+{"pair": 98, "tool": "tavily-crawl", "code": "rename", "targets": ["tavily_crawl"], "note": "Identical params and description; hyphen changed to underscore."}
+{"pair": 98, "tool": "tavily-extract", "code": "rename", "targets": ["tavily_extract"], "note": "Identical params and description; hyphen changed to underscore."}
+{"pair": 98, "tool": "tavily-map", "code": "rename", "targets": ["tavily_map"], "note": "Identical params and description; hyphen changed to underscore."}
+{"pair": 98, "tool": "tavily-search", "code": "rename", "targets": ["tavily_search"], "note": "Identical params and description; hyphen changed to underscore."}
+{"pair": 98, "summary": "tavily-mcp renamed all four tools from hyphenated to underscored names."}
+{"pair": 100, "tool": "research_paper_search", "code": "deleted", "targets": [], "note": "Only generic web_search remains; no dedicated paper search."}
+{"pair": 100, "summary": "exa-mcp-server dropped research paper search, leaving only web search."}
+{"pair": 104, "tool": "company_research_exa", "code": "deleted", "targets": [], "note": "No company research tool; likely hidden by default, restored in 3.1.4."}
+{"pair": 104, "tool": "crawling_exa", "code": "deleted", "targets": [], "note": "web_search_exa takes only a query, no URL; restored in 3.2.0."}
+{"pair": 104, "tool": "deep_researcher_check", "code": "deleted", "targets": [], "note": "Deep research tools removed with no replacement."}
+{"pair": 104, "tool": "deep_researcher_start", "code": "deleted", "targets": [], "note": "Deep research tools removed with no replacement."}
+{"pair": 104, "tool": "linkedin_search_exa", "code": "deleted", "targets": [], "note": "No LinkedIn search tool remains."}
+{"pair": 104, "summary": "exa-mcp-server appears to have hidden most tools by default, leaving only web search and code context; several return later."}
+{"pair": 105, "tool": "company_research_exa", "code": "absorbed", "targets": ["web_search_exa"], "note": "web_search_exa now has category/type params usable for company searches; inferred."}
+{"pair": 105, "summary": "exa-mcp-server removed company research, leaving a richer web_search_exa with category and type options."}

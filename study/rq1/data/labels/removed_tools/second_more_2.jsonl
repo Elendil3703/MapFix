@@ -1,0 +1,248 @@
+{"pair": 9, "tool": "get-library-docs", "code": "rename_params", "targets": ["query-docs"], "note": "Same docs-fetch role; params changed to libraryId and required query, mode/topic/page dropped."}
+{"pair": 9, "summary": "Context7 2.0 replaced get-library-docs with query-docs taking a free-text query."}
+{"pair": 10, "tool": "emulate_cpu", "code": "merge", "targets": ["emulate"], "note": "CPU throttling now cpuThrottlingRate parameter of emulate, shared with network."}
+{"pair": 10, "tool": "emulate_network", "code": "merge", "targets": ["emulate"], "note": "Network throttling now networkConditions parameter of emulate."}
+{"pair": 10, "tool": "navigate_page_history", "code": "absorbed", "targets": ["navigate_page"], "note": "navigate_page gained type parameter for back/forward history navigation."}
+{"pair": 10, "summary": "Emulation tools merged into emulate, history navigation folded into navigate_page, press_key added."}
+{"pair": 11, "tool": "take_memory_snapshot", "code": "rename", "targets": ["take_heapsnapshot"], "note": "Identical description and params, only the name changed."}
+{"pair": 11, "summary": "take_memory_snapshot renamed to take_heapsnapshot."}
+{"pair": 17, "tool": "enable_cache_components", "code": "deleted", "targets": [], "note": "No remaining tool performs Cache Components migration."}
+{"pair": 17, "tool": "init", "code": "deleted", "targets": [], "note": "Session-initialization tool dropped with no replacement."}
+{"pair": 17, "tool": "upgrade_nextjs_16", "code": "deleted", "targets": [], "note": "No remaining tool guides the Next.js 16 upgrade."}
+{"pair": 17, "summary": "next-devtools-mcp dropped its init and migration/upgrade guide tools, keeping docs and runtime tools."}
+{"pair": 23, "tool": "add_pull_request_review_comment", "code": "rename_params", "targets": ["add_pull_request_review_comment_to_pending_review"], "note": "Review comment now added to pending review; params camelCased, in_reply_to/commit_id dropped."}
+{"pair": 23, "tool": "create_pull_request_review", "code": "split", "targets": ["create_and_submit_pull_request_review", "create_pending_pull_request_review", "submit_pending_pull_request_review"], "note": "Single review creation split into create-and-submit versus pending create/submit workflow."}
+{"pair": 23, "summary": "GitHub MCP replaced one-shot PR review tools with a pending-review workflow and added notification tools."}
+{"pair": 31, "tool": "onpush-zoneless-migration", "code": "rename", "targets": ["onpush_zoneless_migration"], "note": "Hyphens replaced by underscores; identical params and description."}
+{"pair": 31, "summary": "Angular CLI MCP renamed onpush-zoneless-migration to snake_case."}
+{"pair": 40, "tool": "get_file", "code": "merge", "targets": ["get_figma_data"], "note": "Whole-file layout now get_figma_data without nodeId, shared with get_node."}
+{"pair": 40, "tool": "get_image", "code": "rename_params", "targets": ["download_figma_images"], "note": "Image download now takes nodes list instead of nodeId/fileName."}
+{"pair": 40, "tool": "get_node", "code": "merge", "targets": ["get_figma_data"], "note": "Node layout now get_figma_data with optional nodeId."}
+{"pair": 40, "summary": "Figma MCP merged file and node layout tools into get_figma_data and renamed image download."}
+{"pair": 43, "tool": "azmcp-monitor-log-query", "code": "rename", "targets": ["azmcp-monitor-workspace-log-query"], "note": "Identical params and description; resource-log-query is a new separate capability."}
+{"pair": 43, "summary": "Azure MCP renamed workspace log query and added resource log query, metrics and bicep schema tools."}
+{"pair": 46, "tool": "azmcp_aks_cluster_list", "code": "rename_params", "targets": ["aks"], "note": "Only tool of its area; now aks router with intent/command/parameters."}
+{"pair": 46, "tool": "azmcp_appconfig_account_list", "code": "merge", "targets": ["appconfig"], "note": "Now a sub command of appconfig router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_appconfig_kv_delete", "code": "merge", "targets": ["appconfig"], "note": "Now a sub command of appconfig router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_appconfig_kv_list", "code": "merge", "targets": ["appconfig"], "note": "Now a sub command of appconfig router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_appconfig_kv_lock", "code": "merge", "targets": ["appconfig"], "note": "Now a sub command of appconfig router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_appconfig_kv_set", "code": "merge", "targets": ["appconfig"], "note": "Now a sub command of appconfig router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_appconfig_kv_show", "code": "merge", "targets": ["appconfig"], "note": "Now a sub command of appconfig router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_appconfig_kv_unlock", "code": "merge", "targets": ["appconfig"], "note": "Now a sub command of appconfig router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_azureterraformbestpractices_get", "code": "rename_params", "targets": ["azureterraformbestpractices"], "note": "Only tool of its area; now azureterraformbestpractices router with intent/command/parameters."}
+{"pair": 46, "tool": "azmcp_bestpractices_azurefunctions_get-code-generation", "code": "merge", "targets": ["bestpractices"], "note": "Now a sub command of bestpractices router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_bestpractices_azurefunctions_get-deployment", "code": "merge", "targets": ["bestpractices"], "note": "Now a sub command of bestpractices router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_bestpractices_general_get", "code": "merge", "targets": ["bestpractices"], "note": "Now a sub command of bestpractices router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_bicepschema_get", "code": "rename_params", "targets": ["bicepschema"], "note": "Only tool of its area; now bicepschema router with intent/command/parameters."}
+{"pair": 46, "tool": "azmcp_cosmos_account_list", "code": "merge", "targets": ["cosmos"], "note": "Now a sub command of cosmos router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_cosmos_database_container_item_query", "code": "merge", "targets": ["cosmos"], "note": "Now a sub command of cosmos router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_cosmos_database_container_list", "code": "merge", "targets": ["cosmos"], "note": "Now a sub command of cosmos router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_cosmos_database_list", "code": "merge", "targets": ["cosmos"], "note": "Now a sub command of cosmos router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_datadog_monitoredresources_list", "code": "rename_params", "targets": ["datadog"], "note": "Only tool of its area; now datadog router with intent/command/parameters."}
+{"pair": 46, "tool": "azmcp_extension_az", "code": "rename", "targets": ["extension_az"], "note": "azmcp_ prefix dropped; params and description identical."}
+{"pair": 46, "tool": "azmcp_extension_azd", "code": "rename", "targets": ["extension_azd"], "note": "azmcp_ prefix dropped; params and description identical."}
+{"pair": 46, "tool": "azmcp_extension_azqr", "code": "rename", "targets": ["extension_azqr"], "note": "azmcp_ prefix dropped; params and description identical."}
+{"pair": 46, "tool": "azmcp_foundry_models_deploy", "code": "merge", "targets": ["foundry"], "note": "Now a sub command of foundry router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_foundry_models_deployments_list", "code": "merge", "targets": ["foundry"], "note": "Now a sub command of foundry router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_foundry_models_list", "code": "merge", "targets": ["foundry"], "note": "Now a sub command of foundry router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_grafana_list", "code": "rename_params", "targets": ["grafana"], "note": "Only tool of its area; now grafana router with intent/command/parameters."}
+{"pair": 46, "tool": "azmcp_group_list", "code": "rename_params", "targets": ["group"], "note": "Only tool of its area; now group router with intent/command/parameters."}
+{"pair": 46, "tool": "azmcp_keyvault_key_create", "code": "merge", "targets": ["keyvault"], "note": "Now a sub command of keyvault router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_keyvault_key_get", "code": "merge", "targets": ["keyvault"], "note": "Now a sub command of keyvault router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_keyvault_key_list", "code": "merge", "targets": ["keyvault"], "note": "Now a sub command of keyvault router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_keyvault_secret_get", "code": "merge", "targets": ["keyvault"], "note": "Now a sub command of keyvault router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_kusto_cluster_get", "code": "merge", "targets": ["kusto"], "note": "Now a sub command of kusto router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_kusto_cluster_list", "code": "merge", "targets": ["kusto"], "note": "Now a sub command of kusto router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_kusto_database_list", "code": "merge", "targets": ["kusto"], "note": "Now a sub command of kusto router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_kusto_query", "code": "merge", "targets": ["kusto"], "note": "Now a sub command of kusto router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_kusto_sample", "code": "merge", "targets": ["kusto"], "note": "Now a sub command of kusto router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_kusto_table_list", "code": "merge", "targets": ["kusto"], "note": "Now a sub command of kusto router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_kusto_table_schema", "code": "merge", "targets": ["kusto"], "note": "Now a sub command of kusto router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_loadtesting_test_create", "code": "merge", "targets": ["loadtesting"], "note": "Now a sub command of loadtesting router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_loadtesting_test_get", "code": "merge", "targets": ["loadtesting"], "note": "Now a sub command of loadtesting router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_loadtesting_testresource_create", "code": "merge", "targets": ["loadtesting"], "note": "Now a sub command of loadtesting router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_loadtesting_testresource_list", "code": "merge", "targets": ["loadtesting"], "note": "Now a sub command of loadtesting router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_loadtesting_testrun_create", "code": "merge", "targets": ["loadtesting"], "note": "Now a sub command of loadtesting router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_loadtesting_testrun_get", "code": "merge", "targets": ["loadtesting"], "note": "Now a sub command of loadtesting router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_loadtesting_testrun_list", "code": "merge", "targets": ["loadtesting"], "note": "Now a sub command of loadtesting router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_loadtesting_testrun_update", "code": "merge", "targets": ["loadtesting"], "note": "Now a sub command of loadtesting router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_marketplace_product_get", "code": "rename_params", "targets": ["marketplace"], "note": "Only tool of its area; now marketplace router with intent/command/parameters."}
+{"pair": 46, "tool": "azmcp_monitor_healthmodels_entity_gethealth", "code": "merge", "targets": ["monitor"], "note": "Now a sub command of monitor router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_monitor_metrics_definitions", "code": "merge", "targets": ["monitor"], "note": "Now a sub command of monitor router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_monitor_metrics_query", "code": "merge", "targets": ["monitor"], "note": "Now a sub command of monitor router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_monitor_resource_log_query", "code": "merge", "targets": ["monitor"], "note": "Now a sub command of monitor router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_monitor_table_list", "code": "merge", "targets": ["monitor"], "note": "Now a sub command of monitor router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_monitor_table_type_list", "code": "merge", "targets": ["monitor"], "note": "Now a sub command of monitor router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_monitor_workspace_list", "code": "merge", "targets": ["monitor"], "note": "Now a sub command of monitor router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_monitor_workspace_log_query", "code": "merge", "targets": ["monitor"], "note": "Now a sub command of monitor router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_postgres_database_list", "code": "merge", "targets": ["postgres"], "note": "Now a sub command of postgres router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_postgres_database_query", "code": "merge", "targets": ["postgres"], "note": "Now a sub command of postgres router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_postgres_server_config", "code": "merge", "targets": ["postgres"], "note": "Now a sub command of postgres router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_postgres_server_list", "code": "merge", "targets": ["postgres"], "note": "Now a sub command of postgres router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_postgres_server_param", "code": "merge", "targets": ["postgres"], "note": "Now a sub command of postgres router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_postgres_server_setparam", "code": "merge", "targets": ["postgres"], "note": "Now a sub command of postgres router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_postgres_table_list", "code": "merge", "targets": ["postgres"], "note": "Now a sub command of postgres router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_postgres_table_schema", "code": "merge", "targets": ["postgres"], "note": "Now a sub command of postgres router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_redis_cache_accesspolicy_list", "code": "merge", "targets": ["redis"], "note": "Now a sub command of redis router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_redis_cache_list", "code": "merge", "targets": ["redis"], "note": "Now a sub command of redis router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_redis_cluster_database_list", "code": "merge", "targets": ["redis"], "note": "Now a sub command of redis router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_redis_cluster_list", "code": "merge", "targets": ["redis"], "note": "Now a sub command of redis router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_role_assignment_list", "code": "rename_params", "targets": ["role"], "note": "Only tool of its area; now role router with intent/command/parameters."}
+{"pair": 46, "tool": "azmcp_search_index_describe", "code": "merge", "targets": ["search"], "note": "Now a sub command of search router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_search_index_list", "code": "merge", "targets": ["search"], "note": "Now a sub command of search router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_search_index_query", "code": "merge", "targets": ["search"], "note": "Now a sub command of search router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_search_service_list", "code": "merge", "targets": ["search"], "note": "Now a sub command of search router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_servicebus_queue_details", "code": "merge", "targets": ["servicebus"], "note": "Now a sub command of servicebus router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_servicebus_topic_details", "code": "merge", "targets": ["servicebus"], "note": "Now a sub command of servicebus router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_servicebus_topic_subscription_details", "code": "merge", "targets": ["servicebus"], "note": "Now a sub command of servicebus router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_sql_db_show", "code": "merge", "targets": ["sql"], "note": "Now a sub command of sql router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_sql_elastic-pool_list", "code": "merge", "targets": ["sql"], "note": "Now a sub command of sql router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_sql_server_entra-admin_list", "code": "merge", "targets": ["sql"], "note": "Now a sub command of sql router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_sql_server_firewall-rule_list", "code": "merge", "targets": ["sql"], "note": "Now a sub command of sql router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_storage_account_list", "code": "merge", "targets": ["storage"], "note": "Now a sub command of storage router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_storage_blob_container_details", "code": "merge", "targets": ["storage"], "note": "Now a sub command of storage router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_storage_blob_container_list", "code": "merge", "targets": ["storage"], "note": "Now a sub command of storage router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_storage_blob_list", "code": "merge", "targets": ["storage"], "note": "Now a sub command of storage router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_storage_datalake_file-system_list-paths", "code": "merge", "targets": ["storage"], "note": "Now a sub command of storage router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_storage_table_list", "code": "merge", "targets": ["storage"], "note": "Now a sub command of storage router, selected by command parameter."}
+{"pair": 46, "tool": "azmcp_subscription_list", "code": "rename_params", "targets": ["subscription"], "note": "Only tool of its area; now subscription router with intent/command/parameters."}
+{"pair": 46, "summary": "Azure MCP 0.5.0 collapsed per-operation tools into per-service hierarchical command routers and dropped the azmcp_ prefix on extensions."}
+{"pair": 47, "tool": "bestpractices", "code": "rename", "targets": ["get_bestpractices"], "note": "Identical params and description; get_ prefix added to name."}
+{"pair": 47, "summary": "Azure MCP renamed bestpractices router to get_bestpractices."}
+{"pair": 51, "tool": "extension_azqr", "code": "deleted", "targets": [], "note": "No added or unchanged tool runs Azure Quick Review compliance reports."}
+{"pair": 51, "summary": "Azure MCP 3.0 dropped the azqr extension and added several new service routers."}
+{"pair": 52, "tool": "firecrawl_batch_scrape", "code": "deleted", "targets": [], "note": "No remaining tool scrapes a list of URLs as a batch job."}
+{"pair": 52, "tool": "firecrawl_check_batch_status", "code": "deleted", "targets": [], "note": "Batch jobs gone; crawl status checker covers crawl jobs only."}
+{"pair": 52, "summary": "firecrawl-mcp 1.8.0 removed batch scraping and its status check without replacement."}
+{"pair": 54, "tool": "firecrawl_browser_create", "code": "absorbed", "targets": ["firecrawl_scrape", "firecrawl_interact"], "note": "Deprecated in favor of scrape+interact, which opens a live session implicitly."}
+{"pair": 54, "tool": "firecrawl_browser_delete", "code": "absorbed", "targets": ["firecrawl_interact_stop"], "note": "Ending a browser session now done by existing firecrawl_interact_stop."}
+{"pair": 54, "tool": "firecrawl_browser_execute", "code": "absorbed", "targets": ["firecrawl_interact"], "note": "firecrawl_interact accepts code/language to run in the live session."}
+{"pair": 54, "tool": "firecrawl_browser_list", "code": "deleted", "targets": [], "note": "No remaining tool lists browser or interact sessions."}
+{"pair": 54, "summary": "firecrawl-mcp removed deprecated browser-session tools, steering users to existing scrape and interact tools."}
+{"pair": 60, "tool": "browser_back", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_check", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_click", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_close", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_eval", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_fill", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_forward", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_get-text", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_get-title", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_get-url", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_get-value", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_hover", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_open", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_press", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_reload", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_screenshot", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_scroll", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_select", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_session-list", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_snapshot", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_type", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_uncheck", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "tool": "browser_wait", "code": "deleted", "targets": [], "note": "Whole browser_* group removed; no remaining tool drives a browser."}
+{"pair": 60, "summary": "claude-flow CLI 3.6.11 removed its entire browser automation tool group with no replacement."}
+{"pair": 63, "tool": "dataconnect_info", "code": "rename", "targets": ["dataconnect_list_services"], "note": "Both list local and deployed Data Connect resources; no params either side."}
+{"pair": 63, "summary": "firebase-tools renamed dataconnect_info to dataconnect_list_services and added login/logout tools."}
+{"pair": 66, "tool": "crashlytics_batch_get_events", "code": "deleted", "targets": [], "note": "Entire crashlytics_* group gone; no remaining tool covers Crashlytics."}
+{"pair": 66, "tool": "crashlytics_create_note", "code": "deleted", "targets": [], "note": "Entire crashlytics_* group gone; no remaining tool covers Crashlytics."}
+{"pair": 66, "tool": "crashlytics_delete_note", "code": "deleted", "targets": [], "note": "Entire crashlytics_* group gone; no remaining tool covers Crashlytics."}
+{"pair": 66, "tool": "crashlytics_get_issue", "code": "deleted", "targets": [], "note": "Entire crashlytics_* group gone; no remaining tool covers Crashlytics."}
+{"pair": 66, "tool": "crashlytics_get_top_android_devices", "code": "deleted", "targets": [], "note": "Entire crashlytics_* group gone; no remaining tool covers Crashlytics."}
+{"pair": 66, "tool": "crashlytics_get_top_apple_devices", "code": "deleted", "targets": [], "note": "Entire crashlytics_* group gone; no remaining tool covers Crashlytics."}
+{"pair": 66, "tool": "crashlytics_get_top_issues", "code": "deleted", "targets": [], "note": "Entire crashlytics_* group gone; no remaining tool covers Crashlytics."}
+{"pair": 66, "tool": "crashlytics_get_top_operating_systems", "code": "deleted", "targets": [], "note": "Entire crashlytics_* group gone; no remaining tool covers Crashlytics."}
+{"pair": 66, "tool": "crashlytics_get_top_variants", "code": "deleted", "targets": [], "note": "Entire crashlytics_* group gone; no remaining tool covers Crashlytics."}
+{"pair": 66, "tool": "crashlytics_get_top_versions", "code": "deleted", "targets": [], "note": "Entire crashlytics_* group gone; no remaining tool covers Crashlytics."}
+{"pair": 66, "tool": "crashlytics_list_events", "code": "deleted", "targets": [], "note": "Entire crashlytics_* group gone; no remaining tool covers Crashlytics."}
+{"pair": 66, "tool": "crashlytics_list_notes", "code": "deleted", "targets": [], "note": "Entire crashlytics_* group gone; no remaining tool covers Crashlytics."}
+{"pair": 66, "tool": "crashlytics_update_issue", "code": "deleted", "targets": [], "note": "Entire crashlytics_* group gone; no remaining tool covers Crashlytics."}
+{"pair": 66, "summary": "firebase-tools 14.21.0 dropped all Crashlytics tools from the listing, possibly hidden or gated rather than truly removed."}
+{"pair": 67, "tool": "dataconnect_execute", "code": "split", "targets": ["dataconnect_execute_graphql", "dataconnect_execute_in_emulator"], "note": "use_emulator choice split: deployed service via execute_graphql, local via execute_in_emulator."}
+{"pair": 67, "summary": "firebase-tools split Data Connect execution into deployed and emulator tools and added query/schema generation and location tools."}
+{"pair": 71, "tool": "reset_network_condition", "code": "deleted", "targets": [], "note": "Network simulation gone; sim_statusbar clear only resets status bar indicator."}
+{"pair": 71, "tool": "set_network_condition", "code": "deleted", "targets": [], "note": "Latency/loss profiles not offered; sim_statusbar only changes cosmetic network indicator."}
+{"pair": 71, "summary": "xcodebuildmcp dropped network-condition simulation, added status bar override, tool discovery, diagnostics and name-based simulator app tools."}
+{"pair": 73, "tool": "build_device", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "build_macos", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "build_run_macos", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "button", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "describe_ui", "code": "rename", "targets": ["snapshot_ui"], "note": "Same view-hierarchy-with-frames function, no params either side."}
+{"pair": 73, "tool": "doctor", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "erase_sims", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "gesture", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "get_device_app_path", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "get_mac_app_path", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "get_mac_bundle_id", "code": "deleted", "targets": [], "note": "macOS tools gone; get_app_bundle_id pre-existed and targets iOS-family bundles."}
+{"pair": 73, "tool": "install_app_device", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "key_press", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "key_sequence", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "launch_app_device", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "launch_mac_app", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "list_devices", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "long_press", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "reset_sim_location", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "scaffold_ios_project", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "scaffold_macos_project", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "session-clear-defaults", "code": "rename", "targets": ["session_clear_defaults"], "note": "Hyphens to underscores; identical params."}
+{"pair": 73, "tool": "session-set-defaults", "code": "rename_params", "targets": ["session_set_defaults"], "note": "Hyphens to underscores; new keys like derivedDataPath, bundleId, persist."}
+{"pair": 73, "tool": "session-show-defaults", "code": "rename", "targets": ["session_show_defaults"], "note": "Hyphens to underscores; no params either side."}
+{"pair": 73, "tool": "set_sim_appearance", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "set_sim_location", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "sim_statusbar", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "start_device_log_cap", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "stop_app_device", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "stop_device_log_cap", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "stop_mac_app", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "swift_package_build", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "swift_package_clean", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "swift_package_list", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "swift_package_run", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "swift_package_stop", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "swift_package_test", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "swipe", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "tap", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "test_device", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "test_macos", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "touch", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "tool": "type_text", "code": "deleted", "targets": [], "note": "No simulator-workflow tool in 2.0 offers this device/macOS/UI/SPM function."}
+{"pair": 73, "summary": "xcodebuildmcp 2.0 exposes only the simulator workflow by default, hiding device, macOS, UI-automation and SPM tools; session tools snake_cased."}
+{"pair": 78, "tool": "build_get_builds", "code": "rename", "targets": ["pipelines_get_builds"], "note": "build_ prefix became pipelines_; identical params and description."}
+{"pair": 78, "tool": "build_get_changes", "code": "rename", "targets": ["pipelines_get_build_changes"], "note": "Prefix change; identical params and description."}
+{"pair": 78, "tool": "build_get_definition_revisions", "code": "rename", "targets": ["pipelines_get_build_definition_revisions"], "note": "Prefix change; identical params and description."}
+{"pair": 78, "tool": "build_get_definitions", "code": "rename", "targets": ["pipelines_get_build_definitions"], "note": "Prefix change; identical params and description."}
+{"pair": 78, "tool": "build_get_log", "code": "rename", "targets": ["pipelines_get_build_log"], "note": "Prefix change; identical params and description."}
+{"pair": 78, "tool": "build_get_log_by_id", "code": "rename", "targets": ["pipelines_get_build_log_by_id"], "note": "Prefix change; identical params and description."}
+{"pair": 78, "tool": "build_get_status", "code": "rename", "targets": ["pipelines_get_build_status"], "note": "Prefix change; identical params and description."}
+{"pair": 78, "tool": "build_run_build", "code": "rename_params", "targets": ["pipelines_run_pipeline"], "note": "Triggering a run of a definition now pipelines_run_pipeline with pipelineId and new options."}
+{"pair": 78, "tool": "build_update_build_stage", "code": "rename", "targets": ["pipelines_update_build_stage"], "note": "Prefix change; identical params and description."}
+{"pair": 78, "tool": "release_get_definitions", "code": "deleted", "targets": [], "note": "No tool lists classic release definitions any more."}
+{"pair": 78, "tool": "release_get_releases", "code": "deleted", "targets": [], "note": "No tool lists classic releases any more."}
+{"pair": 78, "summary": "Azure DevOps MCP moved build tools under a pipelines_ prefix, replaced run-build with run-pipeline, and dropped release tools."}
+{"pair": 83, "tool": "fetch_docs_by_path", "code": "rename_params", "targets": ["fetch_full_docs"], "note": "Same path-based doc fetch; required conversationId added."}
+{"pair": 83, "tool": "get_started", "code": "rename_params", "targets": ["learn_shopify_api"], "note": "Mandatory first-step API onboarding by api argument; conversationId added."}
+{"pair": 83, "tool": "introspect_admin_schema", "code": "rename_params", "targets": ["introspect_graphql_schema"], "note": "Same schema introspection; adds required conversationId and api, optional version."}
+{"pair": 83, "tool": "search_dev_docs", "code": "rename_params", "targets": ["search_docs_chunks"], "note": "Same shopify.dev search by prompt; conversationId and max_num_results added."}
+{"pair": 83, "summary": "Shopify dev MCP renamed all tools around a conversationId flow and added GraphQL codeblock validation."}
+{"pair": 91, "tool": "get_guide", "code": "deleted", "targets": [], "note": "Workflow guide loader removed; no remaining tool serves guides."}
+{"pair": 91, "summary": "blender-mcp removed its get_guide tool."}
+{"pair": 94, "tool": "getProviderDocs", "code": "rename_params", "targets": ["get_provider_details"], "note": "Same provider doc fetch; providerDocID became provider_doc_id."}
+{"pair": 94, "tool": "moduleDetails", "code": "rename_params", "targets": ["get_module_details"], "note": "Same module docs fetch; moduleID became module_id."}
+{"pair": 94, "tool": "policyDetails", "code": "rename_params", "targets": ["get_policy_details"], "note": "Same policy docs fetch; param snake_cased."}
+{"pair": 94, "tool": "resolveProviderDocID", "code": "rename_params", "targets": ["search_providers"], "note": "Same provider doc lookup; all params snake_cased."}
+{"pair": 94, "tool": "searchModules", "code": "rename_params", "targets": ["search_modules"], "note": "Same module search; params snake_cased."}
+{"pair": 94, "tool": "searchPolicies", "code": "rename_params", "targets": ["search_policies"], "note": "Same policy search; policyQuery became policy_query."}
+{"pair": 94, "summary": "Terraform MCP renamed all camelCase tools and params to snake_case and added latest-version tools."}
+{"pair": 95, "tool": "search_providers", "code": "rename", "targets": ["search_provider_docs"], "note": "Identical params and description; name clarified to provider docs."}
+{"pair": 95, "summary": "Terraform MCP renamed search_providers to search_provider_docs."}
+{"pair": 101, "tool": "company_research", "code": "deleted", "targets": [], "note": "Dedicated company research gone; only generic web_search remains."}
+{"pair": 101, "summary": "exa-mcp-server dropped company_research, leaving only web_search."}
+{"pair": 103, "tool": "competitor_finder_exa", "code": "deleted", "targets": [], "note": "No remaining tool specializes in competitor discovery; only generic web search."}
+{"pair": 103, "tool": "github_search_exa", "code": "deleted", "targets": [], "note": "No remaining GitHub-specific search tool."}
+{"pair": 103, "tool": "research_paper_search_exa", "code": "deleted", "targets": [], "note": "No remaining academic paper search tool."}
+{"pair": 103, "tool": "wikipedia_search_exa", "code": "deleted", "targets": [], "note": "No remaining Wikipedia-specific search tool."}
+{"pair": 103, "summary": "exa-mcp-server 2.0.2 removed four domain-specific search tools, likely now opt-in, leaving generic web search."}
+{"pair": 106, "tool": "crawling_exa", "code": "rename_params", "targets": ["web_fetch_exa"], "note": "Same description; maxAgeHours, subpages, subpageTarget dropped."}
+{"pair": 106, "tool": "get_code_context_exa", "code": "deleted", "targets": [], "note": "No remaining tool dedicated to code context search."}
+{"pair": 106, "summary": "exa-mcp-server renamed crawling_exa to web_fetch_exa and removed get_code_context_exa."}

@@ -1,0 +1,3 @@
+{"file": "npm_next-devtools-mcp_0.3.4_0.3.5.md", "notice": "silent", "migration": "no", "breaking_label": "no", "reason": "'Combining server and tool listing' describes merged functionality, never says a tool was removed, renamed or merged."}
+{"file": "npm_xcodebuildmcp_1.0.2_1.1.0.md", "notice": "generic", "migration": "no", "breaking_label": "no", "reason": "'Separate tools for iOS and macOS builds' announces a reorganised build tool set; no removed tool named, no mapping."}
+{"file": "npm_xcodebuildmcp_1.3.6_1.3.7.md", "notice": "silent", "migration": "no", "breaking_label": "no", "reason": "'Fix Claude Code issue due to long tool names' never states tools were renamed or removed; change only implied."}

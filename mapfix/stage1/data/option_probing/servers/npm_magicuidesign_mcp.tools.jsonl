@@ -1,0 +1,1 @@
+{"server": "npm:@magicuidesign/mcp", "version": "2.0.0", "label": "default", "env": {}, "args": [], "status": "ok", "network": "offline", "tools": ["getRegistryItem", "listRegistryItems", "searchRegistryItems"]}

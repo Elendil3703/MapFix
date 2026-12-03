@@ -1,0 +1,181 @@
+{"id": "s001", "code": "yes", "reason": "Skill tells agent to use list_workflow_runs tool from the GitHub MCP server."}
+{"id": "s002", "code": "yes", "reason": "Agent file lists search_providers as Terraform registry lookup step."}
+{"id": "s003", "code": "yes", "reason": "Skill says call the terraform MCP search_providers tool."}
+{"id": "s004", "code": "yes", "reason": "Agent and CLAUDE.md name search_providers as Terraform MCP tool."}
+{"id": "s005", "code": "yes", "reason": "Agent file lists search_providers as Terraform registry lookup step."}
+{"id": "s006", "code": "yes", "reason": "AGENTS.md table of terraform server tools includes search_providers."}
+{"id": "s007", "code": "yes", "reason": "AGENTS.md lists getProviderDocs under MCP Tools Used for Terraform."}
+{"id": "s008", "code": "yes", "reason": "Checklist says call Serena's write_memory."}
+{"id": "s009", "code": "yes", "reason": "Table says serena find_referencing_symbols to trace usage."}
+{"id": "s010", "code": "yes", "reason": "Rule lists Serena tools including search_for_pattern."}
+{"id": "s011", "code": "yes", "reason": "CLAUDE.md lists Serena MCP tools including find_symbol."}
+{"id": "s012", "code": "yes", "reason": "Agent table of Serena tools includes get_symbols_overview, find_file, list_dir."}
+{"id": "s013", "code": "yes", "reason": "Skill names serena MCP find_referencing_symbols for reference search."}
+{"id": "s014", "code": "yes", "reason": "Serena skill lists insert_after_symbol as editing tool."}
+{"id": "s015", "code": "yes", "reason": "Serena skill documents find_referencing_symbols as core tool."}
+{"id": "s016", "code": "yes", "reason": "AGENTS.md says initialize Serena then call list_memories."}
+{"id": "s017", "code": "yes", "reason": "Skill cites Serena find_symbol and find_referencing_symbols as evidence tools."}
+{"id": "s018", "code": "yes", "reason": "Skill says start app with Angular CLI MCP devserver.start tool."}
+{"id": "s019", "code": "yes", "reason": "Angular CLI MCP skill table lists devserver.start."}
+{"id": "s020", "code": "yes", "reason": "Command uses Angular CLI MCP devserver.start tool."}
+{"id": "s021", "code": "yes", "reason": "Agent uses Azure DevOps MCP testplan tools including testplan_list_test_plans."}
+{"id": "s022", "code": "yes", "reason": "Skill calls repo_list_repos_by_project via Azure DevOps MCP Server tools."}
+{"id": "s023", "code": "yes", "reason": "Chatmode says link items with wit_add_child_work_item ADO MCP tool."}
+{"id": "s024", "code": "yes", "reason": "Tool aliases section maps Azure DevOps MCP wit_get_work_item."}
+{"id": "s025", "code": "yes", "reason": "Prompt tools list and instructions name ADO MCP repo tools."}
+{"id": "s026", "code": "yes", "reason": "Agent uses wit_get_work_item tool from azure devops mcp server."}
+{"id": "s027", "code": "yes", "reason": "Skill calls Azure MCP documentation tool with microsoft_docs_search command."}
+{"id": "s028", "code": "yes", "reason": "Prompt lists azmcp-keyvault-key-list as an MCP tool to use."}
+{"id": "s029", "code": "yes", "reason": "Agent tools list includes Azure MCP/extension_azqr."}
+{"id": "s030", "code": "yes", "reason": "Skill uses mcp_azure-mcp_documentation with microsoft_docs_search/fetch commands."}
+{"id": "s031", "code": "yes", "reason": "Skill allowed-tools lists Azure MCP/get_bestpractices."}
+{"id": "s032", "code": "yes", "reason": "Agent uses browser_wait between deployment checks, a browsermcp tool."}
+{"id": "s033", "code": "yes", "reason": "Chatmode tools list names mastraBlog etc. from Mastra docs server."}
+{"id": "s034", "code": "yes", "reason": "AGENTS.md says use Shopify Dev MCP validate_graphql_codeblocks."}
+{"id": "s035", "code": "yes", "reason": "CLAUDE.md lists shopify-dev-mcp tools including validate_graphql_codeblocks."}
+{"id": "s036", "code": "yes", "reason": "Planner steps call MCP tools including introspect_graphql_schema."}
+{"id": "s037", "code": "yes", "reason": "AGENTS.md: validate GraphQL with Shopify MCP validate_graphql_codeblocks tool."}
+{"id": "s038", "code": "yes", "reason": "Planner steps call MCP tools including introspect_graphql_schema."}
+{"id": "s039", "code": "yes", "reason": "Planner steps list validate_graphql_codeblocks among Shopify MCP tools."}
+{"id": "s040", "code": "yes", "reason": "Cursor rule lists Supabase MCP tools including get_logs."}
+{"id": "s041", "code": "yes", "reason": "Skill lists Supabase MCP tools including get_logs."}
+{"id": "s042", "code": "yes", "reason": "Agent says call Context7 get-library-docs with library ID."}
+{"id": "s043", "code": "yes", "reason": "Instructions list Context 7 MCP tools including get-library-docs."}
+{"id": "s044", "code": "yes", "reason": "Guide calls emulate_network via chrome-devtools-mcp useTool."}
+{"id": "s045", "code": "yes", "reason": "Command calls emulate_network for throttling in DevTools MCP testing."}
+{"id": "s046", "code": "yes", "reason": "Figma skill lists get_file under Available Tools."}
+{"id": "s047", "code": "yes", "reason": "Command calls crashlytics_list_events from Firebase MCP server."}
+{"id": "s048", "code": "yes", "reason": "Skill table of Firecrawl MCP tools includes firecrawl_extract."}
+{"id": "s049", "code": "yes", "reason": "Firecrawl skill tool frequency table lists firecrawl_extract."}
+{"id": "s050", "code": "yes", "reason": "Skill uses MongoDB MCP atlas-inspect-cluster and atlas-list-projects tools."}
+{"id": "s051", "code": "yes", "reason": "Prompt says use Nx MCP nx_project_details tool."}
+{"id": "s052", "code": "yes", "reason": "CLAUDE.md says use nx_project_details mcp tool."}
+{"id": "s053", "code": "yes", "reason": "AGENTS.md says use nx_project_details mcp tool for project structure."}
+{"id": "s054", "code": "yes", "reason": "CLAUDE.md says use nx_project_details mcp tool for project structure."}
+{"id": "s055", "code": "yes", "reason": "AGENTS.md says use nx_project_details mcp tool for project structure."}
+{"id": "s056", "code": "yes", "reason": "Cursor rule says use nx_current_running_task_output tool for task output."}
+{"id": "s057", "code": "yes", "reason": "CLAUDE.md says use nx_workspace tool first, Nx MCP server."}
+{"id": "s058", "code": "yes", "reason": "AGENTS.md says use nx_workspace tool first, Nx MCP server."}
+{"id": "s059", "code": "yes", "reason": "CLAUDE.md says use nx_project_details mcp tool."}
+{"id": "s060", "code": "yes", "reason": "Instructions say use nx_current_running_task_output tool."}
+{"id": "s061", "code": "yes", "reason": "Instructions say use nx_current_running_tasks_details tool."}
+{"id": "s062", "code": "yes", "reason": "CLAUDE.md says use nx_workspace tool first, Nx MCP server."}
+{"id": "s063", "code": "yes", "reason": "CLAUDE.md says use nx_workspace tool first, Nx MCP server."}
+{"id": "s064", "code": "yes", "reason": "Skill says call MCP nx_workspace for project map."}
+{"id": "s065", "code": "yes", "reason": "AGENTS.md says use nx_workspace tool first, Nx MCP server."}
+{"id": "s066", "code": "yes", "reason": "CLAUDE.md says use nx_project_details mcp tool."}
+{"id": "s067", "code": "yes", "reason": "AGENTS.md says use nx_workspace tool first, Nx MCP server."}
+{"id": "s068", "code": "yes", "reason": "CLAUDE.md says use nx_workspace tool first, Nx MCP server."}
+{"id": "s069", "code": "yes", "reason": "Nx instructions say get generator details using nx_generator_schema tool."}
+{"id": "s070", "code": "yes", "reason": "AGENTS.md says use nx_project_details mcp tool."}
+{"id": "s071", "code": "yes", "reason": "CLAUDE.md says use nx_project_details mcp tool."}
+{"id": "s072", "code": "yes", "reason": "CLAUDE.md says use nx_project_details tool for project structure."}
+{"id": "s073", "code": "yes", "reason": "CLAUDE.md says use nx_workspace tool first, Nx MCP server."}
+{"id": "s074", "code": "yes", "reason": "CLAUDE.md says use nx_workspace tool first, Nx MCP server."}
+{"id": "s075", "code": "yes", "reason": "CLAUDE.md says use nx_project_details mcp tool."}
+{"id": "s076", "code": "yes", "reason": "Taskmaster rule lists MCP Tool: initialize_project."}
+{"id": "s077", "code": "yes", "reason": "Taskmaster rule lists MCP Tool: rename_tag; expand_all as AI tool."}
+{"id": "s078", "code": "yes", "reason": "Taskmaster instructions list MCP Tool: add_subtask."}
+{"id": "s079", "code": "yes", "reason": "AGENTS.md Essential MCP Tools lists initialize_project."}
+{"id": "s080", "code": "yes", "reason": "Taskmaster instructions list MCP Tool: clear_subtasks."}
+{"id": "s081", "code": "yes", "reason": "Taskmaster rule lists MCP Tool: remove_subtask."}
+{"id": "s082", "code": "yes", "reason": "Taskmaster instructions list MCP Tool: fix_dependencies."}
+{"id": "s083", "code": "yes", "reason": "Rule names add_task among Task Master MCP tools."}
+{"id": "s084", "code": "yes", "reason": "Taskmaster rule lists MCP Tool: clear_subtasks."}
+{"id": "s085", "code": "yes", "reason": "Taskmaster rule lists MCP Tool: add_dependency."}
+{"id": "s086", "code": "yes", "reason": "Taskmaster rule lists MCP Tool: remove_dependency."}
+{"id": "s087", "code": "yes", "reason": "Taskmaster instructions list MCP Tool: add_dependency."}
+{"id": "s088", "code": "yes", "reason": "Rule lists MCP Tool: remove_task; add_subtask as MCP server tool."}
+{"id": "s089", "code": "yes", "reason": "CLAUDE.md Essential MCP Tools lists initialize_project."}
+{"id": "s090", "code": "yes", "reason": "Taskmaster rule lists MCP Tool: complexity_report."}
+{"id": "s091", "code": "yes", "reason": "Taskmaster rule lists MCP Tool: remove_subtask."}
+{"id": "s092", "code": "yes", "reason": "Taskmaster instructions list MCP Tool: move_task."}
+{"id": "s093", "code": "yes", "reason": "Rule names fix_dependencies as Taskmaster tool beside CLI command."}
+{"id": "s094", "code": "yes", "reason": "Taskmaster rules list MCP Tool: clear_subtasks and move_task."}
+{"id": "s095", "code": "yes", "reason": "Rule lists expand_all among Taskmaster AI-powered MCP tools."}
+{"id": "s096", "code": "yes", "reason": "CLAUDE.md Essential MCP Tools lists initialize_project."}
+{"id": "s097", "code": "yes", "reason": "Taskmaster rule lists MCP Tool: remove_dependency."}
+{"id": "s098", "code": "yes", "reason": "Taskmaster rule lists MCP Tool: complexity_report."}
+{"id": "s099", "code": "yes", "reason": "Rule lists update_task among Taskmaster MCP tools."}
+{"id": "s100", "code": "yes", "reason": "CLAUDE.md MCP Tool Tiers table lists remove_task."}
+{"id": "s101", "code": "yes", "reason": "Taskmaster CLAUDE.md pairs MCP tool expand_all with CLI command."}
+{"id": "s102", "code": "yes", "reason": "Taskmaster rule lists MCP Tool: remove_subtask."}
+{"id": "s103", "code": "yes", "reason": "Rule lists add_task among Taskmaster AI-powered MCP tools."}
+{"id": "s104", "code": "yes", "reason": "Taskmaster instructions list MCP Tool: list_tags."}
+{"id": "s105", "code": "yes", "reason": "Rule lists update_task among Taskmaster MCP tools."}
+{"id": "s106", "code": "yes", "reason": "Taskmaster CLAUDE.md pairs MCP tool expand_all with CLI command."}
+{"id": "s107", "code": "yes", "reason": "Rule lists update_task among Taskmaster MCP tools; add_subtask tool."}
+{"id": "s108", "code": "yes", "reason": "Taskmaster rule section for MCP tool complexity_report."}
+{"id": "s109", "code": "yes", "reason": "Rule says MCP server exposes tools such as add_subtask."}
+{"id": "s110", "code": "yes", "reason": "Taskmaster rule section 'Add Subtask' MCP tool add_subtask."}
+{"id": "s111", "code": "yes", "reason": "Taskmaster rule section for MCP tool copy_tag; initialize_project tool."}
+{"id": "s112", "code": "yes", "reason": "CLAUDE.md MCP tool tiers list analyze_project_complexity."}
+{"id": "s113", "code": "yes", "reason": "Taskmaster rule section for MCP tool rename_tag."}
+{"id": "s114", "code": "yes", "reason": "Rule lists analyze_project_complexity among Taskmaster AI-powered MCP tools."}
+{"id": "s115", "code": "yes", "reason": "Taskmaster rule section for MCP tool use_tag."}
+{"id": "s116", "code": "yes", "reason": "Rule says MCP server exposes tools such as add_subtask."}
+{"id": "s117", "code": "yes", "reason": "Taskmaster rule section for MCP tool move_task."}
+{"id": "s118", "code": "yes", "reason": "Rule lists add_task among Taskmaster AI-powered MCP tools."}
+{"id": "s119", "code": "yes", "reason": "Taskmaster rule section for MCP tool remove_subtask."}
+{"id": "s120", "code": "yes", "reason": "Rule lists expand_all among Taskmaster AI-powered MCP tools."}
+{"id": "s121", "code": "yes", "reason": "CLAUDE.md MCP Tool Tiers table lists expand_all."}
+{"id": "s122", "code": "yes", "reason": "Workflow rule pairs Taskmaster tool analyze_project_complexity with CLI command."}
+{"id": "s123", "code": "yes", "reason": "Taskmaster rule section for MCP tool remove_task."}
+{"id": "s124", "code": "yes", "reason": "Instructions say use expand_all tool / clear_subtasks Taskmaster tools."}
+{"id": "s125", "code": "yes", "reason": "Taskmaster rule section for MCP tool use_tag."}
+{"id": "s126", "code": "yes", "reason": "CLAUDE.md Essential MCP Tools lists Taskmaster tools."}
+{"id": "s127", "code": "yes", "reason": "Rule lists expand_all among Taskmaster AI-powered MCP tools."}
+{"id": "s128", "code": "yes", "reason": "Taskmaster rule section for MCP tool list_tags."}
+{"id": "s129", "code": "yes", "reason": "Taskmaster rule section for MCP tool add_tag."}
+{"id": "s130", "code": "yes", "reason": "Rule lists expand_all among Taskmaster AI-powered MCP tools."}
+{"id": "s131", "code": "yes", "reason": "Taskmaster rule section for MCP tool remove_subtask."}
+{"id": "s132", "code": "yes", "reason": "Taskmaster rule section for MCP tool clear_subtasks."}
+{"id": "s133", "code": "yes", "reason": "CLAUDE.md MCP Tool Tiers table lists initialize_project."}
+{"id": "s134", "code": "yes", "reason": "Taskmaster rule section for MCP tool delete_tag."}
+{"id": "s135", "code": "yes", "reason": "CLAUDE.md Essential MCP Tools lists initialize_project."}
+{"id": "s136", "code": "yes", "reason": "Rule lists analyze_project_complexity among Taskmaster MCP tools."}
+{"id": "s137", "code": "yes", "reason": "Taskmaster rule section for MCP tool move_task."}
+{"id": "s138", "code": "yes", "reason": "Taskmaster instructions sections for MCP tools fix_dependencies, validate_dependencies."}
+{"id": "s139", "code": "yes", "reason": "Taskmaster rule: MCP Tool: initialize_project."}
+{"id": "s140", "code": "yes", "reason": "Taskmaster rule: MCP Tool: initialize_project."}
+{"id": "s141", "code": "yes", "reason": "Taskmaster rule section for add_dependency; MCP server exposes add_subtask."}
+{"id": "s142", "code": "yes", "reason": "Skill lists tavily-mcp server tools like tavily-extract."}
+{"id": "s143", "code": "yes", "reason": "CLAUDE.md table of XcodeBuildMCP tools includes type_text."}
+{"id": "s144", "code": "yes", "reason": "XcodeBuildMCP skill lists start_sim_log_cap logging tool."}
+{"id": "s145", "code": "yes", "reason": "Skill prefers xcodebuildmcp MCP tools list_devices over CLI."}
+{"id": "s146", "code": "yes", "reason": "Skill says use start_sim_log_cap with bundle id, XcodeBuildMCP tool."}
+{"id": "s147", "code": "yes", "reason": "Simulator skill says type with type_text, XcodeBuildMCP tool."}
+{"id": "s148", "code": "yes", "reason": "Skill interacts via tap, type_text, swipe MCP tools."}
+{"id": "s149", "code": "yes", "reason": "Rules show XcodeBuildMCP calls test_sim_name_ws and describe_ui."}
+{"id": "s150", "code": "yes", "reason": "Skill says use start_sim_log_cap with bundle id, XcodeBuildMCP tool."}
+{"id": "s151", "code": "yes", "reason": "XcodeBuildMCP skill lists install_app_device device tool."}
+{"id": "s152", "code": "yes", "reason": "AGENTS.md names install_app_device (XcodeBuildMCP)."}
+{"id": "s153", "code": "yes", "reason": "AGENTS.md lists MCP tool names including build_run_macos."}
+{"id": "s154", "code": "yes", "reason": "CLAUDE.md: use XcodeBuildMCP tools; describe_ui for UI hierarchy."}
+{"id": "s155", "code": "yes", "reason": "Blender skill uses get_viewport_screenshot as MCP baseline screenshot."}
+{"id": "s156", "code": "yes", "reason": "CLAUDE.md lists BlenderMCP tools including set_material."}
+{"id": "s157", "code": "yes", "reason": "Skill names BlenderMCP get_hunyuan3d_status and get_sketchfab_model_preview tools."}
+{"id": "s158", "code": "yes", "reason": "Skill says call generate_hunyuan3d_model (MCP blender)."}
+{"id": "s159", "code": "yes", "reason": "Command uses get_viewport_screenshot BlenderMCP tool for screenshots."}
+{"id": "s160", "code": "yes", "reason": "Skill: screenshot via MCP get_viewport_screenshot."}
+{"id": "s161", "code": "yes", "reason": "Prompt tools list includes github-remote create_issue."}
+{"id": "s162", "code": "yes", "reason": "AGENTS.md: if Context7 MCP installed use get-library-docs."}
+{"id": "s163", "code": "yes", "reason": "Exa skill documents get_code_context_exa and crawling_exa Exa MCP tools."}
+{"id": "s164", "code": "yes", "reason": "Exa skill documents deep_researcher_check Exa MCP tool."}
+{"id": "s165", "code": "yes", "reason": "Deep-research skill lists exa MCP tool crawling_exa."}
+{"id": "s166", "code": "yes", "reason": "Skill says fetch with crawling_exa, an Exa MCP tool."}
+{"id": "s167", "code": "yes", "reason": "Exa skill documents deep_researcher_check Exa MCP tool."}
+{"id": "s168", "code": "yes", "reason": "Deep-research skill lists exa MCP tool crawling_exa."}
+{"id": "s169", "code": "yes", "reason": "Exa skill documents crawling_exa Exa MCP tool."}
+{"id": "s170", "code": "yes", "reason": "Exa skill documents company_research_exa; crawling_exa listed for exa."}
+{"id": "s171", "code": "yes", "reason": "Deep-research skill lists exa crawling_exa; web_search hits are other tools."}
+{"id": "s172", "code": "yes", "reason": "Exa skill documents deep_researcher_start Exa MCP tool."}
+{"id": "s173", "code": "yes", "reason": "Skill says fetch URL with crawling_exa MCP tool."}
+{"id": "s174", "code": "yes", "reason": "Exa skill documents get_code_context_exa Exa MCP tool."}
+{"id": "s175", "code": "yes", "reason": "Exa skill documents company_research_exa Exa MCP tool."}
+{"id": "s176", "code": "yes", "reason": "Deep-research skill lists exa MCP tool crawling_exa."}
+{"id": "s177", "code": "yes", "reason": "Deep-research skill copies list exa MCP tool crawling_exa."}
+{"id": "s178", "code": "yes", "reason": "Deep-research skill lists exa MCP tool crawling_exa."}
+{"id": "s179", "code": "yes", "reason": "Exa skill documents company_research_exa Exa MCP tool."}
+{"id": "s180", "code": "yes", "reason": "Exa skill documents get_code_context_exa Exa MCP tool."}
+{"id": "s181", "code": "yes", "reason": "CLAUDE.md lists Supabase MCP tools including get_logs."}

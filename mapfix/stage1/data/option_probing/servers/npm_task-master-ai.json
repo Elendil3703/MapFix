@@ -1,0 +1,5284 @@
+{
+ "server": "npm:task-master-ai",
+ "stage": "stage1-final",
+ "version": "0.43.1",
+ "notes": [],
+ "updates": [
+  {
+   "from": "0.33.0",
+   "to": "0.34.0",
+   "dropped": 1,
+   "still_missing": 1
+  },
+  {
+   "from": "0.37.1",
+   "to": "0.37.2",
+   "dropped": 37,
+   "still_missing": 37
+  }
+ ],
+ "removed_names": [
+  "add_dependency",
+  "add_subtask",
+  "add_tag",
+  "add_task",
+  "analyze_project_complexity",
+  "autopilot_abort",
+  "autopilot_commit",
+  "autopilot_complete_phase",
+  "autopilot_finalize",
+  "autopilot_next",
+  "autopilot_resume",
+  "autopilot_start",
+  "autopilot_status",
+  "clear_subtasks",
+  "complexity_report",
+  "copy_tag",
+  "delete_tag",
+  "expand_all",
+  "fix_dependencies",
+  "generate",
+  "initialize_project",
+  "list_tags",
+  "models",
+  "move_task",
+  "remove_dependency",
+  "remove_subtask",
+  "remove_task",
+  "rename_tag",
+  "research",
+  "response-language",
+  "rules",
+  "scope_down_task",
+  "scope_up_task",
+  "update",
+  "update_task",
+  "use_tag",
+  "validate_dependencies"
+ ],
+ "fetch_failures": [],
+ "argset": [],
+ "default_tools": [
+  "expand_task",
+  "get_task",
+  "get_tasks",
+  "next_task",
+  "parse_prd",
+  "set_task_status",
+  "update_subtask"
+ ],
+ "default_network": "offline",
+ "removed_back_by_default_start": [],
+ "candidates_total": 136,
+ "candidates_history": 5,
+ "cut": [
+  {
+   "setting": "arg:--research",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--with-dependencies",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--aliases",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--append",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--base",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--copy-from",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--dependencies",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--from-branch",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--from-tag",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--git-tasks",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--ignore-dependencies",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--num-tasks",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--openrouter",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--output",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--set-main",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--set-research",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--status",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--tag",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--threshold",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--title",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--tree",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--with-subtasks",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DEFAULT_SUBTASKS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:OLLAMA_BASE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TASKMASTER_LOG_LEVEL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--blocking",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--claude-code",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--compact",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--copy-from-current",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--dangerously-skip-permissions",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--depends-on",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--detail",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--files",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--invite",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--lmstudio",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--no",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--num",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--ollama",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--openai-compatible",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--output-format",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--priority",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--ready",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--rules",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--sandbox",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--save",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--save-file",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--save-to",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--set",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--show-metadata",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--strength",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--to",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--to-tag",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:ERR_MODULE_NOT_FOUND",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:LOG_LEVEL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:OPENAI_BASE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--name",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--brief",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--cleanup",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--format",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--git-dir",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--input",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--parent",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TASKMASTER_ORIGINAL_CWD",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TASKMASTER_SKIP_AUTO_UPDATE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TASK_MASTER_MCP",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TASK_MASTER_PROJECT_ROOT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TM_BASE_DOMAIN",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--abbrev-ref",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--azure",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--backup",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--base-url",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--bedrock",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--brief-name",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--codex-cli",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--complexity-report",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--convert",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--coverage",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--details",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--directory",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--gemini-cli",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--generate",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--is-inside-work-tree",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--iterations",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--loglevel",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--max-attempts",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--org",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--org-name",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--porcelain",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--progress-file",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--project",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--project-root",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--response",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--results",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--show-toplevel",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--task-id",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--vertex",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TASKMASTER_TAG",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TASK_ALREADY_EXISTS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TASK_MASTER_LOG_LEVEL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TASK_MASTER_NO_COLOR",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TASK_MASTER_SILENT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TM_HIDE_BANNER",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TM_LOG_LEVEL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TM_PUBLIC_VERSION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TM_SILENT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TM_SUPABASE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  }
+ ],
+ "cut_count": 106,
+ "accepted_by_no_start": [],
+ "status": "ok",
+ "switches": [
+  {
+   "setting": "env:TASK_MASTER_TOOLS",
+   "spec": {
+    "kind": "env",
+    "key": "TASK_MASTER_TOOLS",
+    "all": "all",
+    "groups": [
+     "standard"
+    ],
+    "per_tool": true,
+    "join": ","
+   },
+   "unknown_value_loads": "37 more tools",
+   "found_by": [
+    "newest"
+   ],
+   "history_updates": 0,
+   "evidence": [
+    "code-env",
+    "doc-env"
+   ],
+   "files": [
+    "package/CHANGELOG.md",
+    "package/README.md",
+    "package/dist/assets/AGENTS.md",
+    "package/dist/mcp-server.js"
+   ],
+   "values_gaining": {
+    "true": {
+     "gained": 37,
+     "lost": 0,
+     "removed_back": [
+      "add_dependency",
+      "add_subtask",
+      "add_tag",
+      "add_task",
+      "analyze_project_complexity",
+      "autopilot_abort",
+      "autopilot_commit",
+      "autopilot_complete_phase",
+      "autopilot_finalize",
+      "autopilot_next",
+      "autopilot_resume",
+      "autopilot_start",
+      "autopilot_status",
+      "clear_subtasks",
+      "complexity_report",
+      "copy_tag",
+      "delete_tag",
+      "expand_all",
+      "fix_dependencies",
+      "generate",
+      "initialize_project",
+      "list_tags",
+      "models",
+      "move_task",
+      "remove_dependency",
+      "remove_subtask",
+      "remove_task",
+      "rename_tag",
+      "research",
+      "response-language",
+      "rules",
+      "scope_down_task",
+      "scope_up_task",
+      "update",
+      "update_task",
+      "use_tag",
+      "validate_dependencies"
+     ],
+     "source": "generic"
+    },
+    "all": {
+     "gained": 37,
+     "lost": 0,
+     "removed_back": [
+      "add_dependency",
+      "add_subtask",
+      "add_tag",
+      "add_task",
+      "analyze_project_complexity",
+      "autopilot_abort",
+      "autopilot_commit",
+      "autopilot_complete_phase",
+      "autopilot_finalize",
+      "autopilot_next",
+      "autopilot_resume",
+      "autopilot_start",
+      "autopilot_status",
+      "clear_subtasks",
+      "complexity_report",
+      "copy_tag",
+      "delete_tag",
+      "expand_all",
+      "fix_dependencies",
+      "generate",
+      "initialize_project",
+      "list_tags",
+      "models",
+      "move_task",
+      "remove_dependency",
+      "remove_subtask",
+      "remove_task",
+      "rename_tag",
+      "research",
+      "response-language",
+      "rules",
+      "scope_down_task",
+      "scope_up_task",
+      "update",
+      "update_task",
+      "use_tag",
+      "validate_dependencies"
+     ],
+     "source": "generic"
+    },
+    "a69d8c9": {
+     "gained": 37,
+     "lost": 0,
+     "removed_back": [
+      "add_dependency",
+      "add_subtask",
+      "add_tag",
+      "add_task",
+      "analyze_project_complexity",
+      "autopilot_abort",
+      "autopilot_commit",
+      "autopilot_complete_phase",
+      "autopilot_finalize",
+      "autopilot_next",
+      "autopilot_resume",
+      "autopilot_start",
+      "autopilot_status",
+      "clear_subtasks",
+      "complexity_report",
+      "copy_tag",
+      "delete_tag",
+      "expand_all",
+      "fix_dependencies",
+      "generate",
+      "initialize_project",
+      "list_tags",
+      "models",
+      "move_task",
+      "remove_dependency",
+      "remove_subtask",
+      "remove_task",
+      "rename_tag",
+      "research",
+      "response-language",
+      "rules",
+      "scope_down_task",
+      "scope_up_task",
+      "update",
+      "update_task",
+      "use_tag",
+      "validate_dependencies"
+     ],
+     "source": "doc"
+    },
+    "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies": {
+     "gained": 36,
+     "lost": 7,
+     "removed_back": [
+      "add_dependency",
+      "add_subtask",
+      "add_tag",
+      "add_task",
+      "analyze_project_complexity",
+      "autopilot_abort",
+      "autopilot_commit",
+      "autopilot_finalize",
+      "autopilot_next",
+      "autopilot_resume",
+      "autopilot_start",
+      "autopilot_status",
+      "clear_subtasks",
+      "complexity_report",
+      "copy_tag",
+      "delete_tag",
+      "expand_all",
+      "fix_dependencies",
+      "generate",
+      "initialize_project",
+      "list_tags",
+      "models",
+      "move_task",
+      "remove_dependency",
+      "remove_subtask",
+      "remove_task",
+      "rename_tag",
+      "research",
+      "response-language",
+      "rules",
+      "scope_down_task",
+      "scope_up_task",
+      "update",
+      "update_task",
+      "use_tag",
+      "validate_dependencies"
+     ],
+     "source": "removed-names-all"
+    },
+    "standard": {
+     "gained": 7,
+     "lost": 0,
+     "removed_back": [
+      "add_subtask",
+      "add_task",
+      "analyze_project_complexity",
+      "complexity_report",
+      "expand_all",
+      "initialize_project",
+      "remove_task"
+     ],
+     "source": "doc"
+    },
+    "d7fca18": {
+     "gained": 37,
+     "lost": 0,
+     "removed_back": [
+      "add_dependency",
+      "add_subtask",
+      "add_tag",
+      "add_task",
+      "analyze_project_complexity",
+      "autopilot_abort",
+      "autopilot_commit",
+      "autopilot_complete_phase",
+      "autopilot_finalize",
+      "autopilot_next",
+      "autopilot_resume",
+      "autopilot_start",
+      "autopilot_status",
+      "clear_subtasks",
+      "complexity_report",
+      "copy_tag",
+      "delete_tag",
+      "expand_all",
+      "fix_dependencies",
+      "generate",
+      "initialize_project",
+      "list_tags",
+      "models",
+      "move_task",
+      "remove_dependency",
+      "remove_subtask",
+      "remove_task",
+      "rename_tag",
+      "research",
+      "response-language",
+      "rules",
+      "scope_down_task",
+      "scope_up_task",
+      "update",
+      "update_task",
+      "use_tag",
+      "validate_dependencies"
+     ],
+     "source": "doc"
+    },
+    "servers": {
+     "gained": 37,
+     "lost": 0,
+     "removed_back": [
+      "add_dependency",
+      "add_subtask",
+      "add_tag",
+      "add_task",
+      "analyze_project_complexity",
+      "autopilot_abort",
+      "autopilot_commit",
+      "autopilot_complete_phase",
+      "autopilot_finalize",
+      "autopilot_next",
+      "autopilot_resume",
+      "autopilot_start",
+      "autopilot_status",
+      "clear_subtasks",
+      "complexity_report",
+      "copy_tag",
+      "delete_tag",
+      "expand_all",
+      "fix_dependencies",
+      "generate",
+      "initialize_project",
+      "list_tags",
+      "models",
+      "move_task",
+      "remove_dependency",
+      "remove_subtask",
+      "remove_task",
+      "rename_tag",
+      "research",
+      "response-language",
+      "rules",
+      "scope_down_task",
+      "scope_up_task",
+      "update",
+      "update_task",
+      "use_tag",
+      "validate_dependencies"
+     ],
+     "source": "doc"
+    },
+    "type": {
+     "gained": 37,
+     "lost": 0,
+     "removed_back": [
+      "add_dependency",
+      "add_subtask",
+      "add_tag",
+      "add_task",
+      "analyze_project_complexity",
+      "autopilot_abort",
+      "autopilot_commit",
+      "autopilot_complete_phase",
+      "autopilot_finalize",
+      "autopilot_next",
+      "autopilot_resume",
+      "autopilot_start",
+      "autopilot_status",
+      "clear_subtasks",
+      "complexity_report",
+      "copy_tag",
+      "delete_tag",
+      "expand_all",
+      "fix_dependencies",
+      "generate",
+      "initialize_project",
+      "list_tags",
+      "models",
+      "move_task",
+      "remove_dependency",
+      "remove_subtask",
+      "remove_task",
+      "rename_tag",
+      "research",
+      "response-language",
+      "rules",
+      "scope_down_task",
+      "scope_up_task",
+      "update",
+      "update_task",
+      "use_tag",
+      "validate_dependencies"
+     ],
+     "source": "doc"
+    },
+    "custom": {
+     "gained": 37,
+     "lost": 0,
+     "removed_back": [
+      "add_dependency",
+      "add_subtask",
+      "add_tag",
+      "add_task",
+      "analyze_project_complexity",
+      "autopilot_abort",
+      "autopilot_commit",
+      "autopilot_complete_phase",
+      "autopilot_finalize",
+      "autopilot_next",
+      "autopilot_resume",
+      "autopilot_start",
+      "autopilot_status",
+      "clear_subtasks",
+      "complexity_report",
+      "copy_tag",
+      "delete_tag",
+      "expand_all",
+      "fix_dependencies",
+      "generate",
+      "initialize_project",
+      "list_tags",
+      "models",
+      "move_task",
+      "remove_dependency",
+      "remove_subtask",
+      "remove_task",
+      "rename_tag",
+      "research",
+      "response-language",
+      "rules",
+      "scope_down_task",
+      "scope_up_task",
+      "update",
+      "update_task",
+      "use_tag",
+      "validate_dependencies"
+     ],
+     "source": "doc"
+    },
+    "env": {
+     "gained": 37,
+     "lost": 0,
+     "removed_back": [
+      "add_dependency",
+      "add_subtask",
+      "add_tag",
+      "add_task",
+      "analyze_project_complexity",
+      "autopilot_abort",
+      "autopilot_commit",
+      "autopilot_complete_phase",
+      "autopilot_finalize",
+      "autopilot_next",
+      "autopilot_resume",
+      "autopilot_start",
+      "autopilot_status",
+      "clear_subtasks",
+      "complexity_report",
+      "copy_tag",
+      "delete_tag",
+      "expand_all",
+      "fix_dependencies",
+      "generate",
+      "initialize_project",
+      "list_tags",
+      "models",
+      "move_task",
+      "remove_dependency",
+      "remove_subtask",
+      "remove_task",
+      "rename_tag",
+      "research",
+      "response-language",
+      "rules",
+      "scope_down_task",
+      "scope_up_task",
+      "update",
+      "update_task",
+      "use_tag",
+      "validate_dependencies"
+     ],
+     "source": "doc"
+    },
+    "autopilot": {
+     "gained": 37,
+     "lost": 0,
+     "removed_back": [
+      "add_dependency",
+      "add_subtask",
+      "add_tag",
+      "add_task",
+      "analyze_project_complexity",
+      "autopilot_abort",
+      "autopilot_commit",
+      "autopilot_complete_phase",
+      "autopilot_finalize",
+      "autopilot_next",
+      "autopilot_resume",
+      "autopilot_start",
+      "autopilot_status",
+      "clear_subtasks",
+      "complexity_report",
+      "copy_tag",
+      "delete_tag",
+      "expand_all",
+      "fix_dependencies",
+      "generate",
+      "initialize_project",
+      "list_tags",
+      "models",
+      "move_task",
+      "remove_dependency",
+      "remove_subtask",
+      "remove_task",
+      "rename_tag",
+      "research",
+      "response-language",
+      "rules",
+      "scope_down_task",
+      "scope_up_task",
+      "update",
+      "update_task",
+      "use_tag",
+      "validate_dependencies"
+     ],
+     "source": "removed-prefix"
+    },
+    "add": {
+     "gained": 37,
+     "lost": 0,
+     "removed_back": [
+      "add_dependency",
+      "add_subtask",
+      "add_tag",
+      "add_task",
+      "analyze_project_complexity",
+      "autopilot_abort",
+      "autopilot_commit",
+      "autopilot_complete_phase",
+      "autopilot_finalize",
+      "autopilot_next",
+      "autopilot_resume",
+      "autopilot_start",
+      "autopilot_status",
+      "clear_subtasks",
+      "complexity_report",
+      "copy_tag",
+      "delete_tag",
+      "expand_all",
+      "fix_dependencies",
+      "generate",
+      "initialize_project",
+      "list_tags",
+      "models",
+      "move_task",
+      "remove_dependency",
+      "remove_subtask",
+      "remove_task",
+      "rename_tag",
+      "research",
+      "response-language",
+      "rules",
+      "scope_down_task",
+      "scope_up_task",
+      "update",
+      "update_task",
+      "use_tag",
+      "validate_dependencies"
+     ],
+     "source": "removed-prefix"
+    },
+    "remove": {
+     "gained": 37,
+     "lost": 0,
+     "removed_back": [
+      "add_dependency",
+      "add_subtask",
+      "add_tag",
+      "add_task",
+      "analyze_project_complexity",
+      "autopilot_abort",
+      "autopilot_commit",
+      "autopilot_complete_phase",
+      "autopilot_finalize",
+      "autopilot_next",
+      "autopilot_resume",
+      "autopilot_start",
+      "autopilot_status",
+      "clear_subtasks",
+      "complexity_report",
+      "copy_tag",
+      "delete_tag",
+      "expand_all",
+      "fix_dependencies",
+      "generate",
+      "initialize_project",
+      "list_tags",
+      "models",
+      "move_task",
+      "remove_dependency",
+      "remove_subtask",
+      "remove_task",
+      "rename_tag",
+      "research",
+      "response-language",
+      "rules",
+      "scope_down_task",
+      "scope_up_task",
+      "update",
+      "update_task",
+      "use_tag",
+      "validate_dependencies"
+     ],
+     "source": "removed-prefix"
+    },
+    "scope": {
+     "gained": 37,
+     "lost": 0,
+     "removed_back": [
+      "add_dependency",
+      "add_subtask",
+      "add_tag",
+      "add_task",
+      "analyze_project_complexity",
+      "autopilot_abort",
+      "autopilot_commit",
+      "autopilot_complete_phase",
+      "autopilot_finalize",
+      "autopilot_next",
+      "autopilot_resume",
+      "autopilot_start",
+      "autopilot_status",
+      "clear_subtasks",
+      "complexity_report",
+      "copy_tag",
+      "delete_tag",
+      "expand_all",
+      "fix_dependencies",
+      "generate",
+      "initialize_project",
+      "list_tags",
+      "models",
+      "move_task",
+      "remove_dependency",
+      "remove_subtask",
+      "remove_task",
+      "rename_tag",
+      "research",
+      "response-language",
+      "rules",
+      "scope_down_task",
+      "scope_up_task",
+      "update",
+      "update_task",
+      "use_tag",
+      "validate_dependencies"
+     ],
+     "source": "removed-prefix"
+    },
+    "add_dependency": {
+     "gained": 1,
+     "lost": 7,
+     "removed_back": [
+      "add_dependency"
+     ],
+     "source": "removed-name"
+    },
+    "add_subtask": {
+     "gained": 1,
+     "lost": 7,
+     "removed_back": [
+      "add_subtask"
+     ],
+     "source": "removed-name"
+    },
+    "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,expand_task,fix_dependencies,generate,get_task,get_tasks,initialize_project,list_tags,models,move_task,next_task,parse_prd,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,set_task_status,update,update_subtask,update_task,use_tag,validate_dependencies": {
+     "gained": 36,
+     "lost": 0,
+     "removed_back": [
+      "add_dependency",
+      "add_subtask",
+      "add_tag",
+      "add_task",
+      "analyze_project_complexity",
+      "autopilot_abort",
+      "autopilot_commit",
+      "autopilot_finalize",
+      "autopilot_next",
+      "autopilot_resume",
+      "autopilot_start",
+      "autopilot_status",
+      "clear_subtasks",
+      "complexity_report",
+      "copy_tag",
+      "delete_tag",
+      "expand_all",
+      "fix_dependencies",
+      "generate",
+      "initialize_project",
+      "list_tags",
+      "models",
+      "move_task",
+      "remove_dependency",
+      "remove_subtask",
+      "remove_task",
+      "rename_tag",
+      "research",
+      "response-language",
+      "rules",
+      "scope_down_task",
+      "scope_up_task",
+      "update",
+      "update_task",
+      "use_tag",
+      "validate_dependencies"
+     ],
+     "source": "joined"
+    },
+    "add_tag": {
+     "gained": 1,
+     "lost": 7,
+     "removed_back": [
+      "add_tag"
+     ],
+     "source": "joined"
+    }
+   },
+   "removed_back": [
+    "add_dependency",
+    "add_subtask",
+    "add_tag",
+    "add_task",
+    "analyze_project_complexity",
+    "autopilot_abort",
+    "autopilot_commit",
+    "autopilot_complete_phase",
+    "autopilot_finalize",
+    "autopilot_next",
+    "autopilot_resume",
+    "autopilot_start",
+    "autopilot_status",
+    "clear_subtasks",
+    "complexity_report",
+    "copy_tag",
+    "delete_tag",
+    "expand_all",
+    "fix_dependencies",
+    "generate",
+    "initialize_project",
+    "list_tags",
+    "models",
+    "move_task",
+    "remove_dependency",
+    "remove_subtask",
+    "remove_task",
+    "rename_tag",
+    "research",
+    "response-language",
+    "rules",
+    "scope_down_task",
+    "scope_up_task",
+    "update",
+    "update_task",
+    "use_tag",
+    "validate_dependencies"
+   ],
+   "other_gained": []
+  }
+ ],
+ "primary": {
+  "kind": "env",
+  "key": "TASK_MASTER_TOOLS",
+  "all": "all",
+  "groups": [
+   "standard"
+  ],
+  "per_tool": true,
+  "join": ","
+ },
+ "starts": 185,
+ "starts_new": 34,
+ "settings_tested": 30,
+ "responsive": [
+  "env:TASK_MASTER_TOOLS"
+ ],
+ "candidates_log": [
+  {
+   "setting": "arg:--experimental-vm-modules",
+   "sources": [
+    "history 0.37.1->0.37.2"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "module",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "task-master",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "task-master-mcp",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "task-master-ai",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "build",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "dev",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "turbo:dev",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "turbo:build",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "turbo:typecheck",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "build:build-config",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "test",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "test:unit",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "test:integration",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "test:fails",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--analyze-log",
+   "sources": [
+    "history 0.37.1->0.37.2"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "test:fails",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "test:watch",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "test:coverage",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "test:ci",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "test:e2e",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "test:e2e-report",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "postpack",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "changeset",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "changeset:validate",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "release",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "publish-packages",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "inspector",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "mcp-server",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "format-check",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--skip-generate",
+   "sources": [
+    "history 0.37.1->0.37.2"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "blue",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "round",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--write",
+   "sources": [
+    "history 0.37.1->0.37.2"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "claude",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "task",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "management",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "ai",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "development",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "cursor",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "anthropic",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "llm",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "mcp",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "context",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "postpack",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "changeset",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "changeset:validate",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "release",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:TM_PUBLIC_BASE_DOMAIN",
+   "sources": [
+    "history 0.37.1->0.37.2"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "yellow",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "in-progress",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "blue",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "green",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "gray",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "red",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "magenta",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "cyan",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:DEBUG",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "debug",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "info",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "warn",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "error",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "dev-debug.log",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "add-dependency",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "remove-dependency",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "task-master",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "init",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "master",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "login",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--all",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "text",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "tags",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "expand",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "clear-subtasks",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "cyan",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "round",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "analyze-complexity",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "default",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "cli",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "error",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "yellow",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add-subtask",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "remove-subtask",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "magenta",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--model",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "default",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "unauthorized",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "authentication",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "analyze-complexity",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "other",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--set-fallback",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "cli",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "text",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "cyan",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "bold",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "pending",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "in-progress",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "done",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "deferred",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "cancelled",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "blocked",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "init",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "parse-prd",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "green",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:TASKMASTER_ENABLE_CODEBASE_ANALYSIS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env",
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "warn",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "main",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "fallback",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:TASK_MASTER_ALLOW_METADATA_UPDATES",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env",
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "update_subtask",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "metadata",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--all-tags",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "tags",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--context",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "medium",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--mode",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "analyze-complexity",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "after",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:ENABLE_EXPERIMENTAL_MCP_CLI",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PROFILE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "zsh",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "bash",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "darwin",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "fish",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "win32",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "config.fish",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "servers",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:TASK_MASTER_TOOLS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 37,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 37,
+     "lost": 0
+    },
+    {
+     "value": "a69d8c9",
+     "source": "doc",
+     "status": "ok",
+     "gained": 37,
+     "lost": 0
+    },
+    {
+     "value": "core",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "lean",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get_tasks",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 6
+    },
+    {
+     "value": "next_task",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 6
+    },
+    {
+     "value": "get_task",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 6
+    },
+    {
+     "value": "set_task_status",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 6
+    },
+    {
+     "value": "update_subtask",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 6
+    },
+    {
+     "value": "parse_prd",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 6
+    },
+    {
+     "value": "expand_task",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 6
+    },
+    {
+     "value": "standard",
+     "source": "doc",
+     "status": "ok",
+     "gained": 7,
+     "lost": 0
+    },
+    {
+     "value": "d7fca18",
+     "source": "doc",
+     "status": "ok",
+     "gained": 37,
+     "lost": 0
+    },
+    {
+     "value": "servers",
+     "source": "doc",
+     "status": "ok",
+     "gained": 37,
+     "lost": 0
+    },
+    {
+     "value": "type",
+     "source": "doc",
+     "status": "ok",
+     "gained": 37,
+     "lost": 0
+    },
+    {
+     "value": "custom",
+     "source": "doc",
+     "status": "ok",
+     "gained": 37,
+     "lost": 0
+    },
+    {
+     "value": "env",
+     "source": "doc",
+     "status": "ok",
+     "gained": 37,
+     "lost": 0
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 37,
+     "lost": 0
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 37,
+     "lost": 0
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 37,
+     "lost": 0
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 37,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 36,
+     "lost": 7
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 1,
+     "lost": 7
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 1,
+     "lost": 7
+    }
+   ]
+  },
+  {
+   "setting": "arg:--skip-install",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "task-master",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "init",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--allow-empty",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "main",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "master",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "develop",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "commit",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MCP_MODE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:SENTRY_DEBUG",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "production",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:TASKMASTER_DEBUG",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "wx",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "config.json",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "state.json",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "debug",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "warn",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "master",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:TM_DEBUG",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "text",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "info",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "auto",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "yes",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "no",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "blue",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "round",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "cyan",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--description",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add-dependency",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "remove-dependency",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "validate-dependencies",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "fix-dependencies",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "add-tag",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "task-master",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "init",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "export",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "export-tag",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "node",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "after",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "rename",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "copy",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "update-subtask",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--from",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "set-status",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "sync-readme",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "update-task",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "update-subtask",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add-task",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "remove-task",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "invalid_structure",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "from",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "move",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--setup",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "text",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "cli",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "api",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "local",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "cloud",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "cyan",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "bold",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "a2d5639",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "env",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "main",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "fallback",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "temperature",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "error",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "info",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--file",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "set-status",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "clear-subtasks",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "magenta",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "analyze-complexity",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "complexity-report",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "expand",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "solo",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "from",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "update-task",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "update-subtask",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "scope-up",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "regular",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "text",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "scope-down",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--git",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "gitignore",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "pyproject.toml",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "b40139c",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "dev",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "debug",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "error",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "example_prd.txt",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "example_prd_rpg.txt",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "info",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "ignore",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "success",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "warn",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--id",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "pending",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "in-progress",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "set-status",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "round",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "center",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "description",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "details",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "gray",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "create",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "modify",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "reference",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "green",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "blue",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "show",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--prompt",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "default",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "unauthorized",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "authentication",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "autopilot",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remove",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "scope",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "create",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "loop",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "sync-readme",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "update-task",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "update-subtask",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add-task",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "remove-task",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "yellow",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add-subtask",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "remove-subtask",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "cyan",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_complete_phase,autopilot_finalize,autopilot_next,autopilot_resume,autopilot_start,autopilot_status,clear_subtasks,complexity_report,copy_tag,delete_tag,expand_all,fix_dependencies,generate,initialize_project,list_tags,models,move_task,remove_dependency,remove_subtask,remove_task,rename_tag,research,response-language,rules,scope_down_task,scope_up_task,update,update_task,use_tag,validate_dependencies",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "add_dependency",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "add_subtask",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  }
+ ],
+ "removed_back": [
+  "add_dependency",
+  "add_subtask",
+  "add_tag",
+  "add_task",
+  "analyze_project_complexity",
+  "autopilot_abort",
+  "autopilot_commit",
+  "autopilot_complete_phase",
+  "autopilot_finalize",
+  "autopilot_next",
+  "autopilot_resume",
+  "autopilot_start",
+  "autopilot_status",
+  "clear_subtasks",
+  "complexity_report",
+  "copy_tag",
+  "delete_tag",
+  "expand_all",
+  "fix_dependencies",
+  "generate",
+  "initialize_project",
+  "list_tags",
+  "models",
+  "move_task",
+  "remove_dependency",
+  "remove_subtask",
+  "remove_task",
+  "rename_tag",
+  "research",
+  "response-language",
+  "rules",
+  "scope_down_task",
+  "scope_up_task",
+  "update",
+  "update_task",
+  "use_tag",
+  "validate_dependencies"
+ ],
+ "seconds": 19
+}

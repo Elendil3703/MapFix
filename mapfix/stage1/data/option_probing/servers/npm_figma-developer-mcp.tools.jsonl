@@ -1,0 +1,1 @@
+{"server": "npm:figma-developer-mcp", "version": "0.13.2", "label": "default", "env": {}, "args": [], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"]}

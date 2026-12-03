@@ -1,0 +1,10 @@
+You are a coder in a content-coding task. Code the items exactly as the codebook says.
+
+Files you may read (and no others):
+- Codebook: repair_pertool_codebook.md  (read it fully first; it is the whole specification)
+- Items: <work>/pertool_1113/batches/batch_{NN}.jsonl (one JSON item per line; {N} items in total)
+- A file named in an item's `full_record_file` field, only when that item's diff is cut or filtered.
+
+Do not open any other file or folder (not the rest of <work>/pertool_1113/, not the project, not other coders' work). Do not run any program other than commands that only read and print the files above (for example `python3 -c` or `jq` to print one item's fields, because the lines are long). Your scratch folder is <work>/pertool_1113/scratch/{C}_{NN}/ ; put any helper notes there only.
+
+Output: write <work>/pertool_1113/{C}/codes_{NN}.jsonl with one JSON line per item in the codebook's output format, items in file order. Every tool listed in an item's `tools` must appear exactly once with both codes. Code each item on its own merits from its materials; read every item's diff, refs and final answer carefully. When done, reply with just the output path and the number of items written.

@@ -1,0 +1,1 @@
+{"server": "npm:@shopify/dev-mcp", "version": "1.17.0", "label": "default", "env": {}, "args": [], "status": "ok", "network": "offline", "tools": ["feedback", "learn_shopify_api", "search_docs_chunks", "validate", "validate_theme"]}

@@ -1,0 +1,171 @@
+{"pair": 2, "tool": "browser_wait", "code": "rename_params", "targets": ["browser_wait_for"], "note": "Same wait-by-time function; time now optional, text/textGone added"}
+{"pair": 2, "summary": "browser_wait was generalised into browser_wait_for, which can also wait for text."}
+{"pair": 6, "tool": "browser_run_code", "code": "rename", "targets": ["browser_run_code_unsafe"], "note": "Same code-run function and params; name now flags it unsafe"}
+{"pair": 6, "summary": "browser_run_code was renamed to browser_run_code_unsafe and a single-request detail tool was added."}
+{"pair": 8, "tool": "get-library-documentation", "code": "rename_params", "targets": ["get-library-docs"], "note": "Same docs fetch; libraryName replaced by context7CompatibleLibraryID"}
+{"pair": 8, "tool": "list-available-docs", "code": "rename", "targets": ["resolve-library-id"], "note": "Same discovery step before fetching docs, same libraryName param; now resolves an ID"}
+{"pair": 8, "summary": "Context7 renamed both tools and switched the docs workflow to resolve a library ID first."}
+{"pair": 10, "tool": "emulate_cpu", "code": "merge", "targets": ["emulate"], "note": "CPU throttling now the cpuThrottlingRate option of emulate"}
+{"pair": 10, "tool": "emulate_network", "code": "merge", "targets": ["emulate"], "note": "Network throttling now the networkConditions option of emulate"}
+{"pair": 10, "tool": "navigate_page_history", "code": "absorbed", "targets": ["navigate_page"], "note": "navigate_page gained a type param covering back/forward navigation"}
+{"pair": 10, "summary": "Two emulation tools merged into emulate, history navigation folded into navigate_page, and press_key added."}
+{"pair": 13, "tool": "get_anon_key", "code": "rename", "targets": ["get_publishable_keys"], "note": "Same project_id param; returns anon keys plus newer publishable keys"}
+{"pair": 13, "summary": "get_anon_key was replaced by get_publishable_keys, which also returns the new publishable key format."}
+{"pair": 19, "tool": "activate_project", "code": "deleted", "targets": [], "note": "No new or unchanged tool activates a project by name"}
+{"pair": 19, "tool": "think_about_collected_information", "code": "deleted", "targets": [], "note": "Reflection prompt gone; initial_instructions only returns a usage manual"}
+{"pair": 19, "tool": "think_about_task_adherence", "code": "deleted", "targets": [], "note": "Reflection prompt gone; initial_instructions only returns a usage manual"}
+{"pair": 19, "tool": "think_about_whether_you_are_done", "code": "deleted", "targets": [], "note": "Reflection prompt gone; initial_instructions only returns a usage manual"}
+{"pair": 19, "summary": "Serena 1.0 dropped project activation and the think_about tools from the default set and added memory and refactoring tools."}
+{"pair": 28, "tool": "create_and_submit_pull_request_review", "code": "merge", "targets": ["pull_request_review_write"], "note": "Now method=create with event set in pull_request_review_write"}
+{"pair": 28, "tool": "create_pending_pull_request_review", "code": "merge", "targets": ["pull_request_review_write"], "note": "Now method=create without event in pull_request_review_write"}
+{"pair": 28, "tool": "delete_pending_pull_request_review", "code": "merge", "targets": ["pull_request_review_write"], "note": "Description lists delete among pull_request_review_write methods"}
+{"pair": 28, "tool": "submit_pending_pull_request_review", "code": "merge", "targets": ["pull_request_review_write"], "note": "Now method=submit_pending in pull_request_review_write"}
+{"pair": 28, "summary": "Four PR review tools were merged into one method-dispatched pull_request_review_write tool."}
+{"pair": 33, "tool": "devserver.start", "code": "rename", "targets": ["devserver_start"], "note": "Dot replaced by underscore; same params and description"}
+{"pair": 33, "tool": "devserver.stop", "code": "rename", "targets": ["devserver_stop"], "note": "Dot replaced by underscore; same params and description"}
+{"pair": 33, "tool": "devserver.wait_for_build", "code": "rename", "targets": ["devserver_wait_for_build"], "note": "Dot replaced by underscore; same params and description"}
+{"pair": 33, "summary": "Angular CLI renamed its dev-server tools from dotted to underscore names."}
+{"pair": 34, "tool": "generate", "code": "deleted", "targets": [], "note": "No tool generates per-task files any more; nothing added"}
+{"pair": 34, "summary": "Task Master dropped the generate tool (it returns in 0.36.0) with no replacement."}
+{"pair": 36, "tool": "browser_install", "code": "deleted", "targets": [], "note": "No added or unchanged tool installs the browser"}
+{"pair": 36, "tool": "browser_open", "code": "absorbed", "targets": ["browser_navigate"], "note": "browser_navigate still opens a URL; headed option lost"}
+{"pair": 36, "summary": "Playwright 1.59 removed browser_install and browser_open and added 37 storage, cookie, routing, input and video tools."}
+{"pair": 39, "tool": "nx_available_plugins", "code": "deleted", "targets": [], "note": "Only nx_docs remains; no tool lists plugins"}
+{"pair": 39, "tool": "nx_generator_schema", "code": "deleted", "targets": [], "note": "Only nx_docs remains; no tool returns generator schemas"}
+{"pair": 39, "tool": "nx_generators", "code": "deleted", "targets": [], "note": "Only nx_docs remains; no tool lists generators"}
+{"pair": 39, "tool": "nx_project_details", "code": "deleted", "targets": [], "note": "Only nx_docs remains; no tool returns project configuration"}
+{"pair": 39, "tool": "nx_workspace", "code": "deleted", "targets": [], "note": "Only nx_docs remains; no tool returns the project graph"}
+{"pair": 39, "tool": "nx_workspace_path", "code": "deleted", "targets": [], "note": "Only nx_docs remains; no tool returns the workspace root"}
+{"pair": 39, "summary": "All workspace tools vanished leaving only nx_docs, likely hidden without a detected workspace rather than truly removed."}
+{"pair": 42, "tool": "azmcp-servicebus-queue-peek", "code": "deleted", "targets": [], "note": "No tool peeks queue messages; queue-details returns properties only"}
+{"pair": 42, "tool": "azmcp-servicebus-topic-subscription-peek", "code": "deleted", "targets": [], "note": "No tool peeks subscription messages; details returns metadata only"}
+{"pair": 42, "summary": "Azure MCP removed the two Service Bus message-peek tools without replacement."}
+{"pair": 44, "tool": "azmcp-appconfig-account-list", "code": "rename", "targets": ["azmcp_appconfig_account_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-appconfig-kv-delete", "code": "rename", "targets": ["azmcp_appconfig_kv_delete"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-appconfig-kv-list", "code": "rename", "targets": ["azmcp_appconfig_kv_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-appconfig-kv-lock", "code": "rename", "targets": ["azmcp_appconfig_kv_lock"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-appconfig-kv-set", "code": "rename", "targets": ["azmcp_appconfig_kv_set"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-appconfig-kv-show", "code": "rename", "targets": ["azmcp_appconfig_kv_show"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-appconfig-kv-unlock", "code": "rename", "targets": ["azmcp_appconfig_kv_unlock"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-azureterraformbestpractices-get", "code": "rename", "targets": ["azmcp_azureterraformbestpractices_get"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-bestpractices-get", "code": "rename", "targets": ["azmcp_bestpractices_get"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-bicepschema-get", "code": "rename", "targets": ["azmcp_bicepschema_get"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-cosmos-account-list", "code": "rename", "targets": ["azmcp_cosmos_account_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-cosmos-database-container-item-query", "code": "rename", "targets": ["azmcp_cosmos_database_container_item_query"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-cosmos-database-container-list", "code": "rename", "targets": ["azmcp_cosmos_database_container_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-cosmos-database-list", "code": "rename", "targets": ["azmcp_cosmos_database_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-datadog-monitoredresources-list", "code": "rename", "targets": ["azmcp_datadog_monitoredresources_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-extension-az", "code": "rename", "targets": ["azmcp_extension_az"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-extension-azd", "code": "rename", "targets": ["azmcp_extension_azd"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-foundry-models-deploy", "code": "rename", "targets": ["azmcp_foundry_models_deploy"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-foundry-models-deployments-list", "code": "rename", "targets": ["azmcp_foundry_models_deployments_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-foundry-models-list", "code": "rename", "targets": ["azmcp_foundry_models_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-grafana-list", "code": "rename", "targets": ["azmcp_grafana_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-group-list", "code": "rename", "targets": ["azmcp_group_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-keyvault-key-create", "code": "rename", "targets": ["azmcp_keyvault_key_create"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-keyvault-key-get", "code": "rename", "targets": ["azmcp_keyvault_key_get"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-keyvault-key-list", "code": "rename", "targets": ["azmcp_keyvault_key_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-keyvault-secret-get", "code": "rename", "targets": ["azmcp_keyvault_secret_get"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-kusto-cluster-get", "code": "rename", "targets": ["azmcp_kusto_cluster_get"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-kusto-cluster-list", "code": "rename", "targets": ["azmcp_kusto_cluster_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-kusto-database-list", "code": "rename", "targets": ["azmcp_kusto_database_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-kusto-query", "code": "rename", "targets": ["azmcp_kusto_query"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-kusto-sample", "code": "rename", "targets": ["azmcp_kusto_sample"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-kusto-table-list", "code": "rename", "targets": ["azmcp_kusto_table_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-kusto-table-schema", "code": "rename", "targets": ["azmcp_kusto_table_schema"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-monitor-healthmodels-entity-gethealth", "code": "rename", "targets": ["azmcp_monitor_healthmodels_entity_gethealth"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-monitor-metrics-definitions", "code": "rename", "targets": ["azmcp_monitor_metrics_definitions"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-monitor-metrics-query", "code": "rename", "targets": ["azmcp_monitor_metrics_query"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-monitor-resource-log-query", "code": "rename", "targets": ["azmcp_monitor_resource_log_query"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-monitor-table-list", "code": "rename", "targets": ["azmcp_monitor_table_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-monitor-table-type-list", "code": "rename", "targets": ["azmcp_monitor_table_type_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-monitor-workspace-list", "code": "rename", "targets": ["azmcp_monitor_workspace_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-monitor-workspace-log-query", "code": "rename", "targets": ["azmcp_monitor_workspace_log_query"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-postgres-database-list", "code": "rename", "targets": ["azmcp_postgres_database_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-postgres-database-query", "code": "rename", "targets": ["azmcp_postgres_database_query"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-postgres-server-config", "code": "rename", "targets": ["azmcp_postgres_server_config"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-postgres-server-list", "code": "rename", "targets": ["azmcp_postgres_server_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-postgres-server-param", "code": "rename", "targets": ["azmcp_postgres_server_param"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-postgres-server-setparam", "code": "rename", "targets": ["azmcp_postgres_server_setparam"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-postgres-table-list", "code": "rename", "targets": ["azmcp_postgres_table_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-postgres-table-schema", "code": "rename", "targets": ["azmcp_postgres_table_schema"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-redis-cache-accesspolicy-list", "code": "rename", "targets": ["azmcp_redis_cache_accesspolicy_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-redis-cache-list", "code": "rename", "targets": ["azmcp_redis_cache_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-redis-cluster-database-list", "code": "rename", "targets": ["azmcp_redis_cluster_database_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-redis-cluster-list", "code": "rename", "targets": ["azmcp_redis_cluster_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-role-assignment-list", "code": "rename", "targets": ["azmcp_role_assignment_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-search-index-describe", "code": "rename", "targets": ["azmcp_search_index_describe"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-search-index-list", "code": "rename", "targets": ["azmcp_search_index_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-search-index-query", "code": "rename", "targets": ["azmcp_search_index_query"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-search-service-list", "code": "rename", "targets": ["azmcp_search_service_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-servicebus-queue-details", "code": "rename", "targets": ["azmcp_servicebus_queue_details"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-servicebus-topic-details", "code": "rename", "targets": ["azmcp_servicebus_topic_details"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-servicebus-topic-subscription-details", "code": "rename", "targets": ["azmcp_servicebus_topic_subscription_details"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-sql-db-show", "code": "rename", "targets": ["azmcp_sql_db_show"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-sql-server-entraadmin-list", "code": "rename", "targets": ["azmcp_sql_server_entra-admin_list"], "note": "Separator change and entraadmin to entra-admin; same params and description"}
+{"pair": 44, "tool": "azmcp-storage-account-list", "code": "rename", "targets": ["azmcp_storage_account_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-storage-blob-container-details", "code": "rename", "targets": ["azmcp_storage_blob_container_details"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-storage-blob-container-list", "code": "rename", "targets": ["azmcp_storage_blob_container_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-storage-blob-list", "code": "rename", "targets": ["azmcp_storage_blob_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-storage-table-list", "code": "rename", "targets": ["azmcp_storage_table_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-subscription-list", "code": "rename", "targets": ["azmcp_subscription_list"], "note": "Hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "microsoft_code_sample_search", "code": "deleted", "targets": [], "note": "Microsoft Learn docs tool gone; no added tool searches or fetches docs"}
+{"pair": 44, "tool": "microsoft_docs_fetch", "code": "deleted", "targets": [], "note": "Microsoft Learn docs tool gone; no added tool searches or fetches docs"}
+{"pair": 44, "tool": "microsoft_docs_search", "code": "deleted", "targets": [], "note": "Microsoft Learn docs tool gone; no added tool searches or fetches docs"}
+{"pair": 44, "summary": "Azure MCP 0.4.0 renamed every tool from hyphenated to underscore names, dropped three Microsoft Learn docs tools and added AKS cluster listing."}
+{"pair": 58, "tool": "browser_click", "code": "merge", "targets": ["browser"], "note": "Now the click <target> command of the browser tool"}
+{"pair": 58, "tool": "browser_get_console_logs", "code": "unclear", "targets": [], "note": "Truncated browser description shows no console command; cannot confirm"}
+{"pair": 58, "tool": "browser_go_back", "code": "merge", "targets": ["browser"], "note": "Now the back command of the browser tool"}
+{"pair": 58, "tool": "browser_go_forward", "code": "merge", "targets": ["browser"], "note": "Now the forward command of the browser tool"}
+{"pair": 58, "tool": "browser_hover", "code": "unclear", "targets": [], "note": "Truncated browser description shows no hover command; cannot confirm"}
+{"pair": 58, "tool": "browser_navigate", "code": "merge", "targets": ["browser"], "note": "Now the goto <url> command of the browser tool"}
+{"pair": 58, "tool": "browser_press_key", "code": "merge", "targets": ["browser"], "note": "Now the press <key> command of the browser tool"}
+{"pair": 58, "tool": "browser_screenshot", "code": "unclear", "targets": [], "note": "Truncated browser description shows no screenshot command; cannot confirm"}
+{"pair": 58, "tool": "browser_select_option", "code": "merge", "targets": ["browser"], "note": "Now the select <target> <value> command of the browser tool"}
+{"pair": 58, "tool": "browser_snapshot", "code": "unclear", "targets": [], "note": "Reads exist but truncated description shows no snapshot command"}
+{"pair": 58, "tool": "browser_type", "code": "merge", "targets": ["browser"], "note": "Now the fill <target> <text> [--submit] command of the browser tool"}
+{"pair": 58, "tool": "browser_wait", "code": "merge", "targets": ["browser"], "note": "Now the wait <ms> command of the browser tool"}
+{"pair": 58, "summary": "Browser MCP 2.0 replaced all twelve tools with a single command-script browser tool."}
+{"pair": 61, "tool": "21st_magic_mock_tool", "code": "deleted", "targets": [], "note": "Mockup snippet tool gone; component_builder existed before with a different job"}
+{"pair": 61, "summary": "21st Magic dropped its mock UI-snippet tool, keeping the component builder and logo search."}
+{"pair": 62, "tool": "dataconnect_execute_graphql", "code": "merge", "targets": ["dataconnect_execute"], "note": "Arbitrary GraphQL execution now done by unified dataconnect_execute"}
+{"pair": 62, "tool": "dataconnect_execute_graphql_read", "code": "merge", "targets": ["dataconnect_execute"], "note": "Read-only GraphQL now via dataconnect_execute; read-only guarantee lost"}
+{"pair": 62, "tool": "dataconnect_execute_mutation", "code": "merge", "targets": ["dataconnect_execute"], "note": "Mutations run as GraphQL text in dataconnect_execute; no operationName/connector_id"}
+{"pair": 62, "tool": "dataconnect_execute_query", "code": "merge", "targets": ["dataconnect_execute"], "note": "Queries run as GraphQL text in dataconnect_execute; no operationName/connector_id"}
+{"pair": 62, "tool": "dataconnect_get_connectors", "code": "merge", "targets": ["dataconnect_info"], "note": "Connector info now part of dataconnect_info resource overview"}
+{"pair": 62, "tool": "dataconnect_get_schema", "code": "merge", "targets": ["dataconnect_info"], "note": "Schema info now part of dataconnect_info resource overview"}
+{"pair": 62, "tool": "dataconnect_list_services", "code": "merge", "targets": ["dataconnect_info"], "note": "Service listing now part of dataconnect_info resource overview"}
+{"pair": 62, "summary": "Firebase consolidated four Data Connect execute tools into dataconnect_execute and three info tools into dataconnect_info."}
+{"pair": 64, "tool": "crashlytics_add_note", "code": "rename_params", "targets": ["crashlytics_create_note"], "note": "Same description; app_id/issue_id renamed to appId/issueId"}
+{"pair": 64, "tool": "crashlytics_get_issue_details", "code": "rename_params", "targets": ["crashlytics_get_issue"], "note": "Same issue lookup; params renamed to camelCase"}
+{"pair": 64, "tool": "crashlytics_get_sample_crash_for_issue", "code": "rename_params", "targets": ["crashlytics_list_events"], "note": "list_events fetches sample crashes via filter; variant_id/sample_count replaced"}
+{"pair": 64, "tool": "crashlytics_list_top_devices", "code": "split", "targets": ["crashlytics_get_top_android_devices", "crashlytics_get_top_apple_devices"], "note": "Device ranking divided into Android and Apple tools"}
+{"pair": 64, "tool": "crashlytics_list_top_issues", "code": "rename_params", "targets": ["crashlytics_get_top_issues"], "note": "Same top-issues ranking; params now appId, filter, pageSize"}
+{"pair": 64, "tool": "crashlytics_list_top_operating_systems", "code": "rename_params", "targets": ["crashlytics_get_top_operating_systems"], "note": "Same OS ranking; params now appId, filter, pageSize"}
+{"pair": 64, "tool": "crashlytics_list_top_versions", "code": "rename_params", "targets": ["crashlytics_get_top_versions"], "note": "Same version ranking; params now appId, filter, pageSize"}
+{"pair": 64, "summary": "Firebase reworked the Crashlytics tools to camelCase params and filter-based get_top_* reports, splitting devices by platform."}
+{"pair": 71, "tool": "reset_network_condition", "code": "deleted", "targets": [], "note": "sim_statusbar clear only resets status-bar icon, not network conditions"}
+{"pair": 71, "tool": "set_network_condition", "code": "deleted", "targets": [], "note": "sim_statusbar only changes the network icon; no throttling tool remains"}
+{"pair": 71, "summary": "XcodeBuildMCP dropped network-condition simulation, added a cosmetic status-bar tool, tool discovery, diagnostics and name-based launch/stop."}
+{"pair": 79, "tool": "repo_list_pull_requests_by_project", "code": "merge", "targets": ["repo_list_pull_requests_by_repo_or_project"], "note": "Now chosen by passing project to the combined list tool"}
+{"pair": 79, "tool": "repo_list_pull_requests_by_repo", "code": "merge", "targets": ["repo_list_pull_requests_by_repo_or_project"], "note": "Now chosen by passing repositoryId to the combined list tool"}
+{"pair": 79, "summary": "Azure DevOps merged the by-project and by-repo PR listing tools into one and added a test-case steps updater."}
+{"pair": 80, "tool": "repo_resolve_comment", "code": "rename_params", "targets": ["repo_update_pull_request_thread"], "note": "Resolving is now setting status via thread update; fullResponse dropped, project/status added"}
+{"pair": 80, "summary": "Azure DevOps generalised comment resolving into a thread-status update tool and added pipeline, suite and revision tools."}
+{"pair": 84, "tool": "fetch_full_docs", "code": "deleted", "targets": [], "note": "search_docs_chunks returns chunks only; no tool fetches full pages"}
+{"pair": 84, "tool": "introspect_graphql_schema", "code": "deleted", "targets": [], "note": "Only GraphQL validation remains; no schema introspection tool"}
+{"pair": 84, "tool": "learn_extension_target_types", "code": "deleted", "targets": [], "note": "No remaining tool returns extension target type declarations"}
+{"pair": 84, "summary": "Shopify Dev MCP removed full-doc fetch, GraphQL introspection and extension-type tools, leaving learn, search and validate tools."}
+{"pair": 87, "tool": "create_primitive", "code": "absorbed", "targets": ["create_object"], "note": "create_object already creates the same primitive types; color via set_material"}
+{"pair": 87, "tool": "set_object_property", "code": "absorbed", "targets": ["modify_object", "set_material"], "note": "modify_object sets location/rotation/scale/visible; set_material sets color"}
+{"pair": 87, "summary": "Blender MCP dropped two redundant object tools covered by create_object/modify_object and added Poly Haven asset tools."}
+{"pair": 101, "tool": "company_research", "code": "deleted", "targets": [], "note": "Targeted company-site research gone; only generic web_search remains"}
+{"pair": 101, "summary": "Exa MCP removed company_research, leaving only web_search."}
+{"pair": 103, "tool": "competitor_finder_exa", "code": "deleted", "targets": [], "note": "No remaining tool finds competitors; only generic search tools"}
+{"pair": 103, "tool": "github_search_exa", "code": "deleted", "targets": [], "note": "GitHub-specialised search gone; only generic web_search_exa remains"}
+{"pair": 103, "tool": "research_paper_search_exa", "code": "deleted", "targets": [], "note": "Paper-specialised search gone; only generic web_search_exa remains"}
+{"pair": 103, "tool": "wikipedia_search_exa", "code": "deleted", "targets": [], "note": "Wikipedia-specialised search gone; only generic web_search_exa remains"}
+{"pair": 103, "summary": "Exa MCP dropped four specialised search tools from the default set, keeping web, company, LinkedIn, crawl and deep research."}
+{"pair": 106, "tool": "crawling_exa", "code": "rename_params", "targets": ["web_fetch_exa"], "note": "Same description; maxAgeHours, subpages and subpageTarget removed"}
+{"pair": 106, "tool": "get_code_context_exa", "code": "deleted", "targets": [], "note": "No remaining tool targets code examples; only web search and fetch"}
+{"pair": 106, "summary": "Exa MCP renamed crawling_exa to web_fetch_exa with fewer options and dropped the code-context tool."}

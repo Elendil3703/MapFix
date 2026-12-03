@@ -1,0 +1,32 @@
+{"id": "s182", "code": "yes", "reason": "Listed in skill's MCP tools table beside Azure MCP tools; no other server named."}
+{"id": "s183", "code": "yes", "reason": "Listed in skill's MCP tools table beside Azure MCP tools; no other server named."}
+{"id": "s184", "code": "yes", "reason": "Listed in skill's MCP tools table beside Azure MCP tools; no other server named."}
+{"id": "s185", "code": "yes", "reason": "Skill says prefer Azure MCP tools such as azmcp-monitor-log-query."}
+{"id": "s186", "code": "no", "reason": "Project agent file attributes microsoft_docs_search to the Microsoft Learn server, not Azure MCP."}
+{"id": "s187", "code": "yes", "reason": "Listed in skill's MCP tools table beside Azure MCP tools; no other server named."}
+{"id": "s188", "code": "no", "reason": "Named as a Microsoft Learn MCP tool, a different server."}
+{"id": "s189", "code": "no", "reason": "Same repo's skill attributes microsoft_docs tools to Microsoft Learn MCP Server."}
+{"id": "s190", "code": "yes", "reason": "Listed in skill's MCP tools table beside Azure MCP tools; no other server named."}
+{"id": "s191", "code": "yes", "reason": "Code block says use Azure MCP extension_azqr tool."}
+{"id": "s192", "code": "yes", "reason": "Listed in skill's MCP tools table beside Azure MCP tools; no other server named."}
+{"id": "s193", "code": "no", "reason": "Generic MCP browser capture tools (with read_page, get_page_text), not claude-flow's."}
+{"id": "s194", "code": "yes", "reason": "Ruflo-browser plugin skill steps call browser_* tools of the ruflo MCP server."}
+{"id": "s195", "code": "yes", "reason": "Ruflo-browser skill steps call browser_get-url, browser_select, browser_eval tools."}
+{"id": "s196", "code": "yes", "reason": "CLAUDE.md lists supabase MCP tools list_tables, get_advisors, get_logs."}
+{"id": "s197", "code": "yes", "reason": "CLAUDE.md lists Firecrawl tools used for enrichment, incl. firecrawl_extract."}
+{"id": "s198", "code": "yes", "reason": "Atlas tools table of MongoDB MCP server lists atlas-list-projects."}
+{"id": "s199", "code": "yes", "reason": "Skill tells model to use atlas-inspect-cluster / atlas-list-projects MongoDB MCP tools."}
+{"id": "s200", "code": "yes", "reason": "Essential Task Master MCP tools list includes initialize_project."}
+{"id": "s201", "code": "yes", "reason": "Taskmaster rules name rename_tag as the MCP Tool."}
+{"id": "s202", "code": "yes", "reason": "Taskmaster rules name delete_tag as MCP Tool; agent lists Task Master MCP tools."}
+{"id": "s203", "code": "yes", "reason": "Agent lists Task Master MCP tools incl. complexity_report."}
+{"id": "s204", "code": "yes", "reason": "Workflow rules pair MCP tool names with task-master CLI commands."}
+{"id": "s205", "code": "yes", "reason": "Essential Task Master MCP tools list includes initialize_project."}
+{"id": "s206", "code": "yes", "reason": "Agent lists Task Master MCP tools incl. complexity_report."}
+{"id": "s207", "code": "yes", "reason": "Taskmaster rules use move_task/update_task MCP tool names with CLI equivalents."}
+{"id": "s208", "code": "yes", "reason": "Agent lists Task Master MCP tools incl. complexity_report."}
+{"id": "s209", "code": "no", "reason": "tavily-search is a skill/slash command name and directory, not the tool."}
+{"id": "s210", "code": "yes", "reason": "Says use the Tavily MCP tool tavily-search if available."}
+{"id": "s211", "code": "no", "reason": "set_material is an Unreal Python method call, not a Blender MCP tool."}
+{"id": "s212", "code": "no", "reason": "create_primitive() is a function in a local Python utility module."}
+{"id": "s213", "code": "no", "reason": "web_search is a Copilot CLI native tool; MCP tools use server/tool notation."}

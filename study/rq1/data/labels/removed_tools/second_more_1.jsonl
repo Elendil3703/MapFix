@@ -1,0 +1,246 @@
+{"pair": 2, "tool": "browser_wait", "code": "rename_params", "targets": ["browser_wait_for"], "note": "wait_for keeps time wait, adds text/textGone; time no longer required"}
+{"pair": 2, "summary": "browser_wait generalised into browser_wait_for, which also waits for text."}
+{"pair": 3, "tool": "browser_generate_playwright_test", "code": "deleted", "targets": [], "note": "no new or unchanged tool generates Playwright tests"}
+{"pair": 3, "tool": "browser_pdf_save", "code": "deleted", "targets": [], "note": "no PDF saving tool remains; browser_evaluate is unrelated JS evaluation"}
+{"pair": 3, "summary": "Test generation and PDF saving dropped; JavaScript evaluation tool added."}
+{"pair": 7, "tool": "browser_webmcp_call", "code": "deleted", "targets": [], "note": "WebMCP support removed; no tool calls page-registered tools"}
+{"pair": 7, "tool": "browser_webmcp_list", "code": "deleted", "targets": [], "note": "WebMCP support removed; no tool lists page-registered tools"}
+{"pair": 7, "summary": "WebMCP tools removed; unrelated media emulation tool added."}
+{"pair": 8, "tool": "get-library-documentation", "code": "rename_params", "targets": ["get-library-docs"], "note": "same doc fetch; libraryName replaced by context7CompatibleLibraryID"}
+{"pair": 8, "tool": "list-available-docs", "code": "rename", "targets": ["resolve-library-id"], "note": "same lookup step before fetching docs, same libraryName param"}
+{"pair": 8, "summary": "Both tools renamed; library lookup now resolves an ID used by the docs fetch."}
+{"pair": 12, "tool": "enable_branching", "code": "deleted", "targets": [], "note": "no tool enables branching; create_branch existed before and is unchanged"}
+{"pair": 12, "summary": "The enable_branching step was dropped with no replacement; all other tools kept."}
+{"pair": 13, "tool": "get_anon_key", "code": "rename", "targets": ["get_publishable_keys"], "note": "same project_id param; returns publishable keys including legacy anon keys"}
+{"pair": 13, "summary": "Anon key getter renamed and broadened to all publishable keys."}
+{"pair": 15, "tool": "playwright", "code": "rename", "targets": ["browser_eval"], "note": "identical Playwright automation description and params under new name"}
+{"pair": 15, "summary": "The playwright tool was renamed to browser_eval."}
+{"pair": 16, "tool": "nextjs_runtime", "code": "split", "targets": ["nextjs_index", "nextjs_call"], "note": "discovery moved to nextjs_index, tool invocation to nextjs_call"}
+{"pair": 16, "summary": "Action-based nextjs_runtime split into separate discover and call tools."}
+{"pair": 18, "tool": "get_current_config", "code": "deleted", "targets": [], "note": "no tool reports agent configuration in new version"}
+{"pair": 18, "tool": "initial_instructions", "code": "deleted", "targets": [], "note": "no instruction-providing tool remains; onboarding is a different function"}
+{"pair": 18, "tool": "prepare_for_new_conversation", "code": "deleted", "targets": [], "note": "no replacement tool for conversation handover instructions"}
+{"pair": 18, "tool": "remove_project", "code": "deleted", "targets": [], "note": "only activate_project remains; no project removal"}
+{"pair": 18, "tool": "replace_regex", "code": "deleted", "targets": [], "note": "no regex file edit remains; replace_symbol_body is symbol-level only"}
+{"pair": 18, "tool": "restart_language_server", "code": "deleted", "targets": [], "note": "no tool restarts the language server"}
+{"pair": 18, "tool": "summarize_changes", "code": "deleted", "targets": [], "note": "no summarize tool; think_about tools serve other purposes"}
+{"pair": 18, "tool": "switch_modes", "code": "deleted", "targets": [], "note": "no mode switching tool remains"}
+{"pair": 18, "summary": "Eight config, mode and editing tools vanished with nothing added, likely a default tool-set reduction."}
+{"pair": 26, "tool": "update_project_item", "code": "deleted", "targets": [], "note": "no project item update tool among unchanged project tools"}
+{"pair": 26, "summary": "Project item update tool dropped; all other 101 tools unchanged."}
+{"pair": 27, "tool": "add_project_item", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "cancel_workflow_run", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "create_gist", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "delete_project_item", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "delete_workflow_run_logs", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "dismiss_notification", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "download_workflow_run_artifact", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "get_code_scanning_alert", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "get_dependabot_alert", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "get_discussion", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "get_discussion_comments", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "get_global_security_advisory", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "get_job_logs", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "get_notification_details", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "get_project", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "get_project_field", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "get_project_item", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "get_pull_request", "code": "merge", "targets": ["pull_request_read"], "note": "PR read operation now chosen via method param of pull_request_read"}
+{"pair": 27, "tool": "get_pull_request_diff", "code": "merge", "targets": ["pull_request_read"], "note": "PR read operation now chosen via method param of pull_request_read"}
+{"pair": 27, "tool": "get_pull_request_files", "code": "merge", "targets": ["pull_request_read"], "note": "PR read operation now chosen via method param of pull_request_read"}
+{"pair": 27, "tool": "get_pull_request_review_comments", "code": "merge", "targets": ["pull_request_read"], "note": "PR read operation now chosen via method param of pull_request_read"}
+{"pair": 27, "tool": "get_pull_request_reviews", "code": "merge", "targets": ["pull_request_read"], "note": "PR read operation now chosen via method param of pull_request_read"}
+{"pair": 27, "tool": "get_pull_request_status", "code": "merge", "targets": ["pull_request_read"], "note": "PR read operation now chosen via method param of pull_request_read"}
+{"pair": 27, "tool": "get_secret_scanning_alert", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "get_workflow_run", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "get_workflow_run_logs", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "get_workflow_run_usage", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "list_code_scanning_alerts", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "list_dependabot_alerts", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "list_discussion_categories", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "list_discussions", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "list_gists", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "list_global_security_advisories", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "list_notifications", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "list_org_repository_security_advisories", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "list_project_fields", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "list_project_items", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "list_projects", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "list_repository_security_advisories", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "list_secret_scanning_alerts", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "list_starred_repositories", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "list_workflow_jobs", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "list_workflow_run_artifacts", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "list_workflow_runs", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "list_workflows", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "manage_notification_subscription", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "manage_repository_notification_subscription", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "mark_all_notifications_read", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "rerun_failed_jobs", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "rerun_workflow_run", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "run_workflow", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "search_orgs", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "star_repository", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "unstar_repository", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "tool": "update_gist", "code": "deleted", "targets": [], "note": "no added or unchanged tool covers it; likely moved out of default toolset"}
+{"pair": 27, "summary": "Large default tool-set cut: 49 actions/projects/security/notification/gist tools vanished; six PR getters merged into pull_request_read."}
+{"pair": 29, "tool": "add_sub_issue", "code": "merge", "targets": ["sub_issue_write"], "note": "sub-issue add now a method of sub_issue_write"}
+{"pair": 29, "tool": "create_issue", "code": "merge", "targets": ["issue_write"], "note": "issue creation now a method of issue_write, shared with update"}
+{"pair": 29, "tool": "get_issue", "code": "merge", "targets": ["issue_read"], "note": "issue details now a method of issue_read"}
+{"pair": 29, "tool": "get_issue_comments", "code": "merge", "targets": ["issue_read"], "note": "issue comments read via issue_read method with paging"}
+{"pair": 29, "tool": "list_label", "code": "merge", "targets": ["issue_read"], "note": "issue labels likely an issue_read method; repo-wide listing unclear"}
+{"pair": 29, "tool": "list_sub_issues", "code": "merge", "targets": ["issue_read"], "note": "per-issue sub-issue listing fits issue_read method with paging"}
+{"pair": 29, "tool": "remove_sub_issue", "code": "merge", "targets": ["sub_issue_write"], "note": "sub-issue removal now a method of sub_issue_write"}
+{"pair": 29, "tool": "reprioritize_sub_issue", "code": "merge", "targets": ["sub_issue_write"], "note": "after_id/before_id kept in sub_issue_write method"}
+{"pair": 29, "tool": "update_issue", "code": "merge", "targets": ["issue_write"], "note": "issue update now a method of issue_write"}
+{"pair": 29, "summary": "Issue and sub-issue tools consolidated into method-based issue_read, issue_write and sub_issue_write."}
+{"pair": 33, "tool": "devserver.start", "code": "rename", "targets": ["devserver_start"], "note": "dot replaced by underscore; same params and description"}
+{"pair": 33, "tool": "devserver.stop", "code": "rename", "targets": ["devserver_stop"], "note": "dot replaced by underscore; same params and description"}
+{"pair": 33, "tool": "devserver.wait_for_build", "code": "rename", "targets": ["devserver_wait_for_build"], "note": "dot replaced by underscore; same params and description"}
+{"pair": 33, "summary": "Dev server tools renamed from dotted to underscore names."}
+{"pair": 35, "tool": "add_dependency", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "add_subtask", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "add_tag", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "add_task", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "analyze_project_complexity", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "autopilot_abort", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "autopilot_commit", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "autopilot_complete_phase", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "autopilot_finalize", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "autopilot_next", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "autopilot_resume", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "autopilot_start", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "autopilot_status", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "clear_subtasks", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "complexity_report", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "copy_tag", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "delete_tag", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "expand_all", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "fix_dependencies", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "generate", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "initialize_project", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "list_tags", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "models", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "move_task", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "remove_dependency", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "remove_subtask", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "remove_task", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "rename_tag", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "research", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "response-language", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "rules", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "scope_down_task", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "scope_up_task", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "update", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "update_task", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "use_tag", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "tool": "validate_dependencies", "code": "deleted", "targets": [], "note": "no added tools; none of the seven core tools provides this"}
+{"pair": 35, "summary": "Server cut to seven core task tools with nothing added, likely a reduced default tool set."}
+{"pair": 38, "tool": "nx_current_running_task_output", "code": "deleted", "targets": [], "note": "no tool reads running task output in new version"}
+{"pair": 38, "tool": "nx_current_running_tasks_details", "code": "deleted", "targets": [], "note": "no tool lists running Nx tasks in new version"}
+{"pair": 38, "summary": "Running-task inspection tools removed with nothing added."}
+{"pair": 39, "tool": "nx_available_plugins", "code": "deleted", "targets": [], "note": "only nx_docs remains; no plugin listing"}
+{"pair": 39, "tool": "nx_generator_schema", "code": "deleted", "targets": [], "note": "only nx_docs remains; no generator schema tool"}
+{"pair": 39, "tool": "nx_generators", "code": "deleted", "targets": [], "note": "only nx_docs remains; no generator listing"}
+{"pair": 39, "tool": "nx_project_details", "code": "deleted", "targets": [], "note": "only nx_docs remains; no project config tool"}
+{"pair": 39, "tool": "nx_workspace", "code": "deleted", "targets": [], "note": "only nx_docs remains; no project graph tool"}
+{"pair": 39, "tool": "nx_workspace_path", "code": "deleted", "targets": [], "note": "only nx_docs remains; no workspace path tool"}
+{"pair": 39, "summary": "Six workspace tools vanished leaving only nx_docs, likely hidden by default rather than replaced."}
+{"pair": 41, "tool": "navigate", "code": "rename_params", "targets": ["puppeteer_navigate"], "note": "prefixed name; url becomes required"}
+{"pair": 41, "summary": "navigate gained a puppeteer_ prefix alongside four new browser tools."}
+{"pair": 44, "tool": "azmcp-appconfig-account-list", "code": "rename", "targets": ["azmcp_appconfig_account_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-appconfig-kv-delete", "code": "rename", "targets": ["azmcp_appconfig_kv_delete"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-appconfig-kv-list", "code": "rename", "targets": ["azmcp_appconfig_kv_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-appconfig-kv-lock", "code": "rename", "targets": ["azmcp_appconfig_kv_lock"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-appconfig-kv-set", "code": "rename", "targets": ["azmcp_appconfig_kv_set"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-appconfig-kv-show", "code": "rename", "targets": ["azmcp_appconfig_kv_show"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-appconfig-kv-unlock", "code": "rename", "targets": ["azmcp_appconfig_kv_unlock"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-azureterraformbestpractices-get", "code": "rename", "targets": ["azmcp_azureterraformbestpractices_get"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-bestpractices-get", "code": "rename", "targets": ["azmcp_bestpractices_get"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-bicepschema-get", "code": "rename", "targets": ["azmcp_bicepschema_get"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-cosmos-account-list", "code": "rename", "targets": ["azmcp_cosmos_account_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-cosmos-database-container-item-query", "code": "rename", "targets": ["azmcp_cosmos_database_container_item_query"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-cosmos-database-container-list", "code": "rename", "targets": ["azmcp_cosmos_database_container_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-cosmos-database-list", "code": "rename", "targets": ["azmcp_cosmos_database_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-datadog-monitoredresources-list", "code": "rename", "targets": ["azmcp_datadog_monitoredresources_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-extension-az", "code": "rename", "targets": ["azmcp_extension_az"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-extension-azd", "code": "rename", "targets": ["azmcp_extension_azd"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-foundry-models-deploy", "code": "rename", "targets": ["azmcp_foundry_models_deploy"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-foundry-models-deployments-list", "code": "rename", "targets": ["azmcp_foundry_models_deployments_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-foundry-models-list", "code": "rename", "targets": ["azmcp_foundry_models_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-grafana-list", "code": "rename", "targets": ["azmcp_grafana_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-group-list", "code": "rename", "targets": ["azmcp_group_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-keyvault-key-create", "code": "rename", "targets": ["azmcp_keyvault_key_create"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-keyvault-key-get", "code": "rename", "targets": ["azmcp_keyvault_key_get"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-keyvault-key-list", "code": "rename", "targets": ["azmcp_keyvault_key_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-keyvault-secret-get", "code": "rename", "targets": ["azmcp_keyvault_secret_get"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-kusto-cluster-get", "code": "rename", "targets": ["azmcp_kusto_cluster_get"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-kusto-cluster-list", "code": "rename", "targets": ["azmcp_kusto_cluster_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-kusto-database-list", "code": "rename", "targets": ["azmcp_kusto_database_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-kusto-query", "code": "rename", "targets": ["azmcp_kusto_query"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-kusto-sample", "code": "rename", "targets": ["azmcp_kusto_sample"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-kusto-table-list", "code": "rename", "targets": ["azmcp_kusto_table_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-kusto-table-schema", "code": "rename", "targets": ["azmcp_kusto_table_schema"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-monitor-healthmodels-entity-gethealth", "code": "rename", "targets": ["azmcp_monitor_healthmodels_entity_gethealth"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-monitor-metrics-definitions", "code": "rename", "targets": ["azmcp_monitor_metrics_definitions"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-monitor-metrics-query", "code": "rename", "targets": ["azmcp_monitor_metrics_query"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-monitor-resource-log-query", "code": "rename", "targets": ["azmcp_monitor_resource_log_query"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-monitor-table-list", "code": "rename", "targets": ["azmcp_monitor_table_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-monitor-table-type-list", "code": "rename", "targets": ["azmcp_monitor_table_type_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-monitor-workspace-list", "code": "rename", "targets": ["azmcp_monitor_workspace_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-monitor-workspace-log-query", "code": "rename", "targets": ["azmcp_monitor_workspace_log_query"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-postgres-database-list", "code": "rename", "targets": ["azmcp_postgres_database_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-postgres-database-query", "code": "rename", "targets": ["azmcp_postgres_database_query"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-postgres-server-config", "code": "rename", "targets": ["azmcp_postgres_server_config"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-postgres-server-list", "code": "rename", "targets": ["azmcp_postgres_server_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-postgres-server-param", "code": "rename", "targets": ["azmcp_postgres_server_param"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-postgres-server-setparam", "code": "rename", "targets": ["azmcp_postgres_server_setparam"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-postgres-table-list", "code": "rename", "targets": ["azmcp_postgres_table_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-postgres-table-schema", "code": "rename", "targets": ["azmcp_postgres_table_schema"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-redis-cache-accesspolicy-list", "code": "rename", "targets": ["azmcp_redis_cache_accesspolicy_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-redis-cache-list", "code": "rename", "targets": ["azmcp_redis_cache_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-redis-cluster-database-list", "code": "rename", "targets": ["azmcp_redis_cluster_database_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-redis-cluster-list", "code": "rename", "targets": ["azmcp_redis_cluster_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-role-assignment-list", "code": "rename", "targets": ["azmcp_role_assignment_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-search-index-describe", "code": "rename", "targets": ["azmcp_search_index_describe"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-search-index-list", "code": "rename", "targets": ["azmcp_search_index_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-search-index-query", "code": "rename", "targets": ["azmcp_search_index_query"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-search-service-list", "code": "rename", "targets": ["azmcp_search_service_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-servicebus-queue-details", "code": "rename", "targets": ["azmcp_servicebus_queue_details"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-servicebus-topic-details", "code": "rename", "targets": ["azmcp_servicebus_topic_details"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-servicebus-topic-subscription-details", "code": "rename", "targets": ["azmcp_servicebus_topic_subscription_details"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-sql-db-show", "code": "rename", "targets": ["azmcp_sql_db_show"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-sql-server-entraadmin-list", "code": "rename", "targets": ["azmcp_sql_server_entra-admin_list"], "note": "separator change and entra-admin spelling; same params and description"}
+{"pair": 44, "tool": "azmcp-storage-account-list", "code": "rename", "targets": ["azmcp_storage_account_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-storage-blob-container-details", "code": "rename", "targets": ["azmcp_storage_blob_container_details"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-storage-blob-container-list", "code": "rename", "targets": ["azmcp_storage_blob_container_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-storage-blob-list", "code": "rename", "targets": ["azmcp_storage_blob_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-storage-table-list", "code": "rename", "targets": ["azmcp_storage_table_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "azmcp-subscription-list", "code": "rename", "targets": ["azmcp_subscription_list"], "note": "hyphens replaced by underscores; same params and description"}
+{"pair": 44, "tool": "microsoft_code_sample_search", "code": "deleted", "targets": [], "note": "no Microsoft Learn docs tool among added tools"}
+{"pair": 44, "tool": "microsoft_docs_fetch", "code": "deleted", "targets": [], "note": "no Microsoft Learn docs tool among added tools"}
+{"pair": 44, "tool": "microsoft_docs_search", "code": "deleted", "targets": [], "note": "no Microsoft Learn docs tool among added tools"}
+{"pair": 44, "summary": "All azmcp tools renamed from hyphen to underscore names; three Microsoft Learn docs tools dropped; AKS list added."}
+{"pair": 48, "tool": "extension_az", "code": "deleted", "targets": [], "note": "no generic Azure CLI runner remains; routers expose fixed subcommands"}
+{"pair": 48, "tool": "extension_azd", "code": "deleted", "targets": [], "note": "no azd runner remains; deploy router covers only deployment plans"}
+{"pair": 48, "summary": "Generic az and azd CLI passthrough tools removed; AppLens diagnostics router added."}
+{"pair": 49, "tool": "azuremanagedlustre", "code": "rename", "targets": ["managedlustre"], "note": "same Lustre router, same params, shorter name"}
+{"pair": 49, "tool": "group", "code": "rename_params", "targets": ["group_list"], "note": "router replaced by direct resource group list tool with flat params"}
+{"pair": 49, "tool": "subscription", "code": "rename_params", "targets": ["subscription_list"], "note": "router replaced by direct subscription list tool with flat params"}
+{"pair": 49, "summary": "Lustre router renamed; group and subscription routers became flat list tools; new service routers added."}
+{"pair": 50, "tool": "get_bestpractices", "code": "rename", "targets": ["get_azure_bestpractices"], "note": "identical description and params under a more specific name"}
+{"pair": 50, "summary": "Best-practices router renamed to get_azure_bestpractices; fourteen new service routers and a resource list tool added."}
+{"pair": 55, "tool": "firecrawl_extract", "code": "absorbed", "targets": ["firecrawl_scrape", "firecrawl_agent"], "note": "deprecated shim; own description redirects to scrape JSON format or agent"}
+{"pair": 55, "tool": "firecrawl_research_search_github", "code": "absorbed", "targets": ["firecrawl_developer_search"], "note": "deprecated shim; developer_search covers GitHub issues, PRs, READMEs"}
+{"pair": 55, "summary": "Two deprecated compatibility shims removed; their functions live in existing unchanged tools."}
+{"pair": 57, "tool": "git_init", "code": "deleted", "targets": [], "note": "no remaining tool initializes a repository"}
+{"pair": 57, "summary": "git_init dropped; other git tools unchanged."}
+{"pair": 74, "tool": "launch_app_logs_sim", "code": "absorbed", "targets": ["launch_app_sim"], "note": "launch_app_sim now captures runtime logs automatically"}
+{"pair": 74, "tool": "start_sim_log_cap", "code": "absorbed", "targets": ["launch_app_sim", "build_run_sim"], "note": "log capture now automatic on launch; log file path returned"}
+{"pair": 74, "tool": "stop_sim_log_cap", "code": "absorbed", "targets": ["stop_app_sim"], "note": "stop_app_sim stops app; logs already in launch's log file"}
+{"pair": 74, "summary": "Explicit simulator log-capture tools removed because launch tools now capture logs automatically."}
+{"pair": 76, "tool": "wit_close_and_link_workitem_duplicates", "code": "deleted", "targets": [], "note": "no single tool closes duplicates; only generic update/link tools remain"}
+{"pair": 76, "summary": "Duplicate-closing work item tool removed; PR comment thread creation tool added."}
+{"pair": 79, "tool": "repo_list_pull_requests_by_project", "code": "merge", "targets": ["repo_list_pull_requests_by_repo_or_project"], "note": "project-scoped listing now chosen by passing project to combined tool"}
+{"pair": 79, "tool": "repo_list_pull_requests_by_repo", "code": "merge", "targets": ["repo_list_pull_requests_by_repo_or_project"], "note": "repo-scoped listing now chosen by passing repositoryId to combined tool"}
+{"pair": 79, "summary": "Repo and project PR listing tools merged into one tool; test case step update tool added."}

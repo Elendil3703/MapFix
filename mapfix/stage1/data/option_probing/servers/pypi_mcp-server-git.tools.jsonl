@@ -1,0 +1,1 @@
+{"server": "pypi:mcp-server-git", "version": "2026.10.19", "label": "default", "env": {}, "args": [], "status": "ok", "network": "offline", "tools": ["git_add", "git_branch", "git_checkout", "git_commit", "git_create_branch", "git_diff", "git_diff_staged", "git_diff_unstaged", "git_log", "git_reset", "git_show", "git_status"]}

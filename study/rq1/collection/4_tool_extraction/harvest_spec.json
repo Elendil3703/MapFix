@@ -1,0 +1,467 @@
+{
+  "_note": "How each server is started for tools/list. Arguments follow the most common project config (launch_templates.txt); secrets are fake placeholders. argsets are tried in order until one starts. stop_after: walk versions newest first and stop after this many consecutive failures (CLIs whose MCP subcommand appeared late). fixture/cwd/extra: CLIs that belong to a kind of project start inside a minimal project of that kind (files written before start; cwd=install runs in the install directory so the project sees its own node_modules; extra packages are installed with the same date cutoff). fixture_optional: if the fixture start fails (e.g. a login prompt), retry in a plain directory and record context=plain.",
+  "npm:@playwright/mcp": {
+    "argsets": [
+      [
+        "--headless"
+      ],
+      []
+    ]
+  },
+  "npm:@upstash/context7-mcp": {},
+  "npm:chrome-devtools-mcp": {
+    "env": {
+      "CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS": "1"
+    }
+  },
+  "npm:shadcn": {
+    "bin": "shadcn",
+    "argsets": [
+      [
+        "mcp"
+      ]
+    ],
+    "stop_after": 3,
+    "fixture": {
+      "components.json": {
+        "$schema": "https://ui.shadcn.com/schema.json",
+        "style": "new-york",
+        "rsc": true,
+        "tsx": true,
+        "tailwind": {
+          "config": "",
+          "css": "app/globals.css",
+          "baseColor": "neutral",
+          "cssVariables": true
+        },
+        "aliases": {
+          "components": "@/components",
+          "utils": "@/lib/utils",
+          "ui": "@/components/ui"
+        }
+      }
+    }
+  },
+  "npm:@modelcontextprotocol/server-github": {
+    "env": {
+      "GITHUB_PERSONAL_ACCESS_TOKEN": "dummy-not-a-real-key"
+    }
+  },
+  "npm:@modelcontextprotocol/server-filesystem": {
+    "argsets": [
+      [
+        "/tmp/ws"
+      ]
+    ]
+  },
+  "npm:@modelcontextprotocol/server-sequential-thinking": {},
+  "npm:@supabase/mcp-server-supabase": {
+    "argsets": [
+      [
+        "--access-token",
+        "dummy-not-a-real-key"
+      ]
+    ],
+    "env": {
+      "SUPABASE_ACCESS_TOKEN": "dummy-not-a-real-key"
+    }
+  },
+  "npm:next-devtools-mcp": {
+    "env": {
+      "NEXT_TELEMETRY_DISABLED": "1"
+    }
+  },
+  "npm:@modelcontextprotocol/server-postgres": {
+    "argsets": [
+      [
+        "postgresql://localhost/db"
+      ]
+    ]
+  },
+  "npm:@modelcontextprotocol/server-memory": {
+    "env": {
+      "MEMORY_FILE_PATH": "/tmp/ws/memory.json"
+    }
+  },
+  "git:https://github.com/oraios/serena": {
+    "package": "https://github.com/oraios/serena",
+    "bin": "serena",
+    "argsets": [
+      [
+        "start-mcp-server",
+        "--context",
+        "ide-assistant",
+        "--project",
+        "/tmp/ws"
+      ],
+      [
+        "start-mcp-server",
+        "--project",
+        "/tmp/ws"
+      ],
+      []
+    ],
+    "alt_bin": "serena-mcp-server",
+    "python": "3.11"
+  },
+  "docker:ghcr.io/github/github-mcp-server": {
+    "cmd": [
+      "docker",
+      "run",
+      "-i",
+      "--rm",
+      "-e",
+      "GITHUB_PERSONAL_ACCESS_TOKEN=dummy-not-a-real-key",
+      "ghcr.io/github/github-mcp-server:{version}"
+    ]
+  },
+  "npm:@angular/cli": {
+    "bin": "ng",
+    "argsets": [
+      [
+        "mcp"
+      ]
+    ],
+    "stop_after": 3,
+    "cwd": "install",
+    "fixture": {
+      "angular.json": {
+        "version": 1,
+        "newProjectRoot": "projects",
+        "projects": {}
+      }
+    }
+  },
+  "npm:task-master-ai": {
+    "bin": "task-master-ai"
+  },
+  "pypi:mcp-server-fetch": {
+    "bin": "mcp-server-fetch"
+  },
+  "npm:playwright": {
+    "bin": "playwright",
+    "argsets": [
+      [
+        "run-test-mcp-server"
+      ]
+    ],
+    "stop_after": 3,
+    "cwd": "install",
+    "fixture": {
+      "playwright.config.ts": "export default {};\n"
+    }
+  },
+  "pypi:code-review-graph": {
+    "bin": "code-review-graph",
+    "argsets": [
+      [
+        "serve"
+      ]
+    ]
+  },
+  "npm:@sveltejs/mcp": {},
+  "npm:figma-developer-mcp": {
+    "argsets": [
+      [
+        "--figma-api-key=dummy-not-a-real-key",
+        "--stdio"
+      ]
+    ],
+    "env": {
+      "FIGMA_API_KEY": "dummy-not-a-real-key"
+    }
+  },
+  "npm:@modelcontextprotocol/server-puppeteer": {},
+  "npm:firecrawl-mcp": {
+    "env": {
+      "FIRECRAWL_API_KEY": "fc-dummy-not-a-real-key"
+    }
+  },
+  "npm:@azure/mcp": {
+    "bin": "azmcp",
+    "argsets": [
+      [
+        "server",
+        "start"
+      ]
+    ],
+    "env": {
+      "AZURE_MCP_COLLECT_TELEMETRY": "false"
+    }
+  },
+  "pypi:mcp-server-git": {
+    "bin": "mcp-server-git",
+    "argsets": [
+      [
+        "--repository",
+        "/tmp/ws"
+      ]
+    ]
+  },
+  "npm:@modelcontextprotocol/server-brave-search": {
+    "env": {
+      "BRAVE_API_KEY": "dummy-not-a-real-key"
+    }
+  },
+  "npm:firebase-tools": {
+    "bin": "firebase",
+    "argsets": [
+      [
+        "mcp"
+      ],
+      [
+        "experimental:mcp"
+      ]
+    ],
+    "stop_after": 3,
+    "fixture": {
+      "firebase.json": {},
+      ".firebaserc": {
+        "projects": {
+          "default": "demo-project"
+        }
+      }
+    },
+    "fixture_optional": true
+  },
+  "npm:@21st-dev/magic": {
+    "env": {
+      "API_KEY": "dummy-not-a-real-key"
+    }
+  },
+  "npm:xcodebuildmcp": {
+    "argsets": [
+      [
+        "mcp"
+      ],
+      []
+    ],
+    "env": {
+      "XCODEBUILDMCP_SENTRY_DISABLED": "true",
+      "SENTRY_DISABLED": "true"
+    }
+  },
+  "npm:@shopify/dev-mcp": {
+    "env": {
+      "OPT_OUT_INSTRUMENTATION": "true"
+    }
+  },
+  "npm:@executeautomation/playwright-mcp-server": {},
+  "npm:@mastra/mcp-docs-server": {},
+  "npm:@azure-devops/mcp": {
+    "argsets": [
+      [
+        "example-org"
+      ]
+    ]
+  },
+  "npm:@notionhq/notion-mcp-server": {
+    "env": {
+      "NOTION_TOKEN": "ntn_dummy-not-a-real-key",
+      "OPENAPI_MCP_HEADERS": "{\"Authorization\": \"Bearer ntn_dummy\", \"Notion-Version\": \"2022-06-28\"}"
+    }
+  },
+  "pypi:awslabs.aws-documentation-mcp-server": {
+    "bin": "awslabs.aws-documentation-mcp-server",
+    "env": {
+      "FASTMCP_LOG_LEVEL": "ERROR"
+    }
+  },
+  "npm:@magicuidesign/mcp": {},
+  "npm:mongodb-mcp-server": {
+    "env": {
+      "MDB_MCP_TELEMETRY": "disabled"
+    }
+  },
+  "npm:convex": {
+    "bin": "convex",
+    "argsets": [
+      [
+        "mcp",
+        "start"
+      ],
+      [
+        "mcp",
+        "start",
+        "/tmp/ws"
+      ],
+      [
+        "mcp",
+        "start",
+        "--project-dir",
+        "/tmp/ws"
+      ]
+    ],
+    "stop_after": 3,
+    "fixture": {
+      "convex.json": {},
+      "convex/schema.ts": "export default {};\n"
+    },
+    "note": "convex 1.19.4 requires the project directory as a positional argument; later versions default to the current directory"
+  },
+  "docker:hashicorp/terraform-mcp-server": {
+    "cmd": [
+      "docker",
+      "run",
+      "-i",
+      "--rm",
+      "hashicorp/terraform-mcp-server:{version}"
+    ]
+  },
+  "pypi:blender-mcp": {
+    "bin": "blender-mcp",
+    "python": "3.11"
+  },
+  "npm:n8n-mcp": {
+    "env": {
+      "MCP_MODE": "stdio",
+      "LOG_LEVEL": "error",
+      "DISABLE_CONSOLE_OUTPUT": "true"
+    }
+  },
+  "npm:create-better-t-stack": {
+    "argsets": [
+      [
+        "mcp"
+      ]
+    ],
+    "stop_after": 3
+  },
+  "npm:@claude-flow/cli": {
+    "argsets": [
+      [
+        "mcp",
+        "start"
+      ]
+    ],
+    "note": "MCP command present from the first stable release (3.0.0: src/commands/mcp.ts), so no stop rule"
+  },
+  "npm:tavily-mcp": {
+    "env": {
+      "TAVILY_API_KEY": "tvly-dummy-not-a-real-key"
+    }
+  },
+  "npm:@bytebase/dbhub": {
+    "argsets": [
+      [
+        "--transport",
+        "stdio",
+        "--dsn",
+        "sqlite:///tmp/ws/x.db"
+      ],
+      [
+        "--dsn",
+        "sqlite:///tmp/ws/x.db"
+      ],
+      [
+        "--demo"
+      ]
+    ]
+  },
+  "npm:ruflo": {
+    "argsets": [
+      [
+        "mcp",
+        "start"
+      ]
+    ],
+    "stop_after": 3
+  },
+  "npm:trigger.dev": {
+    "bin": "trigger",
+    "argsets": [
+      [
+        "mcp"
+      ]
+    ],
+    "stop_after": 3,
+    "fixture": {
+      "trigger.config.ts": "export default { project: \"proj_demo\" };\n"
+    }
+  },
+  "pypi:mcp-server-time": {
+    "bin": "mcp-server-time",
+    "argsets": [
+      [
+        "--local-timezone=UTC"
+      ]
+    ]
+  },
+  "npm:shadcn-vue": {
+    "argsets": [
+      [
+        "mcp"
+      ]
+    ],
+    "stop_after": 3,
+    "fixture": {
+      "components.json": {
+        "$schema": "https://shadcn-vue.com/schema.json",
+        "style": "new-york",
+        "typescript": true,
+        "tailwind": {
+          "config": "",
+          "css": "src/assets/index.css",
+          "baseColor": "neutral",
+          "cssVariables": true
+        },
+        "aliases": {
+          "components": "@/components",
+          "utils": "@/lib/utils",
+          "ui": "@/components/ui"
+        }
+      }
+    }
+  },
+  "npm:@eslint/mcp": {},
+  "npm:nx-mcp": {
+    "bin": "nx-mcp",
+    "cwd": "install",
+    "fixture": {
+      "nx.json": {}
+    },
+    "extra": [
+      "nx"
+    ]
+  },
+  "npm:@browsermcp/mcp": {
+    "bin": "mcp-server-browsermcp"
+  },
+  "npm:gitnexus": {
+    "bin": "gitnexus",
+    "argsets": [
+      [
+        "mcp"
+      ]
+    ],
+    "stop_after": 3
+  },
+  "npm:agentation-mcp": {
+    "argsets": [
+      [
+        "server"
+      ]
+    ]
+  },
+  "npm:@mobilenext/mobile-mcp": {},
+  "pypi:mcp-server-sqlite": {
+    "bin": "mcp-server-sqlite",
+    "argsets": [
+      [
+        "--db-path",
+        "/tmp/ws/test.db"
+      ]
+    ]
+  },
+  "npm:@chakra-ui/react-mcp": {},
+  "npm:@railway/mcp-server": {},
+  "npm:@heroui/react-mcp": {},
+  "npm:@mui/mcp": {},
+  "npm:@drawio/mcp": {},
+  "npm:@wonderwhy-er/desktop-commander": {},
+  "npm:exa-mcp-server": {
+    "env": {
+      "EXA_API_KEY": "exa-dummy-not-a-real-key"
+    }
+  }
+}

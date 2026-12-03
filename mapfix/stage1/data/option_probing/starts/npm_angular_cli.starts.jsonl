@@ -1,0 +1,199 @@
+{"env": {}, "args": ["--local-only", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--local-only", "mcp"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--local-only", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--local-only"], "status": "ok", "network": "offline", "tools": ["ai_tutor", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration"], "error": null}
+{"env": {}, "args": ["--local-only", "true"], "status": "ok", "network": "offline", "tools": ["ai_tutor", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration"], "error": null}
+{"env": {}, "args": ["--read-only", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--read-only"], "status": "ok", "network": "offline", "tools": ["ai_tutor", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration", "search_documentation"], "error": null}
+{"env": {}, "args": ["--read-only", "angular-cli"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--read-only", "true"], "status": "ok", "network": "offline", "tools": ["ai_tutor", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration", "search_documentation"], "error": null}
+{"env": {}, "args": ["--read-only", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--name-only"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--name-only", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--name-only", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--name-only", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--name-only", "add"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--all", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--all", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--all", "pkg"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--all", "list"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--all", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--allow-dirty"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--allow-dirty", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--allow-dirty", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--allow-dirty", "from"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--allow-dirty", "name"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--allow-dirty", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--exclude-standard"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--exclude-standard", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--exclude-standard", "ls-files"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--exclude-standard", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--exclude-standard", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--experimental-tool", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--experimental-tool", "ai-tutor"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--experimental-tool", "mcp"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--experimental-tool", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--migrate-only", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--migrate-only"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--experimental-tool"], "status": "ok", "network": "offline", "tools": ["ai_tutor", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration", "search_documentation"], "error": null}
+{"env": {}, "args": ["--migrate-only", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--migrate-only", "to"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--experimental-tool", "all"], "status": "ok", "network": "offline", "tools": ["ai_tutor", "build", "devserver.start", "devserver.stop", "devserver.wait_for_build", "e2e", "find_examples", "get_best_practices", "list_projects", "modernize", "onpush_zoneless_migration", "search_documentation", "test"], "error": null}
+{"env": {}, "args": ["--mode"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--migrate-only", "force"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--migrate-only", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--mode", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--mode", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--mode", "yarn"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--mode", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {"NG_DEBUG": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["ai_tutor", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration", "search_documentation"], "error": null}
+{"env": {"NG_DEBUG": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["ai_tutor", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration", "search_documentation"], "error": null}
+{"env": {"NG_DEBUG": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"}, "args": [], "status": "ok", "network": "offline", "tools": ["ai_tutor", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration", "search_documentation"], "error": null}
+{"env": {"NG_DISABLE_VERSION_CHECK": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["ai_tutor", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration", "search_documentation"], "error": null}
+{"env": {}, "args": ["--next"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--next", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--next", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--next", "next"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {"NG_DISABLE_VERSION_CHECK": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["ai_tutor", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration", "search_documentation"], "error": null}
+{"env": {"NG_DISABLE_VERSION_CHECK": "cli"}, "args": [], "status": "ok", "network": "offline", "tools": ["ai_tutor", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration", "search_documentation"], "error": null}
+{"env": {"NG_DISABLE_VERSION_CHECK": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"}, "args": [], "status": "ok", "network": "offline", "tools": ["ai_tutor", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration", "search_documentation"], "error": null}
+{"env": {}, "args": ["--next", "long-description.md"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--next", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--configuration", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--configuration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--configuration", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--configuration", "ts-config"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--configuration", "project"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--configuration", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {"UPPER_SNAKE_CASE": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["ai_tutor", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration", "search_documentation"], "error": null}
+{"env": {"UPPER_SNAKE_CASE": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["ai_tutor", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration", "search_documentation"], "error": null}
+{"env": {"UPPER_SNAKE_CASE": "mock-recipes.ts"}, "args": [], "status": "ok", "network": "offline", "tools": ["ai_tutor", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration", "search_documentation"], "error": null}
+{"env": {"UPPER_SNAKE_CASE": "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"}, "args": [], "status": "ok", "network": "offline", "tools": ["ai_tutor", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration", "search_documentation"], "error": null}
+{"env": {}, "args": ["--global"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--global", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--global", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--global", "json-path"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--global", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--depth"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--depth", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--depth", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--depth", "pkg"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--depth", "file:"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--depth", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--from"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--from", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--from", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--from", "yarn"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--from", "to"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--from", "migrate-only"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--from", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--get-yargs-completions"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--get-yargs-completions", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--get-yargs-completions", "completion"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--get-yargs-completions", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--get-yargs-completions", "cli"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--json-help"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--get-yargs-completions", "ps"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--get-yargs-completions", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--json-help", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--json-help", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--json-help", "version"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--json-help", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--name"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--name", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--name", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--name", "to"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--name", "next"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--project"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--name", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--project", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--project", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--registry"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--project", "ng"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--project", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--registry", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--registry", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--registry", "package-lock.json"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--registry", "long-description.md"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--registry", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--browsers"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--browsers", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--browsers", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--browsers", "ng"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--browsers", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--collection"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--collection", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--collection", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--collection", "ng-new"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--collection", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--create-commits"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--create-commits", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--create-commits", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--create-commits", "from"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--create-commits", "name"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--create-commits", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--defaults", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--defaults"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--defaults", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--defaults", "interactive"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--defaults", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--dev", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--dev"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--dev", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--dev", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--dev", "yarn"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--development"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--development", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--development", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--development", "bun"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--development", "bun.lockb"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--development", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--exact", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--exact"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--exact", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--exact", "bun.lockb"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--fields"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--exact", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--exact", "yarn"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--fields", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--fields", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--fields", "info"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--fields", "devserver.start,devserver.stop,devserver.wait_for_build,onpush-zoneless-migration"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--experimental-tool", "best-practices"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--experimental-tool", "doc-search"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--experimental-tool", "projects"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--experimental-tool", "e2e"], "status": "ok", "network": "offline", "tools": ["ai_tutor", "e2e", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration", "search_documentation"], "error": null}
+{"env": {}, "args": ["--experimental-tool", "build"], "status": "ok", "network": "offline", "tools": ["ai_tutor", "build", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration", "search_documentation"], "error": null}
+{"env": {}, "args": ["--experimental-tool", "tool-registry"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--experimental-tool", "1"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--experimental-tool", "modernize"], "status": "ok", "network": "offline", "tools": ["ai_tutor", "find_examples", "get_best_practices", "list_projects", "modernize", "onpush_zoneless_migration", "search_documentation"], "error": null}
+{"env": {}, "args": ["--experimental-tool", "test"], "status": "ok", "network": "offline", "tools": ["ai_tutor", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration", "search_documentation", "test"], "error": null}
+{"env": {}, "args": ["--experimental-tool", "*"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--experimental-tool", "read-only"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--experimental-tool", "local-only"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--experimental-tool", "experimental-tool"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--local-only", "1"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--local-only", "*"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--local-only", "read-only"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--local-only", "local-only"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--local-only", "experimental-tool"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--local-only", "devserver.start"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--local-only", "devserver.stop"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--read-only", "1"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--experimental-tool", "devserver.start"], "status": "ok", "network": "offline", "tools": ["ai_tutor", "devserver.start", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration", "search_documentation"], "error": null}
+{"env": {}, "args": ["--experimental-tool", "devserver.stop"], "status": "ok", "network": "offline", "tools": ["ai_tutor", "devserver.stop", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration", "search_documentation"], "error": null}
+{"env": {}, "args": ["--read-only", "*"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--read-only", "command"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--read-only", "args"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--read-only", "npx"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--read-only", "mcp"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--read-only", "local-only"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--read-only", "read-only"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--read-only", "experimental-tool"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--read-only", "devserver.start"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--read-only", "devserver.stop"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--experimental-tool", "zz-not-a-value"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--experimental-tool", "ai_tutor,devserver.start,devserver.stop,devserver.wait_for_build,find_examples,get_best_practices,list_projects,onpush-zoneless-migration,onpush_zoneless_migration,search_documentation"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--experimental-tool", "devserver.wait_for_build"], "status": "ok", "network": "offline", "tools": ["ai_tutor", "devserver.wait_for_build", "find_examples", "get_best_practices", "list_projects", "onpush_zoneless_migration", "search_documentation"], "error": null}
+{"env": {}, "args": ["--experimental-tool", "e2e,build,modernize,test"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}

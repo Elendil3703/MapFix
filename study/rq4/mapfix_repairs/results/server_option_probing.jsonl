@@ -1,0 +1,40 @@
+{"server": "npm:exa-mcp-server", "run": "development_run", "status": "ok", "candidate_settings": 11, "settings_tested": 11, "starts": 56, "options_found": [], "seconds": 127}
+{"server": "npm:exa-mcp-server", "run": "development_run", "status": "ok", "candidate_settings": 19, "settings_tested": 19, "starts": 96, "options_found": [], "seconds": 208}
+{"server": "npm:exa-mcp-server", "run": "development_run", "status": "ok", "candidate_settings": 19, "settings_tested": 19, "starts": 116, "options_found": ["env:ENABLED_TOOLS", "env:TOOLS"], "seconds": 251}
+{"server": "npm:exa-mcp-server", "run": "development_run", "status": "ok", "candidate_settings": 19, "settings_tested": 19, "starts": 3, "options_found": ["env:ENABLED_TOOLS", "env:TOOLS"], "seconds": 18}
+{"server": "npm:task-master-ai", "run": "development_run", "status": "ok", "candidate_settings": 136, "settings_tested": 30, "starts": 174, "options_found": ["env:TASK_MASTER_TOOLS"], "seconds": 73}
+{"server": "npm:xcodebuildmcp", "run": "development_run", "status": "ok", "candidate_settings": 171, "settings_tested": 30, "starts": 203, "options_found": ["env:XCODEBUILDMCP_ENABLED_WORKFLOWS", "env:XCODEBUILDMCP_DEBUG", "env:XCODEBUILDMCP_EXPERIMENTAL_WORKFLOW_DISCOVERY"], "seconds": 490}
+{"server": "git:https://github.com/oraios/serena", "run": "development_run", "status": "ok", "candidate_settings": 149, "settings_tested": 30, "starts": 301, "options_found": ["arg:--agent-interface"], "seconds": 182}
+{"server": "docker:ghcr.io/github/github-mcp-server", "run": "development_run", "status": "ok", "candidate_settings": 83, "settings_tested": 30, "starts": 301, "options_found": ["arg:--toolsets", "arg:--insiders"], "seconds": 71}
+{"server": "npm:firebase-tools", "run": "development_run", "status": "ok", "candidate_settings": 289, "settings_tested": 30, "starts": 301, "options_found": ["arg:--only", "arg:--tools"], "seconds": 28282}
+{"server": "npm:exa-mcp-server", "run": "development_rerun_with_start_cache", "status": "ok", "candidate_settings": 19, "settings_tested": 19, "starts": 115, "options_found": ["env:ENABLED_TOOLS", "env:TOOLS"], "seconds": 52}
+{"server": "npm:task-master-ai", "run": "development_rerun_with_start_cache", "status": "ok", "candidate_settings": 136, "settings_tested": 30, "starts": 185, "options_found": ["env:TASK_MASTER_TOOLS"], "seconds": 19}
+{"server": "npm:xcodebuildmcp", "run": "development_rerun_with_start_cache", "status": "ok", "candidate_settings": 171, "settings_tested": 30, "starts": 212, "options_found": ["env:XCODEBUILDMCP_ENABLED_WORKFLOWS", "env:XCODEBUILDMCP_DEBUG", "env:XCODEBUILDMCP_EXPERIMENTAL_WORKFLOW_DISCOVERY"], "seconds": 71}
+{"server": "git:https://github.com/oraios/serena", "run": "development_rerun_with_start_cache", "status": "ok", "candidate_settings": 149, "settings_tested": 30, "starts": 347, "options_found": ["arg:--agent-interface"], "seconds": 89}
+{"server": "docker:ghcr.io/github/github-mcp-server", "run": "development_rerun_with_start_cache", "status": "ok", "candidate_settings": 83, "settings_tested": 30, "starts": 212, "options_found": ["arg:--toolsets", "arg:--insiders"], "seconds": 5}
+{"server": "npm:@playwright/mcp", "run": "held_out_run", "status": "ok", "candidate_settings": 96, "settings_tested": 30, "starts": 213, "options_found": ["arg:--caps"], "seconds": 445}
+{"server": "npm:@upstash/context7-mcp", "run": "held_out_run", "status": "ok", "candidate_settings": 19, "settings_tested": 19, "starts": 79, "options_found": [], "seconds": 53}
+{"server": "npm:firebase-tools", "run": "development_rerun_with_start_cache", "status": "ok", "candidate_settings": 289, "settings_tested": 30, "starts": 280, "options_found": ["arg:--only", "arg:--tools"], "seconds": 345}
+{"server": "npm:chrome-devtools-mcp", "run": "held_out_run", "status": "ok", "candidate_settings": 175, "settings_tested": 30, "starts": 199, "options_found": ["arg:--slim"], "seconds": 410}
+{"server": "npm:@supabase/mcp-server-supabase", "run": "held_out_run", "status": "default_start_failed", "candidate_settings": null, "settings_tested": null, "starts": null, "options_found": [], "seconds": 94}
+{"server": "npm:next-devtools-mcp", "run": "held_out_run", "status": "ok", "candidate_settings": 4, "settings_tested": 4, "starts": 22, "options_found": [], "seconds": 266}
+{"server": "npm:@angular/cli", "run": "held_out_run", "status": "ok", "candidate_settings": 58, "settings_tested": 30, "starts": 200, "options_found": ["arg:--experimental-tool"], "seconds": 532}
+{"server": "npm:playwright", "run": "held_out_run", "status": "ok", "candidate_settings": 139, "settings_tested": 30, "starts": 172, "options_found": [], "seconds": 295}
+{"server": "npm:nx-mcp", "run": "held_out_run", "status": "ok", "candidate_settings": 35, "settings_tested": 30, "starts": 158, "options_found": [], "seconds": 564}
+{"server": "npm:figma-developer-mcp", "run": "held_out_run", "status": "ok", "candidate_settings": 8, "settings_tested": 8, "starts": 66, "options_found": [], "seconds": 266}
+{"server": "npm:@modelcontextprotocol/server-puppeteer", "run": "held_out_run", "status": "ok", "candidate_settings": 9, "settings_tested": 9, "starts": 44, "options_found": [], "seconds": 83}
+{"server": "npm:@azure/mcp", "run": "held_out_run", "status": "ok", "candidate_settings": 23, "settings_tested": 23, "starts": 184, "options_found": ["arg:--mode"], "seconds": 150}
+{"server": "npm:firecrawl-mcp", "run": "held_out_run", "status": "ok", "candidate_settings": 25, "settings_tested": 25, "starts": 196, "options_found": [], "seconds": 255}
+{"server": "pypi:mcp-server-git", "run": "held_out_run", "status": "ok", "candidate_settings": 11, "settings_tested": 11, "starts": 52, "options_found": [], "seconds": 51}
+{"server": "npm:@browsermcp/mcp", "run": "held_out_run", "status": "ok", "candidate_settings": 22, "settings_tested": 21, "starts": 112, "options_found": [], "seconds": 83}
+{"server": "npm:@claude-flow/cli", "run": "held_out_run", "status": "ok", "candidate_settings": 894, "settings_tested": 30, "starts": 156, "options_found": [], "seconds": 616}
+{"server": "npm:@21st-dev/magic", "run": "held_out_run", "status": "default_start_failed", "candidate_settings": null, "settings_tested": null, "starts": null, "options_found": [], "seconds": 10}
+{"server": "npm:@azure-devops/mcp", "run": "held_out_run", "status": "ok", "candidate_settings": 5, "settings_tested": 5, "starts": 26, "options_found": [], "seconds": 156}
+{"server": "npm:@shopify/dev-mcp", "run": "held_out_run", "status": "ok", "candidate_settings": 32, "settings_tested": 30, "starts": 124, "options_found": [], "seconds": 560}
+{"server": "pypi:blender-mcp", "run": "held_out_run", "status": "ok", "candidate_settings": 0, "settings_tested": 0, "starts": 1, "options_found": [], "seconds": 153}
+{"server": "npm:@mastra/mcp-docs-server", "run": "held_out_run", "status": "ok", "candidate_settings": 459, "settings_tested": 30, "starts": 106, "options_found": [], "seconds": 357}
+{"server": "npm:@magicuidesign/mcp", "run": "held_out_run", "status": "ok", "candidate_settings": 0, "settings_tested": 0, "starts": 1, "options_found": [], "seconds": 25}
+{"server": "docker:hashicorp/terraform-mcp-server", "run": "held_out_run", "status": "ok", "candidate_settings": 55, "settings_tested": 30, "starts": 194, "options_found": ["env:TF_X_OFFICIAL_SDK_ENABLED"], "seconds": 2427}
+{"server": "npm:@notionhq/notion-mcp-server", "run": "held_out_run", "status": "ok", "candidate_settings": 8, "settings_tested": 8, "starts": 37, "options_found": [], "seconds": 106}
+{"server": "npm:mongodb-mcp-server", "run": "held_out_run", "status": "ok", "candidate_settings": 51, "settings_tested": 30, "starts": 106, "options_found": [], "seconds": 296}
+{"server": "npm:tavily-mcp", "run": "held_out_run", "status": "ok", "candidate_settings": 3, "settings_tested": 3, "starts": 15, "options_found": [], "seconds": 39}

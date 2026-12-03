@@ -1,0 +1,48 @@
+{
+ "per_update_unweighted": {
+  "n": 851,
+  "class_acc": 0.9071680376028202
+ },
+ "names": 848,
+ "present_again": 31,
+ "chains_longer_than_one_update": 140,
+ "all_names": {
+  "n": 848,
+  "class_acc": 0.9268867924528302,
+  "class_and_target_acc": 0.8997641509433962,
+  "confusion": {
+   "removed|removed": 317,
+   "renamed|merged": 9,
+   "renamed|renamed": 65,
+   "merged|merged": 359,
+   "removed|renamed": 1,
+   "removed|merged": 4,
+   "merged|removed": 34,
+   "present|present": 31,
+   "unknown|unknown": 3,
+   "regrouped|regrouped": 10,
+   "renamed|removed": 4,
+   "merged|renamed": 2,
+   "split|split": 1,
+   "regrouped|removed": 7,
+   "split|renamed": 1
+  }
+ },
+ "invalidated_names_in_sample_h": {
+  "n": 260,
+  "class_acc": 0.9192307692307692,
+  "class_and_target_acc": 0.9115384615384615,
+  "confusion": {
+   "merged|merged": 116,
+   "removed|removed": 103,
+   "renamed|renamed": 16,
+   "merged|removed": 11,
+   "unknown|unknown": 3,
+   "present|present": 1,
+   "renamed|merged": 3,
+   "renamed|removed": 2,
+   "regrouped|removed": 5
+  }
+ },
+ "invalidated_names_in_sample_h_total": 260
+}

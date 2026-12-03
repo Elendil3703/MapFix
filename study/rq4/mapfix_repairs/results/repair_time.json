@@ -1,0 +1,8 @@
+{
+ "repairs_timed": 218,
+ "load_tables_s": 0.81,
+ "mean_s": 0.369,
+ "max_s": 18.375,
+ "total_s": 80.5,
+ "note": "time of repair.repair on the 218 without_config copies, written to a scratch copy"
+}

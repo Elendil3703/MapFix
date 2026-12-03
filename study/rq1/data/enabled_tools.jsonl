@@ -1,0 +1,20 @@
+{"server": "git:https://github.com/oraios/serena", "repo": "Nextdoor/kingpin", "agent": "claude", "tool": "activate_project", "reason": "still loaded by the project's own configuration on the newest version"}
+{"server": "git:https://github.com/oraios/serena", "repo": "rex/homepage", "agent": "claude", "tool": "activate_project", "reason": "still loaded by the project's own configuration on the newest version"}
+{"server": "npm:xcodebuildmcp", "repo": "Alex-Painter/pyomlete", "agent": "claude", "tool": "type_text", "reason": "still loaded by the project's own configuration on the newest version"}
+{"server": "npm:xcodebuildmcp", "repo": "Groog-sudo/Minchodan", "agent": "claude", "tool": "list_devices", "reason": "still loaded by the project's own configuration on the newest version"}
+{"server": "npm:task-master-ai", "repo": "aurintex/pai-os", "agent": "cursor", "tool": "add_subtask", "reason": "still loaded by the project's own configuration on the newest version"}
+{"server": "npm:task-master-ai", "repo": "aurintex/pai-os", "agent": "cursor", "tool": "add_task", "reason": "still loaded by the project's own configuration on the newest version"}
+{"server": "npm:task-master-ai", "repo": "aurintex/pai-os", "agent": "cursor", "tool": "analyze_project_complexity", "reason": "still loaded by the project's own configuration on the newest version"}
+{"server": "npm:task-master-ai", "repo": "aurintex/pai-os", "agent": "cursor", "tool": "complexity_report", "reason": "still loaded by the project's own configuration on the newest version"}
+{"server": "npm:task-master-ai", "repo": "aurintex/pai-os", "agent": "cursor", "tool": "expand_all", "reason": "still loaded by the project's own configuration on the newest version"}
+{"server": "npm:task-master-ai", "repo": "aurintex/pai-os", "agent": "cursor", "tool": "initialize_project", "reason": "still loaded by the project's own configuration on the newest version"}
+{"server": "npm:task-master-ai", "repo": "aurintex/pai-os", "agent": "cursor", "tool": "remove_task", "reason": "still loaded by the project's own configuration on the newest version"}
+{"server": "git:https://github.com/oraios/serena", "repo": "ham-zax/tradingview_ratio", "agent": "opencode", "tool": "*", "reason": "the project's config switches this server off for this agent (enabled: false)"}
+{"server": "git:https://github.com/oraios/serena", "repo": "ham-zax/tradingview_ratio", "agent": "opencode", "tool": "activate_project", "reason": "still loaded by the project's own configuration on the newest version"}
+{"server": "npm:xcodebuildmcp", "repo": "donovinsims/solo-crm", "agent": "opencode", "tool": "gesture", "reason": "still loaded by the project's own configuration on the newest version"}
+{"server": "npm:xcodebuildmcp", "repo": "donovinsims/solo-crm", "agent": "opencode", "tool": "tap", "reason": "still loaded by the project's own configuration on the newest version"}
+{"server": "npm:xcodebuildmcp", "repo": "donovinsims/solo-crm", "agent": "opencode", "tool": "type_text", "reason": "still loaded by the project's own configuration on the newest version"}
+{"server": "npm:firebase-tools", "repo": "amaurygiboudot-arch/Pointage-travail", "agent": "codex", "tool": "crashlytics_batch_get_events", "reason": "still loaded by the project's own configuration on the newest version"}
+{"server": "npm:firebase-tools", "repo": "amaurygiboudot-arch/Pointage-travail", "agent": "codex", "tool": "crashlytics_get_issue", "reason": "still loaded by the project's own configuration on the newest version"}
+{"server": "npm:firebase-tools", "repo": "amaurygiboudot-arch/Pointage-travail", "agent": "codex", "tool": "crashlytics_list_events", "reason": "still loaded by the project's own configuration on the newest version"}
+{"server": "npm:firebase-tools", "repo": "amaurygiboudot-arch/Pointage-travail", "agent": "codex", "tool": "crashlytics_list_notes", "reason": "still loaded by the project's own configuration on the newest version"}

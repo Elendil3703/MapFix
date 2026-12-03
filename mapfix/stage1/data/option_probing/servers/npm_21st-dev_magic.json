@@ -1,0 +1,22 @@
+{
+ "server": "npm:@21st-dev/magic",
+ "stage": "stage2",
+ "version": "0.2.3",
+ "notes": [],
+ "updates": [
+  {
+   "from": "0.0.16",
+   "to": "0.0.19",
+   "dropped": 1,
+   "still_missing": 1
+  }
+ ],
+ "removed_names": [
+  "21st_magic_mock_tool"
+ ],
+ "fetch_failures": [],
+ "status": "default_start_failed",
+ "argset": [],
+ "error": "{'code': -32001, 'message': 'Not authenticated - your API key is missing or was reset. Get a fresh key at https://21st.dev/mcp and update your MCP config (x-api-key / Bearer).'}",
+ "seconds": 10
+}

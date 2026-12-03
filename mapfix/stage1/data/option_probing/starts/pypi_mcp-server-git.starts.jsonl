@@ -1,0 +1,51 @@
+{"env": {}, "args": ["--cached", "git_log"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--cached", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--cached"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--cached", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--cached", "git_file_history,git_get_diff,git_get_repo_structure,git_init,git_list_branches,git_list_files,git_list_repos,git_list_tags,git_read_file,git_search_code"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--since", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--since"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format", "git_file_history,git_get_diff,git_get_repo_structure,git_init,git_list_branches,git_list_files,git_list_repos,git_list_tags,git_read_file,git_search_code"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--since", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--until"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--until", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--since", "git_file_history,git_get_diff,git_get_repo_structure,git_init,git_list_branches,git_list_files,git_list_repos,git_list_tags,git_read_file,git_search_code"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--until", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--until", "git_file_history,git_get_diff,git_get_repo_structure,git_init,git_list_branches,git_list_files,git_list_repos,git_list_tags,git_read_file,git_search_code"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--repository", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--repository", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--repository", "initialize"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {"MERGE_HEAD": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["git_add", "git_branch", "git_checkout", "git_commit", "git_create_branch", "git_diff", "git_diff_staged", "git_diff_unstaged", "git_log", "git_reset", "git_show", "git_status"], "error": null}
+{"env": {"MERGE_HEAD": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["git_add", "git_branch", "git_checkout", "git_commit", "git_create_branch", "git_diff", "git_diff_staged", "git_diff_unstaged", "git_log", "git_reset", "git_show", "git_status"], "error": null}
+{"env": {"MERGE_HEAD": "git_file_history,git_get_diff,git_get_repo_structure,git_init,git_list_branches,git_list_files,git_list_repos,git_list_tags,git_read_file,git_search_code"}, "args": [], "status": "ok", "network": "offline", "tools": ["git_add", "git_branch", "git_checkout", "git_commit", "git_create_branch", "git_diff", "git_diff_staged", "git_diff_unstaged", "git_log", "git_reset", "git_show", "git_status"], "error": null}
+{"env": {"MERGE_HEAD": "context_lines"}, "args": [], "status": "ok", "network": "offline", "tools": ["git_add", "git_branch", "git_checkout", "git_commit", "git_create_branch", "git_diff", "git_diff_staged", "git_diff_unstaged", "git_log", "git_reset", "git_show", "git_status"], "error": null}
+{"env": {}, "args": ["--repository", "git_file_history,git_get_diff,git_get_repo_structure,git_init,git_list_branches,git_list_files,git_list_repos,git_list_tags,git_read_file,git_search_code"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--repository", "validate_repo_path"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--autostash"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--autostash", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--autostash", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--autostash", "apply"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--autostash", "git_file_history,git_get_diff,git_get_repo_structure,git_init,git_list_branches,git_list_files,git_list_repos,git_list_tags,git_read_file,git_search_code"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--contains"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--contains", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--contains", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--contains", "local"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--contains", "git_file_history,git_get_diff,git_get_repo_structure,git_init,git_list_branches,git_list_files,git_list_repos,git_list_tags,git_read_file,git_search_code"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--date"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--date", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--date", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--date", "replace"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--date", "git_file_history,git_get_diff,git_get_repo_structure,git_init,git_list_branches,git_list_files,git_list_repos,git_list_tags,git_read_file,git_search_code"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--stage"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--stage", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--stage", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--stage", "git_file_history,git_get_diff,git_get_repo_structure,git_init,git_list_branches,git_list_files,git_list_repos,git_list_tags,git_read_file,git_search_code"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--stage", "store"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--unified", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--unified"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--unified", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--unified", "git_diff_unstaged"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--unified", "git_file_history,git_get_diff,git_get_repo_structure,git_init,git_list_branches,git_list_files,git_list_repos,git_list_tags,git_read_file,git_search_code"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}

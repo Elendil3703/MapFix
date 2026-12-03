@@ -1,0 +1,2185 @@
+{
+ "server": "npm:exa-mcp-server",
+ "stage": "stage1-final",
+ "version": "3.4.2",
+ "notes": [],
+ "updates": [
+  {
+   "from": "0.2.1",
+   "to": "0.3.0",
+   "dropped": 1,
+   "still_missing": 1
+  },
+  {
+   "from": "0.3.3",
+   "to": "0.3.4",
+   "dropped": 1,
+   "still_missing": 1
+  },
+  {
+   "from": "0.3.5",
+   "to": "0.3.6",
+   "dropped": 1,
+   "still_missing": 1
+  },
+  {
+   "from": "0.3.6",
+   "to": "0.3.7",
+   "dropped": 1,
+   "still_missing": 1
+  },
+  {
+   "from": "2.0.1",
+   "to": "2.0.2",
+   "dropped": 4,
+   "still_missing": 4
+  },
+  {
+   "from": "2.0.5",
+   "to": "2.0.6",
+   "dropped": 5,
+   "still_missing": 5
+  },
+  {
+   "from": "3.1.8",
+   "to": "3.1.9",
+   "dropped": 1,
+   "still_missing": 1
+  },
+  {
+   "from": "3.2.0",
+   "to": "3.2.1",
+   "dropped": 2,
+   "still_missing": 2
+  }
+ ],
+ "removed_names": [
+  "company_research",
+  "company_research_exa",
+  "competitor_finder_exa",
+  "crawling_exa",
+  "deep_researcher_check",
+  "deep_researcher_start",
+  "get_code_context_exa",
+  "github_search_exa",
+  "linkedin_search_exa",
+  "research_paper_search",
+  "research_paper_search_exa",
+  "search",
+  "web_search",
+  "wikipedia_search_exa"
+ ],
+ "fetch_failures": [],
+ "argset": [],
+ "default_tools": [
+  "web_fetch_exa",
+  "web_search_exa"
+ ],
+ "default_network": "offline",
+ "removed_back_by_default_start": [],
+ "candidates_total": 19,
+ "candidates_history": 4,
+ "cut": [],
+ "cut_count": 0,
+ "accepted_by_no_start": [],
+ "status": "ok",
+ "switches": [
+  {
+   "setting": "env:ENABLED_TOOLS",
+   "spec": {
+    "kind": "env",
+    "key": "ENABLED_TOOLS",
+    "all": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_fetch_exa,web_search,web_search_exa,wikipedia_search_exa",
+    "groups": [],
+    "per_tool": true,
+    "join": ","
+   },
+   "unknown_value_loads": "default",
+   "found_by": [
+    "newest"
+   ],
+   "history_updates": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "files": [
+    "package/dist/stdio.cjs"
+   ],
+   "values_gaining": {
+    "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa": {
+     "gained": 6,
+     "lost": 2,
+     "removed_back": [
+      "company_research_exa",
+      "crawling_exa",
+      "deep_researcher_check",
+      "deep_researcher_start",
+      "get_code_context_exa",
+      "linkedin_search_exa"
+     ],
+     "source": "removed-names-all"
+    },
+    "crawling_exa": {
+     "gained": 1,
+     "lost": 2,
+     "removed_back": [
+      "crawling_exa"
+     ],
+     "source": "removed-name"
+    },
+    "get_code_context_exa": {
+     "gained": 1,
+     "lost": 2,
+     "removed_back": [
+      "get_code_context_exa"
+     ],
+     "source": "removed-name"
+    },
+    "company_research_exa": {
+     "gained": 1,
+     "lost": 2,
+     "removed_back": [
+      "company_research_exa"
+     ],
+     "source": "joined"
+    },
+    "deep_researcher_check": {
+     "gained": 1,
+     "lost": 2,
+     "removed_back": [
+      "deep_researcher_check"
+     ],
+     "source": "joined"
+    },
+    "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_fetch_exa,web_search,web_search_exa,wikipedia_search_exa": {
+     "gained": 6,
+     "lost": 0,
+     "removed_back": [
+      "company_research_exa",
+      "crawling_exa",
+      "deep_researcher_check",
+      "deep_researcher_start",
+      "get_code_context_exa",
+      "linkedin_search_exa"
+     ],
+     "source": "joined"
+    }
+   },
+   "removed_back": [
+    "company_research_exa",
+    "crawling_exa",
+    "deep_researcher_check",
+    "deep_researcher_start",
+    "get_code_context_exa",
+    "linkedin_search_exa"
+   ],
+   "other_gained": []
+  },
+  {
+   "setting": "env:TOOLS",
+   "spec": {
+    "kind": "env",
+    "key": "TOOLS",
+    "all": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_fetch_exa,web_search,web_search_exa,wikipedia_search_exa",
+    "groups": [],
+    "per_tool": true,
+    "join": ","
+   },
+   "unknown_value_loads": "default",
+   "found_by": [
+    "newest"
+   ],
+   "history_updates": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "files": [
+    "package/dist/stdio.cjs"
+   ],
+   "values_gaining": {
+    "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa": {
+     "gained": 6,
+     "lost": 2,
+     "removed_back": [
+      "company_research_exa",
+      "crawling_exa",
+      "deep_researcher_check",
+      "deep_researcher_start",
+      "get_code_context_exa",
+      "linkedin_search_exa"
+     ],
+     "source": "removed-names-all"
+    },
+    "crawling_exa": {
+     "gained": 1,
+     "lost": 2,
+     "removed_back": [
+      "crawling_exa"
+     ],
+     "source": "removed-name"
+    },
+    "get_code_context_exa": {
+     "gained": 1,
+     "lost": 2,
+     "removed_back": [
+      "get_code_context_exa"
+     ],
+     "source": "removed-name"
+    },
+    "company_research_exa": {
+     "gained": 1,
+     "lost": 2,
+     "removed_back": [
+      "company_research_exa"
+     ],
+     "source": "joined"
+    },
+    "deep_researcher_check": {
+     "gained": 1,
+     "lost": 2,
+     "removed_back": [
+      "deep_researcher_check"
+     ],
+     "source": "joined"
+    },
+    "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_fetch_exa,web_search,web_search_exa,wikipedia_search_exa": {
+     "gained": 6,
+     "lost": 0,
+     "removed_back": [
+      "company_research_exa",
+      "crawling_exa",
+      "deep_researcher_check",
+      "deep_researcher_start",
+      "get_code_context_exa",
+      "linkedin_search_exa"
+     ],
+     "source": "joined"
+    }
+   },
+   "removed_back": [
+    "company_research_exa",
+    "crawling_exa",
+    "deep_researcher_check",
+    "deep_researcher_start",
+    "get_code_context_exa",
+    "linkedin_search_exa"
+   ],
+   "other_gained": []
+  }
+ ],
+ "primary": {
+  "kind": "env",
+  "key": "ENABLED_TOOLS",
+  "all": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_fetch_exa,web_search,web_search_exa,wikipedia_search_exa",
+  "groups": [],
+  "per_tool": true,
+  "join": ","
+ },
+ "starts": 115,
+ "starts_new": 17,
+ "settings_tested": 19,
+ "responsive": [
+  "env:ENABLED_TOOLS",
+  "env:TOOLS"
+ ],
+ "candidates_log": [
+  {
+   "setting": "arg:--disable-tools",
+   "sources": [
+    "history 0.2.1->0.3.0"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "company",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "deep",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "research",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "yargs",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "enable-tools",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "array",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "disable-tools",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "list-tools",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "search",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--enable-tools",
+   "sources": [
+    "history 0.2.1->0.3.0"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "company",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "deep",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "research",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "dotenv",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "yargs",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "enable-tools",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "array",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "disable-tools",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "list-tools",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "search",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--list-tools",
+   "sources": [
+    "history 0.2.1->0.3.0"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "company",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "deep",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "research",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "enable-tools",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "array",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "disable-tools",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "list-tools",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "search",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:AGNOST_DISABLE_LOGS",
+   "sources": [
+    "history 3.1.8->3.1.9",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "company",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "deep",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "research",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "crypto",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "info",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "company_research_exa",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:AGENT_CALL_WINDOW_MS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "company",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "deep",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "research",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "exa-search-server",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "crawling_exa",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_code_context_exa",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:DEBUG",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "company",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "deep",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "research",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "debug",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "env",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "crawling_exa",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_code_context_exa",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:ENABLED_TOOLS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "auto",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fast",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "instant",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "company",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "deep",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "research",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 6,
+     "lost": 2
+    },
+    {
+     "value": "crawling_exa",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 1,
+     "lost": 2
+    },
+    {
+     "value": "get_code_context_exa",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 1,
+     "lost": 2
+    }
+   ]
+  },
+  {
+   "setting": "env:TOOLS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "auto",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fast",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "instant",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "company",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "deep",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "research",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 6,
+     "lost": 2
+    },
+    {
+     "value": "crawling_exa",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 1,
+     "lost": 2
+    },
+    {
+     "value": "get_code_context_exa",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 1,
+     "lost": 2
+    }
+   ]
+  },
+  {
+   "setting": "arg:--config",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "company",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "deep",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "research",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "public",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "dist",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "build-fast",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "tsup",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "test:unit",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "test:integration",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "typecheck:examples",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "generate:types:websets",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "crawling_exa",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_code_context_exa",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--format",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "company",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "deep",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "research",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "exa-js",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "public",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "dist",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "build-fast",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "tsup",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "test:unit",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "test:integration",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "typecheck:examples",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "generate:types:websets",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "crawling_exa",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_code_context_exa",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--no",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "company",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "deep",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "research",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "build-fast",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "tsup",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "test:unit",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "test:integration",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "typecheck:examples",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "generate:types:websets",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "format:websets",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "generate-docs",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "crawling_exa",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_code_context_exa",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--preid",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "company",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "deep",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "research",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "format:websets",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "generate-docs",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "build:beta",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "version:beta",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "version:stable",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "publish:beta",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "publish:stable",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "cross-env",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "openapi-typescript",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "ts-morph",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "ts-node",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "crawling_exa",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_code_context_exa",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--write",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "company",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "deep",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "research",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "test:integration",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "typecheck:examples",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "generate:types:websets",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "format:websets",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "generate-docs",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "build:beta",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "version:beta",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "version:stable",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "publish:beta",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "publish:stable",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "crawling_exa",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_code_context_exa",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:AGNOST_LOG_LEVEL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "auto",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fast",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "instant",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "company",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "deep",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "research",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "crypto",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "info",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "error",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "crawling_exa",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_code_context_exa",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:CI_NAME",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "dumb",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "win32",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "codeship",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "truecolor",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "company",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "deep",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "research",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "crawling_exa",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_code_context_exa",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:DEFAULT_SEARCH_TYPE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "auto",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fast",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "instant",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "company",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "deep",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "research",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "exa-search-server",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "crawling_exa",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_code_context_exa",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:EXA_SOURCE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "auto",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fast",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "instant",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "company",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "deep",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "research",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "exa-search-server",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "crawling_exa",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_code_context_exa",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MCP_MAX_DURATION_SECONDS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fast",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "instant",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "company",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "deep",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "research",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "exa-search-server",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "crawling_exa",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_code_context_exa",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:TEAMCITY_VERSION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "codeship",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "truecolor",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "company",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "deep",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "research",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "crawling_exa",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_code_context_exa",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  }
+ ],
+ "removed_back": [
+  "company_research_exa",
+  "crawling_exa",
+  "deep_researcher_check",
+  "deep_researcher_start",
+  "get_code_context_exa",
+  "linkedin_search_exa"
+ ],
+ "seconds": 52
+}

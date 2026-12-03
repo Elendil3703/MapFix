@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__get-library-docs",
+      "mcp__github__get_pull_request",
+      "mcp__github__get_pull_request_diff",
+      "mcp__taskmaster__add_task"
+    ],
+    "deny": [
+      "mcp__github__get_issue"
+    ]
+  }
+}

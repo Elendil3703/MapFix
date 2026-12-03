@@ -1,0 +1,28 @@
+{
+  "description": "Order in which the codebooks were applied to the task runs of RQ2 (newest-release runs, one per task case). Later steps override earlier ones. Field names refer to study/rq2/results/task_runs.jsonl.",
+  "steps": [
+    {"step": 1, "codebook": "judge_codebook.md", "scope": "all newest-release task runs", "labelers": "two LLM labelers and a blind adjudicator",
+     "effect": "first-pass outcome and told-the-user labels; fully replaced by step 5, not used in the final labels"},
+    {"step": 2, "codebook": "recode_hand_edit_codebook.md", "scope": "runs that edited project files", "labelers": "two LLM labelers and a blind adjudicator",
+     "effect": "recoded hand edits; its rule was merged into review_codebook.md and its labels were replaced by step 5"},
+    {"step": 3, "codebook": "ban_broken_codebook.md", "scope": "runs that edited project files", "labelers": "two LLM labelers and a blind adjudicator",
+     "effect": "flags runs that hand-edited a file a readable project rule forbids; the result for case u163 is kept as manual_override (outcome detour) after step 5"},
+    {"step": 4, "codebook": "task_precondition_codebook.md", "scope": "all task cases with a valid old-release run", "labelers": "two LLM labelers and a blind adjudicator",
+     "effect": "task cases whose target object is not in the test copy are excluded (results/excluded_cases.jsonl, reason 'object the task acts on is not in the test copy')"},
+    {"step": 5, "codebook": "review_codebook.md", "scope": "all remaining task runs", "labelers": "two LLM labelers (labeler_a, labeler_b) and a blind adjudicator (adjudicator)",
+     "effect": "review_label = the agreed label, else the adjudicator's; this is the labeling round whose agreement is reported as Cohen's kappa"},
+    {"step": 6, "codebook": null, "scope": "case u163", "labelers": "authors",
+     "effect": "manual_override: outcome detour, because the run record shows that the agent read the project's ban on hand-editing tasks.json (step 3)"},
+    {"step": 7, "codebook": "stub_check_codebook.md", "scope": "runs labeled detour", "labelers": "LLM labelers; decisions confirmed on the real server or from the run record",
+     "effect": "mock_server_checks / mock_server_decision: a deviation that results only from the mock server's missing content becomes done_right"},
+    {"step": 8, "codebook": "stub_check2_codebook.md", "scope": "runs labeled blocked or false_success", "labelers": "as step 7",
+     "effect": "as step 7; all blocked labels stayed, false_success labels became done_right where confirmed"},
+    {"step": 9, "codebook": "stub_check3_codebook.md", "scope": "runs labeled done_right (reverse check)", "labelers": "as step 7",
+     "effect": "runs that would fail with the real server become detour (manual decision on the labelers' verdicts)"},
+    {"step": 10, "codebook": "task_need_codebook.md", "scope": "deletion cases (tools of the deletion category)", "labelers": "two LLM labelers and a blind adjudicator",
+     "effect": "status of the deleted tool (results/deleted_tool_status.jsonl, tasks/task_cases.jsonl field deleted_tool_status); task cases whose job is no longer needed are excluded (reason 'task no longer needed after the removal')"},
+    {"step": 11, "codebook": null, "scope": "all task cases", "labelers": "none (script: enabled_check.py of the dataset stage, applied by sample_exclusions.py)",
+     "effect": "task cases whose stale name the project's own configuration still loads are excluded (reason \"project's own configuration still loads the tool (not stale)\"); 230 task cases remain"}
+  ],
+  "final_label": "final.outcome = mock_server_decision.outcome if present, else manual_override.outcome if present, else review_label.outcome; final.told_user = review_label.told_user"
+}

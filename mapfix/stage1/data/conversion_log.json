@@ -1,0 +1,485 @@
+[
+ {
+  "server": "docker:ghcr.io/github/github-mcp-server",
+  "included": true,
+  "setting": "arg:--toolsets",
+  "removed_back": 29,
+  "starts_of_setting": 28,
+  "rows": [
+   "default",
+   "all"
+  ],
+  "missing_rows": [],
+  "rules": {
+   "R10": {
+    "fired": false,
+    "why": "no tested value lists exactly the default while differing from the control",
+    "control": {
+     "status": "ok",
+     "tools": 0
+    },
+    "bare_flag_equal_default": false
+   },
+   "R11": {
+    "fired": false,
+    "values": 0,
+    "not_superset": []
+   }
+  },
+  "other_switches": [
+   "arg:--insiders"
+  ]
+ },
+ {
+  "server": "docker:hashicorp/terraform-mcp-server",
+  "included": false,
+  "why": "primary env:TF_X_OFFICIAL_SDK_ENABLED brings back no removed name"
+ },
+ {
+  "server": "git:https://github.com/oraios/serena",
+  "included": true,
+  "setting": "arg:--agent-interface",
+  "removed_back": 24,
+  "starts_of_setting": 31,
+  "rows": [
+   "default",
+   "all",
+   "repl"
+  ],
+  "missing_rows": [],
+  "rules": {
+   "R10": {
+    "fired": true,
+    "field": "default_groups",
+    "value": "repl",
+    "evidence": {
+     "value": "repl",
+     "status": "ok",
+     "tools": 3
+    },
+    "control": {
+     "status": "start_fail",
+     "tools": 0
+    },
+    "other_candidates": []
+   },
+   "R11": {
+    "fired": false,
+    "values": 0,
+    "not_superset": []
+   }
+  },
+  "other_switches": []
+ },
+ {
+  "server": "npm:@21st-dev/magic",
+  "included": false,
+  "why": "status default_start_failed, primary none"
+ },
+ {
+  "server": "npm:@angular/cli",
+  "included": true,
+  "setting": "arg:--experimental-tool",
+  "removed_back": 3,
+  "starts_of_setting": 25,
+  "rows": [
+   "default",
+   "all",
+   "build",
+   "e2e",
+   "modernize",
+   "test"
+  ],
+  "missing_rows": [],
+  "rules": {
+   "R12": {
+    "per_tool": false,
+    "why": "no successful start listed default names together with removed names",
+    "starts_with_both": [
+     {
+      "value": "ai_tutor,devserver.start,devserver.stop,devserver.wait_for_build,find_examples,get_best_practices,list_projects,onpush-z",
+      "status": "start_fail",
+      "tools": 0
+     }
+    ]
+   },
+   "R10": {
+    "fired": false,
+    "why": "no tested value lists exactly the default while differing from the control",
+    "control": {
+     "status": "start_fail",
+     "tools": 0
+    },
+    "bare_flag_equal_default": true
+   },
+   "R11": {
+    "fired": true,
+    "values": 4,
+    "evidence": [
+     {
+      "value": "build",
+      "status": "ok",
+      "tools": 7
+     },
+     {
+      "value": "e2e",
+      "status": "ok",
+      "tools": 7
+     },
+     {
+      "value": "modernize",
+      "status": "ok",
+      "tools": 7
+     },
+     {
+      "value": "test",
+      "status": "ok",
+      "tools": 7
+     }
+    ]
+   }
+  },
+  "other_switches": []
+ },
+ {
+  "server": "npm:@azure-devops/mcp",
+  "included": false,
+  "why": "status ok, primary none"
+ },
+ {
+  "server": "npm:@azure/mcp",
+  "included": false,
+  "why": "primary arg:--mode brings back no removed name"
+ },
+ {
+  "server": "npm:@browsermcp/mcp",
+  "included": false,
+  "why": "status ok, primary none"
+ },
+ {
+  "server": "npm:chrome-devtools-mcp",
+  "included": false,
+  "why": "primary arg:--slim brings back no removed name"
+ },
+ {
+  "server": "npm:@claude-flow/cli",
+  "included": false,
+  "why": "status ok, primary none"
+ },
+ {
+  "server": "npm:exa-mcp-server",
+  "included": true,
+  "setting": "env:ENABLED_TOOLS",
+  "removed_back": 6,
+  "starts_of_setting": 17,
+  "rows": [
+   "default",
+   "all"
+  ],
+  "missing_rows": [],
+  "rules": {
+   "R12": {
+    "per_tool": true,
+    "evidence": [
+     {
+      "value": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get",
+      "status": "ok",
+      "tools": 8
+     }
+    ],
+    "n_starts": 1
+   },
+   "R10": {
+    "fired": false,
+    "why": "no tested value lists exactly the default while differing from the control",
+    "control": {
+     "status": "ok",
+     "tools": 2
+    },
+    "bare_flag_equal_default": false
+   },
+   "R11": {
+    "fired": false,
+    "values": 4,
+    "not_superset": [
+     "company_research_exa",
+     "crawling_exa",
+     "deep_researcher_check",
+     "get_code_context_exa"
+    ]
+   }
+  },
+  "other_switches": [
+   "env:TOOLS"
+  ]
+ },
+ {
+  "server": "npm:figma-developer-mcp",
+  "included": false,
+  "why": "status ok, primary none"
+ },
+ {
+  "server": "npm:firebase-tools",
+  "included": true,
+  "setting": "arg:--only",
+  "removed_back": 7,
+  "starts_of_setting": 28,
+  "rows": [
+   "default",
+   "all",
+   "crashlytics"
+  ],
+  "missing_rows": [],
+  "rules": {
+   "R10": {
+    "fired": false,
+    "why": "no tested value lists exactly the default while differing from the control",
+    "control": {
+     "status": "ok",
+     "tools": 66
+    },
+    "bare_flag_equal_default": false
+   },
+   "R11": {
+    "fired": false,
+    "values": 1,
+    "not_superset": [
+     "crashlytics"
+    ]
+   }
+  },
+  "other_switches": [
+   "arg:--tools"
+  ]
+ },
+ {
+  "server": "npm:firecrawl-mcp",
+  "included": false,
+  "why": "status ok, primary none"
+ },
+ {
+  "server": "npm:@magicuidesign/mcp",
+  "included": false,
+  "why": "status ok, primary none"
+ },
+ {
+  "server": "npm:@mastra/mcp-docs-server",
+  "included": false,
+  "why": "status ok, primary none"
+ },
+ {
+  "server": "npm:@modelcontextprotocol/server-puppeteer",
+  "included": false,
+  "why": "status ok, primary none"
+ },
+ {
+  "server": "npm:mongodb-mcp-server",
+  "included": false,
+  "why": "status ok, primary none"
+ },
+ {
+  "server": "npm:next-devtools-mcp",
+  "included": false,
+  "why": "status ok, primary none"
+ },
+ {
+  "server": "npm:@notionhq/notion-mcp-server",
+  "included": false,
+  "why": "status ok, primary none"
+ },
+ {
+  "server": "npm:nx-mcp",
+  "included": false,
+  "why": "status ok, primary none"
+ },
+ {
+  "server": "npm:playwright",
+  "included": false,
+  "why": "status ok, primary none"
+ },
+ {
+  "server": "npm:@playwright/mcp",
+  "included": true,
+  "setting": "arg:--caps",
+  "removed_back": 1,
+  "starts_of_setting": 28,
+  "rows": [
+   "default",
+   "all",
+   "pdf",
+   "vision"
+  ],
+  "missing_rows": [],
+  "rules": {
+   "R10": {
+    "fired": false,
+    "why": "no tested value lists exactly the default while differing from the control",
+    "control": {
+     "status": "ok",
+     "tools": 25
+    },
+    "bare_flag_equal_default": false
+   },
+   "R11": {
+    "fired": true,
+    "values": 2,
+    "evidence": [
+     {
+      "value": "pdf",
+      "status": "ok",
+      "tools": 26
+     },
+     {
+      "value": "vision",
+      "status": "ok",
+      "tools": 31
+     }
+    ]
+   }
+  },
+  "other_switches": []
+ },
+ {
+  "server": "npm:@shopify/dev-mcp",
+  "included": false,
+  "why": "status ok, primary none"
+ },
+ {
+  "server": "npm:@supabase/mcp-server-supabase",
+  "included": false,
+  "why": "status default_start_failed, primary none"
+ },
+ {
+  "server": "npm:task-master-ai",
+  "included": true,
+  "setting": "env:TASK_MASTER_TOOLS",
+  "removed_back": 37,
+  "starts_of_setting": 31,
+  "rows": [
+   "default",
+   "all",
+   "standard",
+   "core"
+  ],
+  "missing_rows": [],
+  "rules": {
+   "R12": {
+    "per_tool": true,
+    "evidence": [
+     {
+      "value": "add_dependency,add_subtask,add_tag,add_task,analyze_project_complexity,autopilot_abort,autopilot_commit,autopilot_comple",
+      "status": "ok",
+      "tools": 43
+     }
+    ],
+    "n_starts": 1
+   },
+   "R10": {
+    "fired": true,
+    "field": "default_value",
+    "value": "core",
+    "evidence": {
+     "value": "core",
+     "status": "ok",
+     "tools": 7
+    },
+    "control": {
+     "status": "ok",
+     "tools": 44
+    },
+    "other_candidates": [
+     "get_task,update_subtask,get_tasks,set_task_status,parse_prd,lean,core,next_task,expand_task,standard",
+     "lean"
+    ]
+   },
+   "R11": {
+    "fired": false,
+    "values": 11,
+    "not_superset": [
+     "add_dependency",
+     "add_subtask",
+     "add_tag",
+     "expand_task",
+     "get_task",
+     "get_tasks"
+    ]
+   }
+  },
+  "other_switches": []
+ },
+ {
+  "server": "npm:tavily-mcp",
+  "included": false,
+  "why": "status ok, primary none"
+ },
+ {
+  "server": "npm:@upstash/context7-mcp",
+  "included": false,
+  "why": "status ok, primary none"
+ },
+ {
+  "server": "npm:xcodebuildmcp",
+  "included": true,
+  "setting": "env:XCODEBUILDMCP_ENABLED_WORKFLOWS",
+  "removed_back": 36,
+  "starts_of_setting": 35,
+  "rows": [
+   "default",
+   "all",
+   "debugging",
+   "device",
+   "macos",
+   "project-discovery",
+   "project-scaffolding",
+   "simulator-management",
+   "swift-package",
+   "ui-automation",
+   "xcode-ide",
+   "simulator"
+  ],
+  "missing_rows": [],
+  "rules": {
+   "R10": {
+    "fired": true,
+    "field": "default_groups",
+    "value": "simulator",
+    "evidence": {
+     "value": "simulator",
+     "status": "ok",
+     "tools": 24
+    },
+    "control": {
+     "status": "ok",
+     "tools": 4
+    },
+    "other_candidates": []
+   },
+   "R11": {
+    "fired": false,
+    "values": 9,
+    "not_superset": [
+     "debugging",
+     "device",
+     "macos",
+     "project-discovery",
+     "project-scaffolding",
+     "simulator-management"
+    ]
+   }
+  },
+  "other_switches": [
+   "env:XCODEBUILDMCP_DEBUG",
+   "env:XCODEBUILDMCP_EXPERIMENTAL_WORKFLOW_DISCOVERY"
+  ]
+ },
+ {
+  "server": "pypi:blender-mcp",
+  "included": false,
+  "why": "status ok, primary none"
+ },
+ {
+  "server": "pypi:mcp-server-git",
+  "included": false,
+  "why": "status ok, primary none"
+ }
+]

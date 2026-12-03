@@ -1,0 +1,1427 @@
+{
+ "server": "npm:@upstash/context7-mcp",
+ "stage": "stage2",
+ "version": "4.4.4",
+ "notes": [],
+ "updates": [
+  {
+   "from": "1.0.0",
+   "to": "1.0.1",
+   "dropped": 2,
+   "still_missing": 2
+  },
+  {
+   "from": "1.0.33",
+   "to": "2.0.0",
+   "dropped": 1,
+   "still_missing": 1
+  }
+ ],
+ "removed_names": [
+  "get-library-docs",
+  "get-library-documentation",
+  "list-available-docs"
+ ],
+ "fetch_failures": [],
+ "argset": [],
+ "default_tools": [
+  "query-docs",
+  "resolve-library-id"
+ ],
+ "default_network": "offline",
+ "removed_back_by_default_start": [],
+ "candidates_total": 19,
+ "candidates_history": 0,
+ "cut": [],
+ "cut_count": 0,
+ "accepted_by_no_start": [
+  "env:CONTEXT7_API_URL",
+  "arg:--claude",
+  "arg:--codex",
+  "arg:--cursor",
+  "arg:--gemini",
+  "arg:--mcp",
+  "arg:--opencode",
+  "env:EMA_JWKS_URL"
+ ],
+ "status": "ok",
+ "switches": [],
+ "primary": null,
+ "starts": 79,
+ "starts_new": 78,
+ "settings_tested": 19,
+ "responsive": [],
+ "candidates_log": [
+  {
+   "setting": "env:OTEL_SDK_DISABLED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env",
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "prometheus",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "get-library-docs,get-library-documentation,list-available-docs",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get-library-docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get-library-documentation",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:CONTEXT7_API_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fs",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "url",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "path",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "get-library-docs,get-library-documentation,list-available-docs",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get-library-docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get-library-documentation",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:OTEL_EXPORTER_PROMETHEUS_HOST",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env",
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "service.name",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "context7-mcp",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "service.version",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "get-library-docs,get-library-documentation,list-available-docs",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get-library-docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get-library-documentation",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:OTEL_EXPORTER_PROMETHEUS_PORT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env",
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "get-library-docs,get-library-documentation,list-available-docs",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get-library-docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get-library-documentation",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:OTEL_METRICS_EXPORTER",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env",
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "prometheus",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "get-library-docs,get-library-documentation,list-available-docs",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get-library-docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get-library-documentation",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:RESOURCE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env",
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "typ",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "aud",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "observe",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "foreign",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "required",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "path",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get-library-docs,get-library-documentation,list-available-docs",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get-library-docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get-library-documentation",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:CLIENT_NAME",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "get-library-docs,get-library-documentation,list-available-docs",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get-library-docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get-library-documentation",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:ERR_MODULE_NOT_FOUND",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "bunx",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "npx",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "get-library-docs,get-library-documentation,list-available-docs",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get-library-docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get-library-documentation",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MCP_TRANSPORT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "servers",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "args",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "get-library-docs,get-library-documentation,list-available-docs",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get-library-docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get-library-documentation",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:NO_DEPRECATION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "get-library-docs,get-library-documentation,list-available-docs",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get-library-docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get-library-documentation",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:TRACE_DEPRECATION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "get-library-docs,get-library-documentation,list-available-docs",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get-library-docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get-library-documentation",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--claude",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "cursor",
+     "source": "code-compare",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "claude",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "codex",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "opencode",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "gemini",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "stdio",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "get-library-docs,get-library-documentation,list-available-docs",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get-library-docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get-library-documentation",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--codex",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "cursor",
+     "source": "code-compare",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "claude",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "codex",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "opencode",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "gemini",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "stdio",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "get-library-docs,get-library-documentation,list-available-docs",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get-library-docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get-library-documentation",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--cursor",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "cursor",
+     "source": "code-compare",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "claude",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "codex",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "opencode",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "gemini",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "stdio",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "get-library-docs,get-library-documentation,list-available-docs",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get-library-docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get-library-documentation",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--gemini",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "cursor",
+     "source": "code-compare",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "claude",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "codex",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "opencode",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "gemini",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "stdio",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "get-library-docs,get-library-documentation,list-available-docs",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get-library-docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get-library-documentation",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--mcp",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "cursor",
+     "source": "code-compare",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "claude",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "codex",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "opencode",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "gemini",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "stdio",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "get-library-docs,get-library-documentation,list-available-docs",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get-library-docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get-library-documentation",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--opencode",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "cursor",
+     "source": "code-compare",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "claude",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "codex",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "opencode",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "gemini",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "stdio",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "get-library-docs,get-library-documentation,list-available-docs",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get-library-docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get-library-documentation",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:EMA_ISSUER",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "get-library-docs,get-library-documentation,list-available-docs",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get-library-docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get-library-documentation",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:EMA_JWKS_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "any",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get-library-docs,get-library-documentation,list-available-docs",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get-library-docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get-library-documentation",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  }
+ ],
+ "removed_back": [],
+ "seconds": 53
+}

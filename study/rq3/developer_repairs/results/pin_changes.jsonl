@@ -1,0 +1,3 @@
+{"server": "npm:@azure-devops/mcp", "repo": "FlorianDrevet/infra-pipeline-editor", "path": ".vscode/mcp.json", "commit": "09631de22e41", "from": ["@azure-devops/mcp@latest"], "to": ["@azure-devops/mcp@1.0.0"], "date": "2026-04-30", "after_exposure": false}
+{"server": "npm:xcodebuildmcp", "repo": "Xopoko/build-swift-apps", "path": ".mcp.json", "commit": "df13ae96198c", "from": ["xcodebuildmcp", "xcodebuildmcp@latest"], "to": ["xcodebuildmcp", "xcodebuildmcp@2.7.0"], "date": "2026-08-15", "after_exposure": false}
+{"server": "npm:firecrawl-mcp", "repo": "ToniIAPro73/anclora-nexus", "path": ".mcp.json", "commit": "b0ff959dc1b9", "from": ["firecrawl-mcp"], "to": ["firecrawl-mcp", "firecrawl-mcp@3.24.0"], "date": "2026-09-02", "after_exposure": true}

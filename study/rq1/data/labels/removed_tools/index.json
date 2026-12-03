@@ -1,0 +1,850 @@
+[
+{
+"pair": 1,
+"server": "npm:@playwright/mcp",
+"from": "0.0.9",
+"to": "0.0.10",
+"n_removed": 4,
+"n_added": 9
+},
+{
+"pair": 2,
+"server": "npm:@playwright/mcp",
+"from": "0.0.22",
+"to": "0.0.24",
+"n_removed": 1,
+"n_added": 1
+},
+{
+"pair": 3,
+"server": "npm:@playwright/mcp",
+"from": "0.0.30",
+"to": "0.0.31",
+"n_removed": 2,
+"n_added": 1
+},
+{
+"pair": 4,
+"server": "npm:@playwright/mcp",
+"from": "0.0.34",
+"to": "0.0.35",
+"n_removed": 5,
+"n_added": 2
+},
+{
+"pair": 5,
+"server": "npm:@playwright/mcp",
+"from": "0.0.68",
+"to": "0.0.69",
+"n_removed": 1,
+"n_added": 0
+},
+{
+"pair": 6,
+"server": "npm:@playwright/mcp",
+"from": "0.0.71",
+"to": "0.0.72",
+"n_removed": 1,
+"n_added": 2
+},
+{
+"pair": 7,
+"server": "npm:@playwright/mcp",
+"from": "0.0.81",
+"to": "0.0.82",
+"n_removed": 2,
+"n_added": 1
+},
+{
+"pair": 8,
+"server": "npm:@upstash/context7-mcp",
+"from": "1.0.0",
+"to": "1.0.1",
+"n_removed": 2,
+"n_added": 2
+},
+{
+"pair": 9,
+"server": "npm:@upstash/context7-mcp",
+"from": "1.0.33",
+"to": "2.0.0",
+"n_removed": 1,
+"n_added": 1
+},
+{
+"pair": 10,
+"server": "npm:chrome-devtools-mcp",
+"from": "0.9.0",
+"to": "0.10.0",
+"n_removed": 3,
+"n_added": 2
+},
+{
+"pair": 11,
+"server": "npm:chrome-devtools-mcp",
+"from": "1.0.1",
+"to": "1.1.0",
+"n_removed": 1,
+"n_added": 1
+},
+{
+"pair": 12,
+"server": "npm:@supabase/mcp-server-supabase",
+"from": "0.1.2",
+"to": "0.2.0",
+"n_removed": 1,
+"n_added": 0
+},
+{
+"pair": 13,
+"server": "npm:@supabase/mcp-server-supabase",
+"from": "0.5.8",
+"to": "0.5.9",
+"n_removed": 1,
+"n_added": 1
+},
+{
+"pair": 14,
+"server": "npm:@supabase/mcp-server-supabase",
+"from": "0.9.0",
+"to": "0.10.0",
+"n_removed": 1,
+"n_added": 1
+},
+{
+"pair": 15,
+"server": "npm:next-devtools-mcp",
+"from": "0.0.12",
+"to": "0.1.0",
+"n_removed": 1,
+"n_added": 1
+},
+{
+"pair": 16,
+"server": "npm:next-devtools-mcp",
+"from": "0.3.4",
+"to": "0.3.5",
+"n_removed": 1,
+"n_added": 2
+},
+{
+"pair": 17,
+"server": "npm:next-devtools-mcp",
+"from": "0.3.10",
+"to": "0.4.0",
+"n_removed": 3,
+"n_added": 0
+},
+{
+"pair": 18,
+"server": "git:https://github.com/oraios/serena",
+"from": "v0.1.3",
+"to": "v0.1.4",
+"n_removed": 8,
+"n_added": 0
+},
+{
+"pair": 19,
+"server": "git:https://github.com/oraios/serena",
+"from": "v0.1.4",
+"to": "v1.0.0",
+"n_removed": 4,
+"n_added": 5
+},
+{
+"pair": 20,
+"server": "git:https://github.com/oraios/serena",
+"from": "v1.0.0",
+"to": "v1.1.0",
+"n_removed": 3,
+"n_added": 0
+},
+{
+"pair": 21,
+"server": "git:https://github.com/oraios/serena",
+"from": "v1.3.0",
+"to": "v1.5.0",
+"n_removed": 1,
+"n_added": 0
+},
+{
+"pair": 22,
+"server": "git:https://github.com/oraios/serena",
+"from": "v1.7.0",
+"to": "v2.0.0",
+"n_removed": 20,
+"n_added": 1
+},
+{
+"pair": 23,
+"server": "docker:ghcr.io/github/github-mcp-server",
+"from": "v0.3.0",
+"to": "v0.4.0",
+"n_removed": 2,
+"n_added": 13
+},
+{
+"pair": 24,
+"server": "docker:ghcr.io/github/github-mcp-server",
+"from": "v0.7.0",
+"to": "v0.8.0",
+"n_removed": 1,
+"n_added": 1
+},
+{
+"pair": 25,
+"server": "docker:ghcr.io/github/github-mcp-server",
+"from": "v0.14.0",
+"to": "v0.15.0",
+"n_removed": 1,
+"n_added": 4
+},
+{
+"pair": 26,
+"server": "docker:ghcr.io/github/github-mcp-server",
+"from": "v0.17.0",
+"to": "v0.17.1",
+"n_removed": 1,
+"n_added": 0
+},
+{
+"pair": 27,
+"server": "docker:ghcr.io/github/github-mcp-server",
+"from": "v0.17.1",
+"to": "v0.18.0",
+"n_removed": 55,
+"n_added": 3
+},
+{
+"pair": 28,
+"server": "docker:ghcr.io/github/github-mcp-server",
+"from": "v0.18.0",
+"to": "v0.19.0",
+"n_removed": 4,
+"n_added": 1
+},
+{
+"pair": 29,
+"server": "docker:ghcr.io/github/github-mcp-server",
+"from": "v0.19.1",
+"to": "v0.20.0",
+"n_removed": 9,
+"n_added": 3
+},
+{
+"pair": 30,
+"server": "npm:@angular/cli",
+"from": "20.1.3",
+"to": "20.1.4",
+"n_removed": 1,
+"n_added": 0
+},
+{
+"pair": 31,
+"server": "npm:@angular/cli",
+"from": "21.0.0",
+"to": "21.0.1",
+"n_removed": 1,
+"n_added": 1
+},
+{
+"pair": 32,
+"server": "npm:@angular/cli",
+"from": "21.2.14",
+"to": "22.0.0",
+"n_removed": 1,
+"n_added": 0
+},
+{
+"pair": 33,
+"server": "npm:@angular/cli",
+"from": "22.0.7",
+"to": "22.0.8",
+"n_removed": 3,
+"n_added": 3
+},
+{
+"pair": 34,
+"server": "npm:task-master-ai",
+"from": "0.33.0",
+"to": "0.34.0",
+"n_removed": 1,
+"n_added": 0
+},
+{
+"pair": 35,
+"server": "npm:task-master-ai",
+"from": "0.37.1",
+"to": "0.37.2",
+"n_removed": 37,
+"n_added": 0
+},
+{
+"pair": 36,
+"server": "npm:playwright",
+"from": "1.58.2",
+"to": "1.59.0",
+"n_removed": 2,
+"n_added": 37
+},
+{
+"pair": 37,
+"server": "npm:playwright",
+"from": "1.59.1",
+"to": "1.60.0",
+"n_removed": 1,
+"n_added": 6
+},
+{
+"pair": 38,
+"server": "npm:nx-mcp",
+"from": "0.5.0",
+"to": "0.6.0",
+"n_removed": 2,
+"n_added": 0
+},
+{
+"pair": 39,
+"server": "npm:nx-mcp",
+"from": "0.20.0",
+"to": "0.21.0",
+"n_removed": 6,
+"n_added": 0
+},
+{
+"pair": 40,
+"server": "npm:figma-developer-mcp",
+"from": "0.1.5",
+"to": "0.1.6",
+"n_removed": 3,
+"n_added": 2
+},
+{
+"pair": 41,
+"server": "npm:@modelcontextprotocol/server-puppeteer",
+"from": "0.1.0",
+"to": "0.2.0",
+"n_removed": 1,
+"n_added": 5
+},
+{
+"pair": 42,
+"server": "npm:@azure/mcp",
+"from": "0.0.18",
+"to": "0.0.19",
+"n_removed": 2,
+"n_added": 0
+},
+{
+"pair": 43,
+"server": "npm:@azure/mcp",
+"from": "0.2.3",
+"to": "0.2.4",
+"n_removed": 1,
+"n_added": 5
+},
+{
+"pair": 44,
+"server": "npm:@azure/mcp",
+"from": "0.3.2",
+"to": "0.4.0",
+"n_removed": 72,
+"n_added": 70
+},
+{
+"pair": 45,
+"server": "npm:@azure/mcp",
+"from": "0.4.0",
+"to": "0.4.1",
+"n_removed": 1,
+"n_added": 16
+},
+{
+"pair": 46,
+"server": "npm:@azure/mcp",
+"from": "0.4.1",
+"to": "0.5.0",
+"n_removed": 85,
+"n_added": 28
+},
+{
+"pair": 47,
+"server": "npm:@azure/mcp",
+"from": "0.5.11",
+"to": "0.5.12",
+"n_removed": 1,
+"n_added": 1
+},
+{
+"pair": 48,
+"server": "npm:@azure/mcp",
+"from": "0.6.0",
+"to": "0.7.0",
+"n_removed": 2,
+"n_added": 1
+},
+{
+"pair": 49,
+"server": "npm:@azure/mcp",
+"from": "0.8.4",
+"to": "0.8.5",
+"n_removed": 3,
+"n_added": 6
+},
+{
+"pair": 50,
+"server": "npm:@azure/mcp",
+"from": "1.0.4",
+"to": "2.0.0",
+"n_removed": 1,
+"n_added": 15
+},
+{
+"pair": 51,
+"server": "npm:@azure/mcp",
+"from": "2.0.5",
+"to": "3.0.0",
+"n_removed": 1,
+"n_added": 9
+},
+{
+"pair": 52,
+"server": "npm:firecrawl-mcp",
+"from": "1.7.2",
+"to": "1.8.0",
+"n_removed": 2,
+"n_added": 0
+},
+{
+"pair": 53,
+"server": "npm:firecrawl-mcp",
+"from": "1.12.0",
+"to": "2.0.0",
+"n_removed": 2,
+"n_added": 0
+},
+{
+"pair": 54,
+"server": "npm:firecrawl-mcp",
+"from": "3.19.1",
+"to": "3.20.0",
+"n_removed": 4,
+"n_added": 0
+},
+{
+"pair": 55,
+"server": "npm:firecrawl-mcp",
+"from": "3.27.1",
+"to": "3.27.2",
+"n_removed": 2,
+"n_added": 0
+},
+{
+"pair": 56,
+"server": "pypi:mcp-server-git",
+"from": "0.3.0",
+"to": "0.4.0",
+"n_removed": 9,
+"n_added": 5
+},
+{
+"pair": 57,
+"server": "pypi:mcp-server-git",
+"from": "2025.7.1",
+"to": "2025.9.25",
+"n_removed": 1,
+"n_added": 0
+},
+{
+"pair": 58,
+"server": "npm:@browsermcp/mcp",
+"from": "0.1.3",
+"to": "2.0.0",
+"n_removed": 12,
+"n_added": 1
+},
+{
+"pair": 59,
+"server": "npm:@claude-flow/cli",
+"from": "3.5.28",
+"to": "3.5.29",
+"n_removed": 20,
+"n_added": 0
+},
+{
+"pair": 60,
+"server": "npm:@claude-flow/cli",
+"from": "3.6.10",
+"to": "3.6.11",
+"n_removed": 23,
+"n_added": 0
+},
+{
+"pair": 61,
+"server": "npm:@21st-dev/magic",
+"from": "0.0.16",
+"to": "0.0.19",
+"n_removed": 1,
+"n_added": 0
+},
+{
+"pair": 62,
+"server": "npm:firebase-tools",
+"from": "14.15.1",
+"to": "14.15.2",
+"n_removed": 7,
+"n_added": 2
+},
+{
+"pair": 63,
+"server": "npm:firebase-tools",
+"from": "14.15.2",
+"to": "14.16.0",
+"n_removed": 1,
+"n_added": 3
+},
+{
+"pair": 64,
+"server": "npm:firebase-tools",
+"from": "14.16.0",
+"to": "14.17.0",
+"n_removed": 7,
+"n_added": 9
+},
+{
+"pair": 65,
+"server": "npm:firebase-tools",
+"from": "14.17.0",
+"to": "14.18.0",
+"n_removed": 16,
+"n_added": 10
+},
+{
+"pair": 66,
+"server": "npm:firebase-tools",
+"from": "14.20.0",
+"to": "14.21.0",
+"n_removed": 13,
+"n_added": 0
+},
+{
+"pair": 67,
+"server": "npm:firebase-tools",
+"from": "15.29.0",
+"to": "15.30.0",
+"n_removed": 1,
+"n_added": 7
+},
+{
+"pair": 68,
+"server": "npm:xcodebuildmcp",
+"from": "1.0.2",
+"to": "1.1.0",
+"n_removed": 13,
+"n_added": 30
+},
+{
+"pair": 69,
+"server": "npm:xcodebuildmcp",
+"from": "1.3.6",
+"to": "1.3.7",
+"n_removed": 40,
+"n_added": 40
+},
+{
+"pair": 70,
+"server": "npm:xcodebuildmcp",
+"from": "1.8.0",
+"to": "1.9.0",
+"n_removed": 19,
+"n_added": 24
+},
+{
+"pair": 71,
+"server": "npm:xcodebuildmcp",
+"from": "1.10.4",
+"to": "1.11.0",
+"n_removed": 2,
+"n_added": 5
+},
+{
+"pair": 72,
+"server": "npm:xcodebuildmcp",
+"from": "1.11.2",
+"to": "1.12.0",
+"n_removed": 42,
+"n_added": 17
+},
+{
+"pair": 73,
+"server": "npm:xcodebuildmcp",
+"from": "1.15.1",
+"to": "2.0.0",
+"n_removed": 43,
+"n_added": 4
+},
+{
+"pair": 74,
+"server": "npm:xcodebuildmcp",
+"from": "2.3.2",
+"to": "2.5.0",
+"n_removed": 3,
+"n_added": 0
+},
+{
+"pair": 75,
+"server": "npm:@azure-devops/mcp",
+"from": "1.0.0",
+"to": "1.1.0",
+"n_removed": 1,
+"n_added": 4
+},
+{
+"pair": 76,
+"server": "npm:@azure-devops/mcp",
+"from": "1.2.0",
+"to": "1.2.1",
+"n_removed": 1,
+"n_added": 1
+},
+{
+"pair": 77,
+"server": "npm:@azure-devops/mcp",
+"from": "1.2.1",
+"to": "1.3.0",
+"n_removed": 1,
+"n_added": 4
+},
+{
+"pair": 78,
+"server": "npm:@azure-devops/mcp",
+"from": "2.0.0",
+"to": "2.2.0",
+"n_removed": 11,
+"n_added": 14
+},
+{
+"pair": 79,
+"server": "npm:@azure-devops/mcp",
+"from": "2.2.0",
+"to": "2.2.1",
+"n_removed": 2,
+"n_added": 2
+},
+{
+"pair": 80,
+"server": "npm:@azure-devops/mcp",
+"from": "2.2.2",
+"to": "2.4.0",
+"n_removed": 1,
+"n_added": 4
+},
+{
+"pair": 81,
+"server": "npm:@azure-devops/mcp",
+"from": "2.8.1",
+"to": "2.9.0",
+"n_removed": 79,
+"n_added": 29
+},
+{
+"pair": 82,
+"server": "npm:@shopify/dev-mcp",
+"from": "1.0.1",
+"to": "1.0.2",
+"n_removed": 2,
+"n_added": 2
+},
+{
+"pair": 83,
+"server": "npm:@shopify/dev-mcp",
+"from": "1.1.0",
+"to": "1.2.0",
+"n_removed": 4,
+"n_added": 5
+},
+{
+"pair": 84,
+"server": "npm:@shopify/dev-mcp",
+"from": "1.11.0",
+"to": "1.12.0",
+"n_removed": 3,
+"n_added": 0
+},
+{
+"pair": 85,
+"server": "npm:@shopify/dev-mcp",
+"from": "1.15.4",
+"to": "1.16.0",
+"n_removed": 2,
+"n_added": 1
+},
+{
+"pair": 86,
+"server": "pypi:blender-mcp",
+"from": "0.1.1",
+"to": "1.0.0",
+"n_removed": 2,
+"n_added": 2
+},
+{
+"pair": 87,
+"server": "pypi:blender-mcp",
+"from": "1.0.2",
+"to": "1.1.0",
+"n_removed": 2,
+"n_added": 5
+},
+{
+"pair": 88,
+"server": "pypi:blender-mcp",
+"from": "1.1.2",
+"to": "1.1.3",
+"n_removed": 4,
+"n_added": 0
+},
+{
+"pair": 89,
+"server": "pypi:blender-mcp",
+"from": "1.8.1",
+"to": "1.8.2",
+"n_removed": 1,
+"n_added": 0
+},
+{
+"pair": 90,
+"server": "pypi:blender-mcp",
+"from": "2.0.0+mcp-for-blender-2.1.3",
+"to": "2.0.0+mcp-for-blender-2.1.5",
+"n_removed": 31,
+"n_added": 5
+},
+{
+"pair": 91,
+"server": "pypi:blender-mcp",
+"from": "2.0.0+mcp-for-blender-2.1.7",
+"to": "2.0.0+mcp-for-blender-2.1.8",
+"n_removed": 1,
+"n_added": 0
+},
+{
+"pair": 92,
+"server": "npm:@mastra/mcp-docs-server",
+"from": "1.0.2",
+"to": "1.1.0",
+"n_removed": 3,
+"n_added": 0
+},
+{
+"pair": 93,
+"server": "npm:@magicuidesign/mcp",
+"from": "1.0.6",
+"to": "2.0.0",
+"n_removed": 8,
+"n_added": 3
+},
+{
+"pair": 94,
+"server": "docker:hashicorp/terraform-mcp-server",
+"from": "0.2.1",
+"to": "0.2.2",
+"n_removed": 6,
+"n_added": 8
+},
+{
+"pair": 95,
+"server": "docker:hashicorp/terraform-mcp-server",
+"from": "1.3.0",
+"to": "1.4.0",
+"n_removed": 1,
+"n_added": 1
+},
+{
+"pair": 96,
+"server": "npm:@notionhq/notion-mcp-server",
+"from": "1.9.1",
+"to": "2.0.0",
+"n_removed": 4,
+"n_added": 6
+},
+{
+"pair": 97,
+"server": "npm:mongodb-mcp-server",
+"from": "0.0.4",
+"to": "0.1.1",
+"n_removed": 10,
+"n_added": 1
+},
+{
+"pair": 98,
+"server": "npm:tavily-mcp",
+"from": "0.2.12",
+"to": "0.2.13",
+"n_removed": 4,
+"n_added": 4
+},
+{
+"pair": 99,
+"server": "npm:exa-mcp-server",
+"from": "0.2.1",
+"to": "0.3.0",
+"n_removed": 1,
+"n_added": 2
+},
+{
+"pair": 100,
+"server": "npm:exa-mcp-server",
+"from": "0.3.3",
+"to": "0.3.4",
+"n_removed": 1,
+"n_added": 0
+},
+{
+"pair": 101,
+"server": "npm:exa-mcp-server",
+"from": "0.3.5",
+"to": "0.3.6",
+"n_removed": 1,
+"n_added": 0
+},
+{
+"pair": 102,
+"server": "npm:exa-mcp-server",
+"from": "0.3.6",
+"to": "0.3.7",
+"n_removed": 1,
+"n_added": 1
+},
+{
+"pair": 103,
+"server": "npm:exa-mcp-server",
+"from": "2.0.1",
+"to": "2.0.2",
+"n_removed": 4,
+"n_added": 0
+},
+{
+"pair": 104,
+"server": "npm:exa-mcp-server",
+"from": "2.0.5",
+"to": "2.0.6",
+"n_removed": 5,
+"n_added": 0
+},
+{
+"pair": 105,
+"server": "npm:exa-mcp-server",
+"from": "3.1.8",
+"to": "3.1.9",
+"n_removed": 1,
+"n_added": 0
+},
+{
+"pair": 106,
+"server": "npm:exa-mcp-server",
+"from": "3.2.0",
+"to": "3.2.1",
+"n_removed": 2,
+"n_added": 1
+}
+]

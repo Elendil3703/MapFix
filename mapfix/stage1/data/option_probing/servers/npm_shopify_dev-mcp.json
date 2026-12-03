@@ -1,0 +1,2775 @@
+{
+ "server": "npm:@shopify/dev-mcp",
+ "stage": "stage2",
+ "version": "1.17.0",
+ "notes": [],
+ "updates": [
+  {
+   "from": "1.0.1",
+   "to": "1.0.2",
+   "dropped": 2,
+   "still_missing": 2
+  },
+  {
+   "from": "1.1.0",
+   "to": "1.2.0",
+   "dropped": 4,
+   "still_missing": 4
+  },
+  {
+   "from": "1.11.0",
+   "to": "1.12.0",
+   "dropped": 3,
+   "still_missing": 3
+  },
+  {
+   "from": "1.15.4",
+   "to": "1.16.0",
+   "dropped": 2,
+   "still_missing": 2
+  }
+ ],
+ "removed_names": [
+  "fetch_docs_by_path",
+  "fetch_full_docs",
+  "get_started",
+  "introspect-admin-schema",
+  "introspect_admin_schema",
+  "introspect_graphql_schema",
+  "learn_extension_target_types",
+  "search-dev-docs",
+  "search_dev_docs",
+  "validate_component_codeblocks",
+  "validate_graphql_codeblocks"
+ ],
+ "fetch_failures": [],
+ "argset": [],
+ "default_tools": [
+  "feedback",
+  "learn_shopify_api",
+  "search_docs_chunks",
+  "validate",
+  "validate_theme"
+ ],
+ "default_network": "offline",
+ "removed_back_by_default_start": [],
+ "candidates_total": 32,
+ "candidates_history": 8,
+ "cut": [
+  {
+   "setting": "env:STOREFRONT_WEB_COMPONENTS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:USE_LEGACY_SEARCH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  }
+ ],
+ "cut_count": 2,
+ "accepted_by_no_start": [
+  "env:SHOPIFY_DEV_LOCAL_SERVER_URL"
+ ],
+ "status": "ok",
+ "switches": [],
+ "primary": null,
+ "starts": 124,
+ "starts_new": 123,
+ "settings_tested": 30,
+ "responsive": [],
+ "candidates_log": [
+  {
+   "setting": "env:LIQUID_VALIDATION_MODE",
+   "sources": [
+    "history 1.1.0->1.2.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env",
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "unscoped",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "partial",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "full",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_theme",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "liquid",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "api",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch_docs_by_path",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_started",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:WEBPACK_MODE",
+   "sources": [
+    "history 1.1.0->1.2.0"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch_docs_by_path",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_started",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--query",
+   "sources": [
+    "history 1.11.0->1.12.0"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "read_products",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "write_products",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "read_inventory",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "write_inventory",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch_full_docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "introspect_graphql_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--query-file",
+   "sources": [
+    "history 1.11.0->1.12.0"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch_full_docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "introspect_graphql_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--store",
+   "sources": [
+    "history 1.11.0->1.12.0"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "read_products",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "write_products",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "read_inventory",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "write_inventory",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch_full_docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "introspect_graphql_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--variables",
+   "sources": [
+    "history 1.11.0->1.12.0"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "write_products",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "read_inventory",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "write_inventory",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch_full_docs",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "introspect_graphql_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:LIQUID",
+   "sources": [
+    "history 1.1.0->1.2.0"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "partial",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "full",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch_docs_by_path",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_started",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:SHOPIFY_TLD_ROOT",
+   "sources": [
+    "history 1.1.0->1.2.0"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "file:",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "latest",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch_docs_by_path",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "get_started",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PROFILE_FETCH_FAILED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "result.continue_url",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "incomplete",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "complete_in_progress",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "canceled",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "continue_url",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "variant.checkout_url",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "url",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "seller.url",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "seller.domain",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PROFILE_NOT_FOUND",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "agent",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:YOUR_MODEL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "claude-code",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "cursor",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "codex",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "gemini-cli",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:DO_NOT_TRACK",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "url",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:OPT_OUT_INSTRUMENTATION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "url",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:CONVERSATION_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "shopify.app.toml",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "shopify.extension.toml",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:INSUFFICIENT_PERMISSIONS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "completed",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "requires_escalation",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "result.continue_url",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "incomplete",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "complete_in_progress",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "canceled",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "continue_url",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "variant.checkout_url",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "url",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "seller.url",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "seller.domain",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:NEXT_PUBLIC_STORE_DOMAIN",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "pets.mock.shop",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:OPERATION_NOT_OFFERED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "requires_escalation",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "result.continue_url",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "incomplete",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "complete_in_progress",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "canceled",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "continue_url",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "variant.checkout_url",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "url",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "seller.url",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "seller.domain",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PUBLIC_STORE_DOMAIN",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "pets.mock.shop",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:SCHEMA_VALIDATION_FAILED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "search",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get_product",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:SHOPIFY_CLI_AGENT_IDS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "claude-code",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "cursor",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "codex",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "gemini-cli",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "openai",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "google",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "claude-opus-4-8",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "claude-sonnet-4-6",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "gpt-5",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "gemini-2.5-pro",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:SHOPIFY_CLI_AGENT_INFO",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "claude-code",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "cursor",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "codex",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "gemini-cli",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:SHOPIFY_CLI_NO_ANALYTICS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "url",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:SHOPIFY_DEV_LOCAL_SERVER_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "full",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "validate_theme",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "partial",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "liquid",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "api",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "search_docs_chunks",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "search_docs",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:TAG_TO_TYPE_MAPPING",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "javascript",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:YOUR_AGENT_NAME",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "claude-code",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "cursor",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "codex",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "gemini-cli",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:YOUR_AGENT_PROVIDER",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "claude-code",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "cursor",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "codex",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "gemini-cli",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:YOUR_AGENT_VERSION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "claude-code",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "cursor",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "codex",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "gemini-cli",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:YOUR_GRAPHQL_QUERY_HERE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:YOUR_INSTANCE_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "claude-code",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "cursor",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "codex",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "gemini-cli",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:YOUR_RUN_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "claude-code",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "cursor",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "codex",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "gemini-cli",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "fetch",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "introspect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "validate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fetch_docs_by_path,fetch_full_docs,get_started,introspect-admin-schema,introspect_admin_schema,introspect_graphql_schema,learn_extension_target_types,search-dev-docs,search_dev_docs,validate_component_codeblocks,validate_graphql_codeblocks",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "validate_component_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "validate_graphql_codeblocks",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  }
+ ],
+ "removed_back": [],
+ "seconds": 560
+}

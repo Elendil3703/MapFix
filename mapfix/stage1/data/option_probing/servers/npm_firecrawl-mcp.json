@@ -1,0 +1,2466 @@
+{
+ "server": "npm:firecrawl-mcp",
+ "stage": "stage2",
+ "version": "3.35.0",
+ "notes": [],
+ "updates": [
+  {
+   "from": "1.7.2",
+   "to": "1.8.0",
+   "dropped": 2,
+   "still_missing": 2
+  },
+  {
+   "from": "1.12.0",
+   "to": "2.0.0",
+   "dropped": 2,
+   "still_missing": 2
+  },
+  {
+   "from": "3.19.1",
+   "to": "3.20.0",
+   "dropped": 4,
+   "still_missing": 4
+  },
+  {
+   "from": "3.27.1",
+   "to": "3.27.2",
+   "dropped": 2,
+   "still_missing": 2
+  }
+ ],
+ "removed_names": [
+  "firecrawl_batch_scrape",
+  "firecrawl_browser_create",
+  "firecrawl_browser_delete",
+  "firecrawl_browser_execute",
+  "firecrawl_browser_list",
+  "firecrawl_check_batch_status",
+  "firecrawl_deep_research",
+  "firecrawl_extract",
+  "firecrawl_generate_llmstxt",
+  "firecrawl_research_search_github"
+ ],
+ "fetch_failures": [],
+ "argset": [],
+ "default_tools": [
+  "firecrawl_agent",
+  "firecrawl_agent_status",
+  "firecrawl_check_crawl_status",
+  "firecrawl_crawl",
+  "firecrawl_credit_usage",
+  "firecrawl_developer_search",
+  "firecrawl_feedback",
+  "firecrawl_find_tools",
+  "firecrawl_gov_search",
+  "firecrawl_interact",
+  "firecrawl_interact_stop",
+  "firecrawl_map",
+  "firecrawl_monitor_check",
+  "firecrawl_monitor_checks",
+  "firecrawl_monitor_create",
+  "firecrawl_monitor_delete",
+  "firecrawl_monitor_get",
+  "firecrawl_monitor_list",
+  "firecrawl_monitor_run",
+  "firecrawl_monitor_update",
+  "firecrawl_parse",
+  "firecrawl_research_inspect_paper",
+  "firecrawl_research_read_paper",
+  "firecrawl_research_related_papers",
+  "firecrawl_research_search_papers",
+  "firecrawl_scrape",
+  "firecrawl_search",
+  "firecrawl_search_feedback"
+ ],
+ "default_network": "offline",
+ "removed_back_by_default_start": [],
+ "candidates_total": 25,
+ "candidates_history": 7,
+ "cut": [],
+ "cut_count": 0,
+ "accepted_by_no_start": [
+  "env:FASTMCP_ENDPOINT"
+ ],
+ "status": "ok",
+ "switches": [],
+ "primary": null,
+ "starts": 196,
+ "starts_new": 195,
+ "settings_tested": 25,
+ "responsive": [
+  "env:HTTP_STREAMABLE_SERVER",
+  "env:SSE_LOCAL",
+  "env:CLOUD_SERVICE",
+  "env:FIRECRAWL_DISABLE_ENDPOINT_FEEDBACK",
+  "env:FIRECRAWL_DISABLE_SEARCH_FEEDBACK",
+  "env:FIRECRAWL_NO_ENDPOINT_FEEDBACK",
+  "env:FIRECRAWL_NO_SEARCH_FEEDBACK"
+ ],
+ "candidates_log": [
+  {
+   "setting": "env:HTTP_STREAMABLE_SERVER",
+   "sources": [
+    "history 1.12.0->2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env",
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "main",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "latest",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "x-firecrawl-api-key",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "x-api-key",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl:global",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "yes",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "on",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_deep_research",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_generate_llmstxt",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "env:SSE_LOCAL",
+   "sources": [
+    "history 1.7.2->1.8.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env",
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "x-firecrawl-api-key",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "x-api-key",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "yes",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "on",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_batch_scrape",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_check_batch_status",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "env:CLOUD_SERVICE",
+   "sources": [
+    "history 1.7.2->1.8.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "integration",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "x-firecrawl-api-key",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "x-api-key",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_parse",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "actions",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "profile",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_search",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_interact",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl:global",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "yes",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "on",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_batch_scrape",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_check_batch_status",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "env:FASTMCP_HOST",
+   "sources": [
+    "history 3.27.1->3.27.2",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "port",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "host",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "localhost",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "endpoint",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "stateless",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:FASTMCP_PORT",
+   "sources": [
+    "history 3.27.1->3.27.2",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "port",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "host",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "localhost",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "endpoint",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "stateless",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:FASTMCP_STATELESS",
+   "sources": [
+    "history 3.27.1->3.27.2",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "port",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "host",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "localhost",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "endpoint",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "stateless",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:FASTMCP_TRANSPORT",
+   "sources": [
+    "history 3.27.1->3.27.2"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "http-stream",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "transport",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "port",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "endpoint",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "stateless",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "host",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "stdio",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:FIRECRAWL_MCP_SEARCH_ENABLED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env",
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "stdio",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "full",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_parse",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "claude_desktop_config.json",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:FIRECRAWL_DISABLE_ENDPOINT_FEEDBACK",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 1
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "scrape",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "parse",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "map",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "search",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_search_feedback",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_feedback",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 1
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "env:FIRECRAWL_DISABLE_SEARCH_FEEDBACK",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 1
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_search_feedback",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_search",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 1
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "env:FASTMCP_ENDPOINT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env",
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "firecrawl_search",
+     "source": "code-list",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "firecrawl_scrape",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_find_tools",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_parse",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "port",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "host",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "localhost",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "endpoint",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "stateless",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:FIRECRAWL_INTEGRATION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env",
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "integration",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "stdio",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "upload",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "local",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "localhost",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:FEEDBACK_WINDOW_EXPIRED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "objective",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "new_capability_request",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:FIRECRAWL_NO_ENDPOINT_FEEDBACK",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 1
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_interact",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "prompt",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "code",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_interact_stop",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_scrape",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_search",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_parse",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_feedback",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "scrape",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "parse",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "map",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "search",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_search_feedback",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "new_capability_request",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "missing_capability",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "bash",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 1
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "env:FIRECRAWL_NO_SEARCH_FEEDBACK",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 1
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_interact",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "prompt",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "code",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_interact_stop",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_scrape",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_search",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_parse",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_search_feedback",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 1
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "env:HOST",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "stdio",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "node",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "localhost",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PORT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "stdio",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "node",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "account",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "full",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "search",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "localhost",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:TEAM_OPTED_OUT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_search_feedback",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:THIRD_PARTY_DATA_TERMS_REQUIRED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "code",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "x-request-id",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--upload-file",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "curl",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:FIRECRAWL_API_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "stdio",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "full",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "node",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "integration",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "claude_desktop_config.json",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_parse",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "yes",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "on",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "localhost",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:FIRECRAWL_MCP_RESOURCE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_search",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_scrape",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_find_tools",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "account",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "full",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:FIRECRAWL_MCP_SEARCH_ENDPOINT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "account",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "full",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:FIRECRAWL_MCP_SEARCH_PORT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "search",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:FIRECRAWL_MCP_SEARCH_RESOURCE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "account",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "full",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_batch_scrape,firecrawl_browser_create,firecrawl_browser_delete,firecrawl_browser_execute,firecrawl_browser_list,firecrawl_check_batch_status,firecrawl_deep_research,firecrawl_extract,firecrawl_generate_llmstxt,firecrawl_research_search_github",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firecrawl_extract",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "firecrawl_research_search_github",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  }
+ ],
+ "removed_back": [],
+ "seconds": 255
+}

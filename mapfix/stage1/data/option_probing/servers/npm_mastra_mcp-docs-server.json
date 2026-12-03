@@ -1,0 +1,4286 @@
+{
+ "server": "npm:@mastra/mcp-docs-server",
+ "stage": "stage2",
+ "version": "1.3.9",
+ "notes": [],
+ "updates": [
+  {
+   "from": "1.0.2",
+   "to": "1.1.0",
+   "dropped": 3,
+   "still_missing": 3
+  }
+ ],
+ "removed_names": [
+  "mastraBlog",
+  "mastraChanges",
+  "mastraExamples"
+ ],
+ "fetch_failures": [],
+ "argset": [],
+ "default_tools": [
+  "clearMastraCourseHistory",
+  "getMastraCourseStatus",
+  "getMastraExportDetails",
+  "getMastraExports",
+  "getMastraHelp",
+  "listMastraPackages",
+  "mastraDocs",
+  "mastraMigration",
+  "nextMastraCourseStep",
+  "readMastraDocs",
+  "searchMastraDocs",
+  "startMastraCourse",
+  "startMastraCourseLesson"
+ ],
+ "default_network": "offline",
+ "removed_back_by_default_start": [],
+ "candidates_total": 459,
+ "candidates_history": 22,
+ "cut": [
+  {
+   "setting": "env:MEDIA_RESOLUTION_UNSPECIFIED",
+   "sources": [
+    "history 1.0.2->1.1.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:SITE_ID",
+   "sources": [
+    "history 1.0.2->1.1.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:DEFAULT_END_CALL_REASON",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DEFAULT_END_CALL_TOOL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DURABLE_AGENT_RECOVER_RUN_ACTIVE_LOCALLY",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:EXPERIMENTAL_OUTPUT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:EXPERIMENT_EVENT_OBSERVER_FAILED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:EXPERIMENT_INVALID_TARGET",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:EXPERIMENT_ITEM_BEFORE_EACH_FAILED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:EXPERIMENT_ITEM_SCORER_NOT_FOUND",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:EXPERIMENT_NOT_FOUND",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:EXPERIMENT_NO_ITEMS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:EXPERIMENT_TARGET_NOT_FOUND",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_BUILD_SKIP_INSTALL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_EXPERIMENTAL_FEATURES",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_EXPERIMENTAL_UI",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_MODEL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_REQUEST_CONTEXT_PRESETS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MCP_EVENTS_NO_COMPATIBLE_DELIVERY_MODE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MLFLOW_EXPERIMENT_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:NO_WRITE_CAPABILITY",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:OBSERVABILITY_STORAGE_BATCH_DELETE_TRACES_SCOPE_NOT_SUPPORTED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:ORACLE_DATABASE_WALLET_DIR",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TEAMS_DEV_PORTAL_SCOPE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TEAMS_GRAPH_SCOPE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TOOLS_EXECUTE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TOOL_MOCK_EXHAUSTED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TOOL_MOCK_MISMATCH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TOOL_MOCK_NOT_DECLARED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:WORKFLOWS_EXECUTE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:WORKFLOW_RESTART_RUN_OWNED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:WORKFLOW_RESUME_ALREADY_CLAIMED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TOOL_CALL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MODEL_GENERATION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MCP_TOOL_CALL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MODEL_CHUNK",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:WORKFLOW_RUN",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MODEL_STEP",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PROVIDER_TOOL_CALL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:WORKSPACE_TOOLS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:WORKFLOW_CONDITIONAL_EVAL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:WORKFLOW_SLEEP",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:WORKFLOW_STEP",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:WORKFLOW_WAIT_EVENT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:EXPERIMENT_ALREADY_FINALIZED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:WORKFLOW_CONDITIONAL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:WORKFLOW_LOOP",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:WORKFLOW_PARALLEL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CLIENT_TOOL_CALL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_TELEMETRY_DISABLED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:WORKFLOW_TIME_TRAVEL_ALREADY_CLAIMED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:GOOGLE_ALLOWED_DOMAINS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MODEL_INFERENCE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:GUARDRAIL_MODEL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:BROWSERBASE_PROJECT_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DATASET_ITEM_PURGED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:ELASTICSEARCH_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_VECTOR",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MCP_EVENTS_WEBHOOK_UNAVAILABLE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:NEON_AI_GATEWAY_BASE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:SANDBOX_REATTACH_FAILED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:UPSTASH_REDIS_REST_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:UPSTASH_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:APPLY_PATCH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:APP_VERSION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:ARTHUR_BASE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:ASTRA_DB_ENDPOINT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:AZURE_AI_SEARCH_ENDPOINT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:BRAINTRUST_ENDPOINT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:COUCHBASE_BUCKET",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:COUCHBASE_COLLECTION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:COUCHBASE_CONNECTION_STRING",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:COUCHBASE_USERNAME",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DISCORD_APPLICATION_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DURABLE_AGENT_EXECUTION_CONFLICT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DURABLE_AGENT_RUN_ACTIVE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREBASE_DATABASE_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:GITHUB_CREATE_ISSUE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:JSON_EXISTS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:LAMINAR_ENDPOINT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:LMNR_BASE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_API_PREFIX",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_AUTO_REFRESH_PRICING",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_BASE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_CLOUD_TRACES_ENDPOINT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_DEV",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_HOST",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_OFFLINE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_PLATFORM_REGION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_STUDIO_PATH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MCP_CLIENT_LIST_EVENTS_FAILED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MCP_CLIENT_SUBSCRIBE_EVENT_FAILED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MCP_EVENTS_NOT_SUPPORTED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MCP_EVENTS_SUBSCRIPTION_FAILED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MCP_EVENTS_SUBSCRIPTION_TERMINATED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MCP_EVENTS_WEBHOOK_DELIVERY_FAILING",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MCP_SERVER_REQUEST",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MEMORY_OPERATION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:NETLIFY_SITE_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:OKTA_CLIENT_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:POSTHOG_HOST",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:REGEXP_LIKE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:SENTRY_ENVIRONMENT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:SENTRY_RELEASE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:SIGNOZ_REGION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TEAMS_APP_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:WORKOS_REDIRECT_URI",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:ACCOUNT_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:AGENTCORE_RUNTIME_ARN",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:AGENTS_EXECUTE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:AGENT_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:AGENT_SIGNAL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:ANTHROPIC_BASE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:API_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:ARCHIL_REGION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:ARCHIL_S3_BASE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:ASTRA_PROMPT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:AUTO_BLOCK_EXTERNAL_PROVIDERS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:AUTO_DETECT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:AWS_LWA_READINESS_CHECK_PATH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:AZURE_REGION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:AZURE_SPEECH_REGION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:AZURE_STORAGE_ACCOUNT_NAME",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:AZURE_STORAGE_CONNECTION_STRING",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:BASE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:BL_REGION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:BROWSER_CDP_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:BUILD_CONFIG_MARKER",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:BUILD_FAILED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:BU_CDP_WS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:BU_NAME",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CF_ACCOUNT_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CHROMA_DATABASE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CHROMA_PROMPT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CHROMA_TENANT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CHROMA_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CLERK_ORGANIZATION_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CLERK_ORGANIZATION_SLUG",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CLICKHOUSE_USER",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CLOUDFLARE_D1_DATABASE_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CLOUDFLARE_SANDBOX_BRIDGE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:COMPARE_INVALID_INPUT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:COMPOSIO_MANAGE_CONNECTIONS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:COMPOSIO_WAIT_FOR_CONNECTIONS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CONFIDENT_OTEL_ENDPOINT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CONFIDENT_TRACE_ENVIRONMENT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CONTROLLER_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CREDIT_CARD",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CURSOR_FROM_NUMBERED_RESPONSE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DASH0_DATASET",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DATABASE_SSL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DATASET_ITEM_NOT_FOUND",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DATASET_SNAPSHOT_DEFAULT_MAX_BYTES",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DAYTONA_API_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DBMS_VECTOR",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DEFAULT_GOAL_JUDGE_PROMPT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DEFAULT_MAX_PROCESSOR_RETRIES",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DEFAULT_RESPONSE_CACHE_TTL_SECONDS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DEFAULT_ROLES",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DOWNLOAD_ASSETS_FAILED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DSQL_HOST",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DURABLE_AGENT_OBSERVE_AGENT_MISMATCH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DURABLE_AGENT_RECOVER_ALREADY_IN_PROGRESS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DURABLE_AGENT_RECOVER_RUN_SUSPENDED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:E2B_DOMAIN",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:EDIT_FILE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FILE_TOO_LARGE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FILE_UPLOAD_ERROR_CODES",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FILE_UPLOAD_PROCESSOR_NO_SANDBOX",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIRECRAWL_API_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:GCP_PROJECT_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:GCS_BUCKET",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:GIT_COMMIT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:GLUTEN_INSTRUCTIONS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:GOOGLE_CLOUD_LOCATION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:GOOGLE_CLOUD_PROJECT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:GOOGLE_DRIVE_CLIENT_EMAIL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:GOOGLE_DRIVE_FOLDER_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:GOOGLE_HOSTED_DOMAIN",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:HTTP_ERROR",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:IMESSAGE_PHONE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:IMESSAGE_PROJECT_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:IMESSAGE_SERVER_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:INDEX_ACCURACY_QUERY",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:INNGEST_CONNECT_INSTANCE_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:INNGEST_CONNECT_MAX_WORKER_CONCURRENCY",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:INTERNAL_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:INVALID_CONFIG",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:INVALID_FILE_DATA",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:INVALID_FILTER",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:INVALID_MAX_FILE_SIZE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:IQ4_XS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:JSON_QUERY_ARRAY",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:JWT_AUDIENCE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:JWT_ISSUER",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:JWT_JWKS_URI",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:K2_6",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:LATITUDE_PROJECT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:LIBSQL_PROMPT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:LIVEKIT_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:LSP_INSPECT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:M2_5",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRACODE_SIGNALS_SOCKET_ROOT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_AGENT_THREAD_LEASE_RENEW_INTERVAL_MS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_AGENT_THREAD_LEASE_TTL_MS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_APP",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_CLOUD_API_ENDPOINT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_CORE_TOO_OLD",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_DEV_NO_CACHE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_EE_LICENSE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_ENVIRONMENT_NAME",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_ENVIRONMENT_SLUG",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_GET_CLASSIFIER_BY_ID_NOT_FOUND",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_GET_CLASSIFIER_NOT_FOUND",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_GET_SCORER_BY_ID_NOT_FOUND",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_GET_SCORER_NOT_FOUND",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_HIDE_CLOUD_CTA",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_INTEGRATIONS_API_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_MEMORY_EMBEDDING_DIMENSION_MISMATCH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_ORACLE_MIGRATIONS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_ORGANIZATION_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_PREFIX",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_PROJECT_ROOT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_RESOURCE_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_SERVER_HOST",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_SERVER_PORT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_SERVER_PROTOCOL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_SERVER_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_SKIP_DOTENV",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_STORAGE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_STUDIO_BASE_PATH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_TEMPLATES",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_THEME_TOGGLE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_VEC",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_VECTOR_ASTRA_QUERY_DB_ERROR",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_VECTOR_CHROMA_QUERY_FAILED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_VECTOR_INDEXES",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_VECTOR_PG_QUERY_FAILED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_VECTOR_PINECONE_QUERY_FAILED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_VECTOR_QDRANT_QUERY_FAILED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_VECTOR_S3VECTORS_QUERY_FAILED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_VECTOR_TURBOPUFFER_QUERY_FAILED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_VECTOR_UPSTASH_QUERY_FAILED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MASTRA_VECTOR_VECTORIZE_QUERY_FAILED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MCP_EVENTS_BUFFER_OVERFLOW",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MCP_EVENTS_RETRIES_EXHAUSTED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MCP_EVENTS_UNKNOWN_EVENT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MCP_EVENTS_WEBHOOK_NOT_CONFIGURED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MCP_PROTOCOL_VERSION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MEMORY_READ",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MEMORY_WRITE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MESSAGES_KV",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MLFLOW_TRACKING_URI",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MONGODB_PROMPT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MYSQL_DATABASE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MYSQL_HOST",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MYSQL_PORT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MYSQL_USER",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MY_JWKS_URI",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:NET_BIND_SERVICE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:NEW_RELIC_ENDPOINT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:NEXT_PUBLIC_FIREBASE_PROJECT_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:NO_SANDBOX",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:OBSERVABILITY_DATABASE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:OBSERVABILITY_STORAGE_DELETE_FEEDBACK_NOT_IMPLEMENTED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:OBSERVABILITY_STORAGE_DELETE_SCORES_NOT_IMPLEMENTED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:OGG_OPUS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:OPENAI_BASE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:OPENSEARCH_PROMPT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:OPENSEARCH_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:ORACLE_DATABASE_CONFIG_DIR",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:OTEL_EXPORTER_OTLP_ENDPOINT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:OTEL_EXPORTER_OTLP_LOGS_ENDPOINT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:OTEL_EXPORTER_OTLP_PROTOCOL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PERSON_GENERATION_UNSPECIFIED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PGVECTOR_PROMPT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PG_CA_CERT_PATH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PHOENIX_SQL_DATABASE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PINECONE_ENVIRONMENT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PINECONE_PROMPT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:POSTGRES_DB",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:POSTGRES_USER",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PROCESSOR_ARCHITECTURE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PROMINENT_PEOPLE_UNSPEC",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:Q4_K_M",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:QDRANT_PROMPT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:QDRANT_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:R2_ACCOUNT_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:RAG_EMBEDDING",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:RAG_VECTOR_OPERATION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:RAILWAY_ENVIRONMENT_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:READ_FILE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:RECORDINGS_S3_BUCKET",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:RECORDINGS_S3_REGION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:REDACTED_MATCH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:REPOSITORY_COMMIT_SHA",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:S3VECTORS_PROMPT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:S3_VECTORS_BUCKET_NAME",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:SANDBOX_PROVIDER",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:SENTRY_OTLP_ENDPOINT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  }
+ ],
+ "cut_count": 429,
+ "accepted_by_no_start": [],
+ "status": "ok",
+ "switches": [],
+ "primary": null,
+ "starts": 106,
+ "starts_new": 105,
+ "settings_tested": 30,
+ "responsive": [],
+ "candidates_log": [
+  {
+   "setting": "env:BLOCK_ONLY_HIGH",
+   "sources": [
+    "history 1.0.2->1.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:HARM_CATEGORY_CIVIC_INTEGRITY",
+   "sources": [
+    "history 1.0.2->1.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:HARM_CATEGORY_DANGEROUS_CONTENT",
+   "sources": [
+    "history 1.0.2->1.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:HARM_CATEGORY_HARASSMENT",
+   "sources": [
+    "history 1.0.2->1.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:HARM_CATEGORY_HATE_SPEECH",
+   "sources": [
+    "history 1.0.2->1.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:HARM_CATEGORY_SEXUALLY_EXPLICIT",
+   "sources": [
+    "history 1.0.2->1.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:HARM_CATEGORY_UNSPECIFIED",
+   "sources": [
+    "history 1.0.2->1.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:AZURE_CLIENT_ID",
+   "sources": [
+    "history 1.0.2->1.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:AZURE_SUBSCRIPTION_ID",
+   "sources": [
+    "history 1.0.2->1.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:AZURE_TENANT_ID",
+   "sources": [
+    "history 1.0.2->1.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:BLOCK_LOW_AND_ABOVE",
+   "sources": [
+    "history 1.0.2->1.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:BLOCK_MEDIUM_AND_ABOVE",
+   "sources": [
+    "history 1.0.2->1.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:BLOCK_NONE",
+   "sources": [
+    "history 1.0.2->1.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:CLOUDFLARE_GATEWAY_ID",
+   "sources": [
+    "history 1.0.2->1.1.0"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "process.env.CLOUDFLARE_API_TOKEN",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "headers",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "azure-openai",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "custom-gateways",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "mastra",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "merge-gateway",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "neon",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "netlify",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "openrouter",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "vercel",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:HARM_BLOCK_THRESHOLD_UNSPECIFIED",
+   "sources": [
+    "history 1.0.2->1.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MASTRA_AUTO_REFRESH_PROVIDERS",
+   "sources": [
+    "history 1.0.2->1.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "model",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "abacus",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "abliteration-ai",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "above",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "agentrouter",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "agnes",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "ai-router",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "ai21",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "aiand",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "aihubmix",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "aimlapi",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "ainetcafe",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "aixy",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "aki-io",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "alibaba",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "alibaba-cn",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "alibaba-coding-plan",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "alibaba-coding-plan-cn",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "alibaba-token-plan",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "alibaba-token-plan-cn",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MAX_STEPS",
+   "sources": [
+    "history 1.0.2->1.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MEDIA_RESOLUTION_HIGH",
+   "sources": [
+    "history 1.0.2->1.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MEDIA_RESOLUTION_LOW",
+   "sources": [
+    "history 1.0.2->1.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MEDIA_RESOLUTION_MEDIUM",
+   "sources": [
+    "history 1.0.2->1.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:EXPERIMENT_ID_CONFLICT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "id",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "attempt",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "scorers",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:COUCHBASE_SCOPE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "process.env.COUCHBASE_CONNECTION_STRING",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "username",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "process.env.COUCHBASE_USERNAME",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "password",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "process.env.COUCHBASE_PASSWORD",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "bucketName",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "process.env.COUCHBASE_BUCKET",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "scopeName",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "process.env.COUCHBASE_SCOPE",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "collectionName",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "embeddings",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "metadata",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:DD_LLMOBS_AGENTLESS_ENABLED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "dd-trace",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:EXPERIMENT_HAS_NO_TARGET",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:EXPERIMENT_HAS_TARGET",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "attempt",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "unknown",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:WORKFLOW_TIME_TRAVEL_RUN_RUNNING",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "suspended",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "success",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "running",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "time-travel",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "time-travel-stream",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "agents-and-tools",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "control-flow",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "dynamic-workflow-definition",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "dynamic-workflows",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "error-handling",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "human-in-the-loop",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "observeStream",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "overview",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "resumeStream",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "run",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "scheduled-workflows",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "snapshots",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "step",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "stream",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "suspend-and-resume",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:AGENT_SCOPES_SERVER_OUTDATED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "scopes",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "agent",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "channels",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "code-mode",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "createSkill",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "durable-agent",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "generate",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "generateLegacy",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "getDefaultGenerateOptions",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "getDefaultOptions",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "getDefaultStreamOptions",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "getDescription",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "getInstructions",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "getLLM",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "getMemory",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "getMetadata",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "getModel",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "getSkill",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "getVoice",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "guardrails",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:AWS_PROFILE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "cosine",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "euclidean",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "dotproduct",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "content",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "count",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:DEBUG",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "development",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "debug",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "info",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "notice",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "warning",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:DEFAULT_END_CALL_MAX_WAIT_MS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mastraBlog,mastraChanges,mastraExamples",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mastraBlog",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "mastraChanges",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  }
+ ],
+ "removed_back": [],
+ "seconds": 357
+}

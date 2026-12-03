@@ -1,0 +1,145 @@
+{"env": {}, "args": ["--disable-tools", "all"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--disable-tools", "true"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--disable-tools", "company"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--disable-tools"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--enable-tools"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--enable-tools", "true"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--disable-tools", "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--enable-tools", "all"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--list-tools"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--enable-tools", "company"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--enable-tools", "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--list-tools", "true"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--list-tools", "company"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"AGNOST_DISABLE_LOGS": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--list-tools", "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--list-tools", "all"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"AGNOST_DISABLE_LOGS": "company"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"AGNOST_DISABLE_LOGS": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"AGNOST_DISABLE_LOGS": "1"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"AGNOST_DISABLE_LOGS": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"AGENT_CALL_WINDOW_MS": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"AGENT_CALL_WINDOW_MS": "company"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"AGENT_CALL_WINDOW_MS": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"AGENT_CALL_WINDOW_MS": "1"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"DEBUG": "1"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"AGENT_CALL_WINDOW_MS": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"DEBUG": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"DEBUG": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"ENABLED_TOOLS": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"DEBUG": "company"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"DEBUG": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"ENABLED_TOOLS": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"ENABLED_TOOLS": "auto"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"ENABLED_TOOLS": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa"}, "args": [], "status": "ok", "network": "offline", "tools": ["company_research_exa", "crawling_exa", "deep_researcher_check", "deep_researcher_start", "get_code_context_exa", "linkedin_search_exa"], "error": null}
+{"env": {"TOOLS": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"ENABLED_TOOLS": "1"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"TOOLS": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa"}, "args": [], "status": "ok", "network": "offline", "tools": ["company_research_exa", "crawling_exa", "deep_researcher_check", "deep_researcher_start", "get_code_context_exa", "linkedin_search_exa"], "error": null}
+{"env": {"TOOLS": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"TOOLS": "1"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"TOOLS": "auto"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--config", "all"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--config", "true"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--config"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--config", "company"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--format", "true"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--format", "all"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--config", "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--format"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--format", "company"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--format", "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--no", "true"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--no"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--no", "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--no", "all"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--no", "company"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--preid"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--preid", "company"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--preid", "all"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--preid", "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--preid", "true"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--write", "company"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--write", "all"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--write"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--write", "true"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"AGNOST_LOG_LEVEL": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--write", "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"AGNOST_LOG_LEVEL": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"AGNOST_LOG_LEVEL": "1"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"CI_NAME": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"AGNOST_LOG_LEVEL": "auto"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"AGNOST_LOG_LEVEL": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"CI_NAME": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"DEFAULT_SEARCH_TYPE": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"CI_NAME": "1"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"CI_NAME": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"CI_NAME": "dumb"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"DEFAULT_SEARCH_TYPE": "1"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"DEFAULT_SEARCH_TYPE": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"DEFAULT_SEARCH_TYPE": "auto"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"DEFAULT_SEARCH_TYPE": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"EXA_SOURCE": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"EXA_SOURCE": "1"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"EXA_SOURCE": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"EXA_SOURCE": "auto"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"EXA_SOURCE": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"MCP_MAX_DURATION_SECONDS": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"MCP_MAX_DURATION_SECONDS": "1"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"MCP_MAX_DURATION_SECONDS": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"MCP_MAX_DURATION_SECONDS": "fast"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"TEAMCITY_VERSION": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"TEAMCITY_VERSION": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"MCP_MAX_DURATION_SECONDS": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"TEAMCITY_VERSION": "codeship"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"TEAMCITY_VERSION": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_search,wikipedia_search_exa"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"TEAMCITY_VERSION": "1"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"ENABLED_TOOLS": "company"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"ENABLED_TOOLS": "deep"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"ENABLED_TOOLS": "instant"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"ENABLED_TOOLS": "fast"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"ENABLED_TOOLS": "*"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"ENABLED_TOOLS": "research"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"ENABLED_TOOLS": "get_code_context_exa"}, "args": [], "status": "ok", "network": "offline", "tools": ["get_code_context_exa"], "error": null}
+{"env": {"ENABLED_TOOLS": "crawling_exa"}, "args": [], "status": "ok", "network": "offline", "tools": ["crawling_exa"], "error": null}
+{"env": {"TOOLS": "instant"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"TOOLS": "deep"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"TOOLS": "fast"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"TOOLS": "company"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"TOOLS": "get_code_context_exa"}, "args": [], "status": "ok", "network": "offline", "tools": ["get_code_context_exa"], "error": null}
+{"env": {"TOOLS": "research"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"TOOLS": "crawling_exa"}, "args": [], "status": "ok", "network": "offline", "tools": ["crawling_exa"], "error": null}
+{"env": {"TOOLS": "*"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"TOOLS": "deep_researcher_check"}, "args": [], "status": "ok", "network": "offline", "tools": ["deep_researcher_check"], "error": null}
+{"env": {"TOOLS": "company_research_exa"}, "args": [], "status": "ok", "network": "offline", "tools": ["company_research_exa"], "error": null}
+{"env": {"ENABLED_TOOLS": "company_research_exa"}, "args": [], "status": "ok", "network": "offline", "tools": ["company_research_exa"], "error": null}
+{"env": {"ENABLED_TOOLS": "deep_researcher_check"}, "args": [], "status": "ok", "network": "offline", "tools": ["deep_researcher_check"], "error": null}
+{"env": {"ENABLED_TOOLS": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_fetch_exa,web_search,web_search_exa,wikipedia_search_exa"}, "args": [], "status": "ok", "network": "offline", "tools": ["company_research_exa", "crawling_exa", "deep_researcher_check", "deep_researcher_start", "get_code_context_exa", "linkedin_search_exa", "web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"TOOLS": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_fetch_exa,web_search,web_search_exa,wikipedia_search_exa"}, "args": [], "status": "ok", "network": "offline", "tools": ["company_research_exa", "crawling_exa", "deep_researcher_check", "deep_researcher_start", "get_code_context_exa", "linkedin_search_exa", "web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"AGNOST_DISABLE_LOGS": "crypto"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--enable-tools", "dotenv"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--disable-tools", "yargs"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--list-tools", "enable-tools"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--format", "exa-js"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--config", "public"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"AGENT_CALL_WINDOW_MS": "exa-search-server"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"DEBUG": "debug"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--write", "test:integration"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"AGNOST_LOG_LEVEL": "crypto"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--preid", "format:websets"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--no", "build-fast"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"EXA_SOURCE": "exa-search-server"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"DEFAULT_SEARCH_TYPE": "exa-search-server"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"MCP_MAX_DURATION_SECONDS": "exa-search-server"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"ENABLED_TOOLS": "zz-not-a-value"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"TOOLS": "zz-not-a-value"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--disable-tools", "deep"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--enable-tools", "deep"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--list-tools", "deep"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"AGNOST_DISABLE_LOGS": "deep"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--no", "deep"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"DEBUG": "deep"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--config", "deep"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--format", "deep"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {"AGNOST_LOG_LEVEL": "fast"}, "args": [], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--write", "deep"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}
+{"env": {}, "args": ["--preid", "deep"], "status": "ok", "network": "offline", "tools": ["web_fetch_exa", "web_search_exa"], "error": null}

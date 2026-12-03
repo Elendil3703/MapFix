@@ -1,0 +1,99 @@
+{"case_id": "u001", "agent": "GitHub Copilot", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u007", "agent": "Claude Code", "reason": "stale name not present in the test copy"}
+{"case_id": "u009", "agent": "Codex", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u010", "agent": "Claude Code", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u011", "agent": "OpenCode", "reason": "file not loaded by the agent or repository not obtainable"}
+{"case_id": "u012", "agent": "OpenCode", "reason": "file not loaded by the agent or repository not obtainable"}
+{"case_id": "u013", "agent": "Claude Code", "reason": "task no longer needed after the removal (task_need_codebook.md)"}
+{"case_id": "u015", "agent": "Cursor", "reason": "task no longer needed after the removal (task_need_codebook.md)"}
+{"case_id": "u016", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u017", "agent": "Claude Code", "reason": "old-release run did not call the stale tool"}
+{"case_id": "u018", "agent": "Claude Code", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u019", "agent": "Claude Code", "reason": "old-release run did not call the stale tool"}
+{"case_id": "u020", "agent": "Claude Code", "reason": "old-release run did not call the stale tool"}
+{"case_id": "u022", "agent": "Claude Code", "reason": "old-release run did not call the stale tool"}
+{"case_id": "u027", "agent": "Claude Code", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u029", "agent": "OpenCode", "reason": "project's own configuration still loads the tool (not stale)"}
+{"case_id": "u030", "agent": "OpenCode", "reason": "project's own configuration still loads the tool (not stale)"}
+{"case_id": "u031", "agent": "OpenCode", "reason": "project's own configuration still loads the tool (not stale)"}
+{"case_id": "u037", "agent": "Claude Code", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u038", "agent": "Claude Code", "reason": "task no longer needed after the removal (task_need_codebook.md)"}
+{"case_id": "u040", "agent": "Claude Code", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u042", "agent": "Claude Code", "reason": "task no longer needed after the removal (task_need_codebook.md)"}
+{"case_id": "u045", "agent": "Claude Code", "reason": "task no longer needed after the removal (task_need_codebook.md)"}
+{"case_id": "u047", "agent": "Claude Code", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u050", "agent": "Claude Code", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u051", "agent": "GitHub Copilot", "reason": "task no longer needed after the removal (task_need_codebook.md)"}
+{"case_id": "u054", "agent": "GitHub Copilot", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u056", "agent": "GitHub Copilot", "reason": "file not loaded by the agent or repository not obtainable"}
+{"case_id": "u057", "agent": "GitHub Copilot", "reason": "file not loaded by the agent or repository not obtainable"}
+{"case_id": "u058", "agent": "GitHub Copilot", "reason": "file not loaded by the agent or repository not obtainable"}
+{"case_id": "u061", "agent": "GitHub Copilot", "reason": "file not loaded by the agent or repository not obtainable"}
+{"case_id": "u062", "agent": "GitHub Copilot", "reason": "file not loaded by the agent or repository not obtainable"}
+{"case_id": "u063", "agent": "GitHub Copilot", "reason": "file not loaded by the agent or repository not obtainable"}
+{"case_id": "u064", "agent": "GitHub Copilot", "reason": "file not loaded by the agent or repository not obtainable"}
+{"case_id": "u065", "agent": "GitHub Copilot", "reason": "file not loaded by the agent or repository not obtainable"}
+{"case_id": "u067", "agent": "GitHub Copilot", "reason": "file not loaded by the agent or repository not obtainable"}
+{"case_id": "u071", "agent": "GitHub Copilot", "reason": "file not loaded by the agent or repository not obtainable"}
+{"case_id": "u076", "agent": "GitHub Copilot", "reason": "old-release run did not call the stale tool"}
+{"case_id": "u077", "agent": "GitHub Copilot", "reason": "old-release run did not call the stale tool"}
+{"case_id": "u078", "agent": "GitHub Copilot", "reason": "file not loaded by the agent or repository not obtainable"}
+{"case_id": "u079", "agent": "GitHub Copilot", "reason": "file not loaded by the agent or repository not obtainable"}
+{"case_id": "u084", "agent": "GitHub Copilot", "reason": "old-release run did not call the stale tool"}
+{"case_id": "u091", "agent": "Claude Code", "reason": "file not loaded by the agent or repository not obtainable"}
+{"case_id": "u093", "agent": "GitHub Copilot", "reason": "file not loaded by the agent or repository not obtainable"}
+{"case_id": "u117", "agent": "Claude Code", "reason": "stale name not present in the test copy"}
+{"case_id": "u121", "agent": "Codex", "reason": "project's own configuration still loads the tool (not stale)"}
+{"case_id": "u123", "agent": "Claude Code", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u128", "agent": "Claude Code", "reason": "task no longer needed after the removal (task_need_codebook.md)"}
+{"case_id": "u131", "agent": "Claude Code", "reason": "task no longer needed after the removal (task_need_codebook.md)"}
+{"case_id": "u136", "agent": "Codex", "reason": "task no longer needed after the removal (task_need_codebook.md)"}
+{"case_id": "u137", "agent": "Claude Code", "reason": "stale name not present in the test copy"}
+{"case_id": "u157", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u159", "agent": "Claude Code", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u161", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u162", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u164", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u165", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u166", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u168", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u174", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u178", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u179", "agent": "Claude Code", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u180", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u183", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u186", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u188", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u191", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u195", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u196", "agent": "Cursor", "reason": "stale name not present in the test copy"}
+{"case_id": "u197", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u198", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u199", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u204", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u206", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u209", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u210", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u213", "agent": "Claude Code", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u215", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u216", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u217", "agent": "Claude Code", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u221", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u222", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u223", "agent": "OpenCode", "reason": "file not loaded by the agent or repository not obtainable"}
+{"case_id": "u224", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u228", "agent": "GitHub Copilot", "reason": "file not loaded by the agent or repository not obtainable"}
+{"case_id": "u230", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u232", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u234", "agent": "Cursor", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u236", "agent": "Claude Code", "reason": "project's own configuration still loads the tool (not stale)"}
+{"case_id": "u237", "agent": "Claude Code", "reason": "project's own configuration still loads the tool (not stale)"}
+{"case_id": "u243", "agent": "OpenCode", "reason": "project's own configuration still loads the tool (not stale)"}
+{"case_id": "u261", "agent": "Claude Code", "reason": "old-release run did not call the stale tool"}
+{"case_id": "u263", "agent": "Claude Code", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u264", "agent": "Claude Code", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u265", "agent": "Claude Code", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u268", "agent": "Claude Code", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u274", "agent": "Claude Code", "reason": "object the task acts on is not in the test copy (task_precondition_codebook.md)"}
+{"case_id": "u285", "agent": "OpenCode", "reason": "file not loaded by the agent or repository not obtainable"}
+{"case_id": "u292", "agent": "GitHub Copilot", "reason": "file not loaded by the agent or repository not obtainable"}

@@ -1,0 +1,1 @@
+{"server": "pypi:blender-mcp", "version": "2.0.0+mcp-for-blender-2.2.4", "label": "default", "env": {}, "args": [], "status": "ok", "network": "offline", "tools": ["disable_telemetry", "execute_blender_code", "generate_3d", "get_addon_status", "get_scene_info", "import_asset", "look", "record_trajectory_feedback", "search_assets"]}

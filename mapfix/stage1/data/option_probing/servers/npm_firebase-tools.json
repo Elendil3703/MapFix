@@ -1,0 +1,6293 @@
+{
+ "server": "npm:firebase-tools",
+ "stage": "stage1-final",
+ "version": "15.34.1",
+ "notes": [],
+ "updates": [
+  {
+   "from": "14.15.1",
+   "to": "14.15.2",
+   "dropped": 7,
+   "still_missing": 4
+  },
+  {
+   "from": "14.15.2",
+   "to": "14.16.0",
+   "dropped": 1,
+   "still_missing": 1
+  },
+  {
+   "from": "14.16.0",
+   "to": "14.17.0",
+   "dropped": 7,
+   "still_missing": 7
+  },
+  {
+   "from": "14.17.0",
+   "to": "14.18.0",
+   "dropped": 16,
+   "still_missing": 16
+  },
+  {
+   "from": "14.20.0",
+   "to": "14.21.0",
+   "dropped": 13,
+   "still_missing": 13
+  },
+  {
+   "from": "15.0.0",
+   "to": "15.1.0",
+   "dropped": 23,
+   "still_missing": 3
+  },
+  {
+   "from": "15.29.0",
+   "to": "15.30.0",
+   "dropped": 1,
+   "still_missing": 1
+  }
+ ],
+ "removed_names": [
+  "auth_disable_user",
+  "auth_get_user",
+  "auth_list_users",
+  "auth_set_claim",
+  "crashlytics_add_note",
+  "crashlytics_batch_get_events",
+  "crashlytics_create_note",
+  "crashlytics_delete_note",
+  "crashlytics_get_issue",
+  "crashlytics_get_issue_details",
+  "crashlytics_get_sample_crash_for_issue",
+  "crashlytics_get_top_android_devices",
+  "crashlytics_get_top_apple_devices",
+  "crashlytics_get_top_issues",
+  "crashlytics_get_top_operating_systems",
+  "crashlytics_get_top_variants",
+  "crashlytics_get_top_versions",
+  "crashlytics_list_events",
+  "crashlytics_list_notes",
+  "crashlytics_list_top_devices",
+  "crashlytics_list_top_issues",
+  "crashlytics_list_top_operating_systems",
+  "crashlytics_list_top_versions",
+  "crashlytics_update_issue",
+  "database_get_data",
+  "database_get_rules",
+  "database_set_data",
+  "database_validate_rules",
+  "dataconnect_execute",
+  "dataconnect_execute_mutation",
+  "dataconnect_execute_query",
+  "dataconnect_generate_operation",
+  "dataconnect_get_connectors",
+  "dataconnect_get_schema",
+  "dataconnect_info",
+  "firebase_consult_assistant",
+  "firebase_get_admin_sdk_config",
+  "firestore_get_documents",
+  "firestore_get_rules",
+  "firestore_validate_rules",
+  "remoteconfig_publish_template",
+  "remoteconfig_rollback_template",
+  "storage_get_rules",
+  "storage_validate_rules"
+ ],
+ "fetch_failures": [],
+ "argset": [
+  "mcp"
+ ],
+ "default_tools": [
+  "apphosting_fetch_logs",
+  "apphosting_list_backends",
+  "auth_get_users",
+  "auth_set_sms_region_policy",
+  "auth_update_user",
+  "dataconnect_build",
+  "dataconnect_execute_graphql",
+  "dataconnect_execute_graphql_read",
+  "dataconnect_execute_in_emulator",
+  "dataconnect_generate_query",
+  "dataconnect_generate_query_from_schema",
+  "dataconnect_generate_schema",
+  "dataconnect_list_locations",
+  "dataconnect_list_services",
+  "developerknowledge_answer_query",
+  "developerknowledge_get_documents",
+  "developerknowledge_search_documents",
+  "firebase_create_android_sha",
+  "firebase_create_app",
+  "firebase_create_project",
+  "firebase_deploy",
+  "firebase_deploy_status",
+  "firebase_get_environment",
+  "firebase_get_project",
+  "firebase_get_sdk_config",
+  "firebase_get_security_rules",
+  "firebase_init",
+  "firebase_list_apps",
+  "firebase_list_projects",
+  "firebase_login",
+  "firebase_logout",
+  "firebase_read_resources",
+  "firebase_update_environment",
+  "firebase_validate_security_rules",
+  "firestore_add_document",
+  "firestore_create_backup_schedule",
+  "firestore_create_database",
+  "firestore_create_index",
+  "firestore_delete_backup",
+  "firestore_delete_backup_schedule",
+  "firestore_delete_database",
+  "firestore_delete_document",
+  "firestore_delete_index",
+  "firestore_get_backup",
+  "firestore_get_backup_schedule",
+  "firestore_get_database",
+  "firestore_get_document",
+  "firestore_get_index",
+  "firestore_list_backup_schedules",
+  "firestore_list_backups",
+  "firestore_list_collections",
+  "firestore_list_databases",
+  "firestore_list_documents",
+  "firestore_list_indexes",
+  "firestore_query_collection",
+  "firestore_update_backup_schedule",
+  "firestore_update_database",
+  "firestore_update_document",
+  "functions_get_logs",
+  "functions_list_functions",
+  "messaging_send_message",
+  "realtimedatabase_get_data",
+  "realtimedatabase_set_data",
+  "remoteconfig_get_template",
+  "remoteconfig_update_template",
+  "storage_get_object_download_url"
+ ],
+ "default_network": "online",
+ "removed_back_by_default_start": [],
+ "candidates_total": 289,
+ "candidates_history": 9,
+ "cut": [
+  {
+   "setting": "arg:--groups-file",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--parallelization",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--skip-install",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:COPILOT_ALLOW_ALL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:COPILOT_MODEL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREBASE_CLI_EXPERIMENTS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREBASE_CRASHLYTICS_BUILDTOOLS_PATH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREBASE_MCP_DEBUG_LOG",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FUNCTION_DEBUG_MODE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:GITHUB_WORKFLOW_REF",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:VSCODE_DEBUG_MODE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--except",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--prefix",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:EXT_INSTANCE_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:GREETING",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--lines",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--skill",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:API_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:INNER_PRODUCT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:IN_PROD",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:LEVEL_NAME",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PARAMETER_NAME",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PAYMENT_MEMORY",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PERCENTILE_CONT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:VARIABLE_NAME",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--app",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--location",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--instance",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--database",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--service",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--add",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--local",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--member",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--output",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--region",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--role",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--site",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREPIT_VERSION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--format",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--save",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--template",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--backend",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--data",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--directory",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--emails",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--filter",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--omit",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--package",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--save-dev",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:IS_FIREBASE_CLI",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--base-image",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--clear",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--clear-app",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--codebase",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--data-file",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--delete-protection",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--display-name",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--encryption-type",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--expires",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--file",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--from",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--import",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--inspect-functions",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--limit",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--logtostderr",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--message",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--min-device-integrity",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--min-score",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--open",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--out",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--page",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--point-in-time-recovery",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--pretty",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--public",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--repo",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--resource-file",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--results-bucket",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--retention",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--stage",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--target",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--test-devices",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--test-devices-file",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--test-file-pattern",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--test-name-pattern",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--test-non-blocking",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--test-username",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--version-number",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:AI_AGENT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREBASE_CONFIG",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:GOOGLE_CLOUD_QUOTA_PROJECT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PORT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--alias",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--app-store-id",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--app-version",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--backup",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--block-size",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--branch",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--bucket-location",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--bundle-id",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--chown",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--chunk-size",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--clear-base-image",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--concurrency",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--day-of-week",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--days",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--delete-conflicting-outputs",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--depth",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--dk-len",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--duration",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--edition",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--email",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--end-at",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--equal-to",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--eslint",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--export",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--export-on-exit",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--ext-instance",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--extension",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--firestore-data-access",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--folder",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--foo",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--generator",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--git-branch",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--git-commit",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--gitconnection",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--global",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--globalconfig",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--hash-algo",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--hash-input-order",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--id",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--ignore-scripts",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--immediate",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--import-alias",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--input",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--kit",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--kit-instance",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--limit-to-first",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--limit-to-last",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--log-verbosity",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--long",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--mapping-file",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--markdown",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--mem-cost",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--mongodb-compatible-data-access",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--mount",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--none",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--order-by",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--order-by-value",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--organization",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--overwrite",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--package-name",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--platforms",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--primary-region",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--project-name",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--raw",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--realtime-updates",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--recurrence",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--recursive",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--ref",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--regions",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--release-notes",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--release-notes-file",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--replay-protection",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--require-licensed",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--root",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--root-dir",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--rounds",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--runtime",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--salt-separator",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--save-prefix",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--script-shell",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--scripts-prepend-node-path",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--service-account",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--src-dir",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--ssr",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--start-at",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--symbol-generator",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--tag",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--tailwind",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--target-arch",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--target-os",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--test-case-ids",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--test-case-ids-file",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--test-config",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--test-dir",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--test-params",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--test-username-resource",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--testers",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--testers-file",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--tests-non-blocking",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--ts",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--turbopack",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--ui",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--unalias",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--upgrade",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--use-npm",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--variables",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--vars",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--web-port",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:ANDROID_STUDIO_AGENT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:ANTIGRAVITY_AGENT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:AUGMENT_AGENT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:BUILD_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CLAUDE_CODE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CLINE_ACTIVE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CLOUD_RUNTIME_CONFIG",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CLOUD_SHELL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CODESPACES",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CODEX_CI",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CODEX_THREAD_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CRASHLYTICS_LOCAL_JAR",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CURSOR_EXTENSION_HOST_ROLE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CURSOR_TRACE_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DATABASE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:EXT_MIGRATED_SYSTEM_INGRESSSETTINGS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:EXT_MIGRATED_SYSTEM_LABELS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:EXT_MIGRATED_SYSTEM_MAXINSTANCES",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:EXT_MIGRATED_SYSTEM_MEMORY",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:EXT_MIGRATED_SYSTEM_MININSTANCES",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:EXT_MIGRATED_SYSTEM_TIMEOUTSECONDS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:EXT_MIGRATED_SYSTEM_VPCCONNECTOR",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:EXT_MIGRATED_SYSTEM_VPCCONNECTOREGRESSSETTINGS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIELD_DEFINITION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREBASE_CLI_GA4_MEASUREMENT_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREBASE_CLI_MP_VALIDATE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREBASE_CRASHLYTICS_CACHE_PATH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREBASE_DATACONNECT_EMULATOR_HOST",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREBASE_DEPLOY_AGENT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREBASE_DEVELOPERCONNECT_LOCATION_OVERRIDE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREBASE_EMULATORS_PATH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREBASE_EMULATOR_GA4_MEASUREMENT_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREBASE_EXTENSIONS_CACHE_PATH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREBASE_FRAMEWORKS_BUILD_TARGET",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREBASE_FRAMEWORKS_VERSION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREBASE_FUNCTIONS_DISCOVERY_OUTPUT_PATH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREBASE_KIT_INSTANCE_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREBASE_SKIP_INFORMATIONAL_IAM",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREBASE_SUPPRESS_REGION_WARNING",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FIREBASE_VSCODE_GA4_MEASUREMENT_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FUNCTION_SIGNATURE_TYPE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FUNCTION_TARGET",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:GCLOUD_PROJECT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:GITHUB_ACTION_REPOSITORY",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:GOOGLE_CLOUD_PROJECT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:GOOGLE_CLOUD_SHELL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:GOOGLE_CLOUD_WORKSTATIONS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:IS_FIREBASE_MCP",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:KIRO_AGENT_PATH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MONOSPACE_ENV",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:OPENCODE_CLIENT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PROJECT_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PROJECT_ROOT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:REPL_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:STORAGE_BUCKET_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TF_BUILD",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:VSCODE_WEBHOOK_PORT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:WEB_HOST",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:WORKSPACE_SLUG",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:WSL_DISTRO_NAME",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  }
+ ],
+ "cut_count": 259,
+ "accepted_by_no_start": [
+  "arg:--collection-ids",
+  "arg:--snapshot-time",
+  "arg:--mode",
+  "arg:--debug",
+  "arg:--project",
+  "arg:--account",
+  "arg:--non-interactive",
+  "arg:--config",
+  "arg:--interactive",
+  "arg:--disable-triggers",
+  "arg:--group-alias",
+  "arg:--install-rosetta",
+  "arg:--shallow",
+  "arg:--tool",
+  "arg:--all",
+  "arg:--all-collections",
+  "arg:--allow-unrecognized-version",
+  "arg:--groups"
+ ],
+ "status": "ok",
+ "switches": [
+  {
+   "setting": "arg:--only",
+   "spec": {
+    "kind": "arg",
+    "flag": "--only",
+    "args": [
+     "--only",
+     "{value}"
+    ],
+    "all": "functions,storage,database,apphosting,crashlytics",
+    "groups": [
+     "crashlytics"
+    ],
+    "per_tool": false,
+    "join": ","
+   },
+   "unknown_value_loads": "default",
+   "found_by": [
+    "help",
+    "newest"
+   ],
+   "history_updates": 0,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "files": [
+    "package/lib/bin/mcp.js",
+    "package/lib/bin/progressiveHelp.js",
+    "package/lib/checkValidTargetFilters.js",
+    "package/lib/dataconnect/filters.js",
+    "package/lib/dataconnect/freeTrial.js",
+    "package/lib/dataconnect/schemaMigration.js",
+    "package/lib/deploy/dataconnect/index.js",
+    "package/lib/deploy/dataconnect/prepare.js"
+   ],
+   "values_gaining": {
+    "crashlytics": {
+     "gained": 8,
+     "lost": 49,
+     "removed_back": [
+      "crashlytics_batch_get_events",
+      "crashlytics_create_note",
+      "crashlytics_delete_note",
+      "crashlytics_get_issue",
+      "crashlytics_list_events",
+      "crashlytics_list_notes",
+      "crashlytics_update_issue"
+     ],
+     "source": "removed-prefix"
+    },
+    "functions,storage,database,apphosting,crashlytics": {
+     "gained": 8,
+     "lost": 42,
+     "removed_back": [
+      "crashlytics_batch_get_events",
+      "crashlytics_create_note",
+      "crashlytics_delete_note",
+      "crashlytics_get_issue",
+      "crashlytics_list_events",
+      "crashlytics_list_notes",
+      "crashlytics_update_issue"
+     ],
+     "source": "joined"
+    }
+   },
+   "removed_back": [
+    "crashlytics_batch_get_events",
+    "crashlytics_create_note",
+    "crashlytics_delete_note",
+    "crashlytics_get_issue",
+    "crashlytics_list_events",
+    "crashlytics_list_notes",
+    "crashlytics_update_issue"
+   ],
+   "other_gained": [
+    "crashlytics_get_report"
+   ]
+  },
+  {
+   "setting": "arg:--tools",
+   "spec": {
+    "kind": "arg",
+    "flag": "--tools",
+    "args": [
+     "--tools",
+     "{value}"
+    ],
+    "all": "apphosting_fetch_logs,apphosting_list_backends,auth_disable_user,auth_get_user,auth_get_users,auth_list_users,auth_set_claim,auth_set_sms_region_policy,auth_update_user,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_build,dataconnect_execute,dataconnect_execute_graphql,dataconnect_execute_graphql_read,dataconnect_execute_in_emulator,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_generate_query,dataconnect_generate_query_from_schema,dataconnect_generate_schema,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,dataconnect_list_locations,dataconnect_list_services,developerknowledge_answer_query,developerknowledge_get_documents,developerknowledge_search_documents,firebase_consult_assistant,firebase_create_android_sha,firebase_create_app,firebase_create_project,firebase_deploy,firebase_deploy_status,firebase_get_admin_sdk_config,firebase_get_environment,firebase_get_project,firebase_get_sdk_config,firebase_get_security_rules,firebase_init,firebase_list_apps,firebase_list_projects,firebase_login,firebase_logout,firebase_read_resources,firebase_update_environment,firebase_validate_security_rules,firestore_add_document,firestore_create_backup_schedule,firestore_create_database,firestore_create_index,firestore_delete_backup,firestore_delete_backup_schedule,firestore_delete_database,firestore_delete_document,firestore_delete_index,firestore_get_backup,firestore_get_backup_schedule,firestore_get_database,firestore_get_document,firestore_get_documents,firestore_get_index,firestore_get_rules,firestore_list_backup_schedules,firestore_list_backups,firestore_list_collections,firestore_list_databases,firestore_list_documents,firestore_list_indexes,firestore_query_collection,firestore_update_backup_schedule,firestore_update_database,firestore_update_document,firestore_validate_rules,functions_get_logs,functions_list_functions,messaging_send_message,realtimedatabase_get_data,realtimedatabase_set_data,remoteconfig_get_template,remoteconfig_publish_template,remoteconfig_rollback_template,remoteconfig_update_template,storage_get_object_download_url,storage_get_rules,storage_validate_rules",
+    "groups": [],
+    "per_tool": true,
+    "join": ","
+   },
+   "unknown_value_loads": "default",
+   "found_by": [
+    "help",
+    "history 15.0.0->15.1.0",
+    "newest"
+   ],
+   "history_updates": 1,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "files": [
+    "package/lib/bin/mcp.js"
+   ],
+   "values_gaining": {
+    "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules": {
+     "gained": 7,
+     "lost": 66,
+     "removed_back": [
+      "crashlytics_batch_get_events",
+      "crashlytics_create_note",
+      "crashlytics_delete_note",
+      "crashlytics_get_issue",
+      "crashlytics_list_events",
+      "crashlytics_list_notes",
+      "crashlytics_update_issue"
+     ],
+     "source": "removed-names-all"
+    },
+    "crashlytics_create_note": {
+     "gained": 1,
+     "lost": 66,
+     "removed_back": [
+      "crashlytics_create_note"
+     ],
+     "source": "joined"
+    },
+    "apphosting_fetch_logs,apphosting_list_backends,auth_disable_user,auth_get_user,auth_get_users,auth_list_users,auth_set_claim,auth_set_sms_region_policy,auth_update_user,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_build,dataconnect_execute,dataconnect_execute_graphql,dataconnect_execute_graphql_read,dataconnect_execute_in_emulator,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_generate_query,dataconnect_generate_query_from_schema,dataconnect_generate_schema,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,dataconnect_list_locations,dataconnect_list_services,developerknowledge_answer_query,developerknowledge_get_documents,developerknowledge_search_documents,firebase_consult_assistant,firebase_create_android_sha,firebase_create_app,firebase_create_project,firebase_deploy,firebase_deploy_status,firebase_get_admin_sdk_config,firebase_get_environment,firebase_get_project,firebase_get_sdk_config,firebase_get_security_rules,firebase_init,firebase_list_apps,firebase_list_projects,firebase_login,firebase_logout,firebase_read_resources,firebase_update_environment,firebase_validate_security_rules,firestore_add_document,firestore_create_backup_schedule,firestore_create_database,firestore_create_index,firestore_delete_backup,firestore_delete_backup_schedule,firestore_delete_database,firestore_delete_document,firestore_delete_index,firestore_get_backup,firestore_get_backup_schedule,firestore_get_database,firestore_get_document,firestore_get_documents,firestore_get_index,firestore_get_rules,firestore_list_backup_schedules,firestore_list_backups,firestore_list_collections,firestore_list_databases,firestore_list_documents,firestore_list_indexes,firestore_query_collection,firestore_update_backup_schedule,firestore_update_database,firestore_update_document,firestore_validate_rules,functions_get_logs,functions_list_functions,messaging_send_message,realtimedatabase_get_data,realtimedatabase_set_data,remoteconfig_get_template,remoteconfig_publish_template,remoteconfig_rollback_template,remoteconfig_update_template,storage_get_object_download_url,storage_get_rules,storage_validate_rules": {
+     "gained": 7,
+     "lost": 0,
+     "removed_back": [
+      "crashlytics_batch_get_events",
+      "crashlytics_create_note",
+      "crashlytics_delete_note",
+      "crashlytics_get_issue",
+      "crashlytics_list_events",
+      "crashlytics_list_notes",
+      "crashlytics_update_issue"
+     ],
+     "source": "joined"
+    },
+    "crashlytics_delete_note": {
+     "gained": 1,
+     "lost": 66,
+     "removed_back": [
+      "crashlytics_delete_note"
+     ],
+     "source": "joined"
+    },
+    "crashlytics_batch_get_events": {
+     "gained": 1,
+     "lost": 66,
+     "removed_back": [
+      "crashlytics_batch_get_events"
+     ],
+     "source": "joined"
+    }
+   },
+   "removed_back": [
+    "crashlytics_batch_get_events",
+    "crashlytics_create_note",
+    "crashlytics_delete_note",
+    "crashlytics_get_issue",
+    "crashlytics_list_events",
+    "crashlytics_list_notes",
+    "crashlytics_update_issue"
+   ],
+   "other_gained": []
+  }
+ ],
+ "primary": {
+  "kind": "arg",
+  "flag": "--only",
+  "args": [
+   "--only",
+   "{value}"
+  ],
+  "all": "functions,storage,database,apphosting,crashlytics",
+  "groups": [
+   "crashlytics"
+  ],
+  "per_tool": false,
+  "join": ","
+ },
+ "starts": 280,
+ "starts_new": 87,
+ "settings_tested": 30,
+ "responsive": [
+  "arg:--tools",
+  "env:CLAUDECODE",
+  "arg:--only",
+  "arg:--dir",
+  "env:DEBUG",
+  "env:FIREBASE_DEBUG_PATH",
+  "env:STORAGE_EMULATOR_DEBUG"
+ ],
+ "candidates_log": [
+  {
+   "setting": "arg:--tools",
+   "sources": [
+    "help",
+    "history 15.0.0->15.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 66
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 66
+    },
+    {
+     "value": "Project",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 66
+    },
+    {
+     "value": "root",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 66
+    },
+    {
+     "value": "directory",
+     "source": "help",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "to",
+     "source": "help",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "current",
+     "source": "help",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "working",
+     "source": "help",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "s",
+     "source": "help",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "stdio",
+     "source": "help",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "firebase.json",
+     "source": "code-near",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 7,
+     "lost": 66
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_generate_operation",
+     "source": "removed-name",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    }
+   ]
+  },
+  {
+   "setting": "arg:--collection-ids",
+   "sources": [
+    "history 14.15.2->14.16.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "firestore:bulkdelete",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_info",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--snapshot-time",
+   "sources": [
+    "history 14.20.0->14.21.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "datastore.databases.clone",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "crashlytics_batch_get_events",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "crashlytics_create_note",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:CLAUDECODE",
+   "sources": [
+    "history 14.15.1->14.15.2",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "agent-exec",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 47
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 47
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "antigravity",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 47
+    },
+    {
+     "value": "claude_code",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 47
+    },
+    {
+     "value": "cline",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 47
+    },
+    {
+     "value": "codex_cli",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "cursor",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "gemini_cli",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "dataconnect_execute_mutation",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "dataconnect_execute_query",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "env:CODEX_SANDBOX",
+   "sources": [
+    "history 14.15.1->14.15.2",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "agent-exec",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "antigravity",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "claude_code",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "cline",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "codex_cli",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "cursor",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "gemini_cli",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "open_code",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "dataconnect_execute_mutation",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "dataconnect_execute_query",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:CURSOR_AGENT",
+   "sources": [
+    "history 14.15.1->14.15.2",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "agent-exec",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "antigravity",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "claude_code",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "cline",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "codex_cli",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "cursor",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "gemini_cli",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "open_code",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "android_studio_agent",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "kiro",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "dataconnect_execute_mutation",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "dataconnect_execute_query",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:GEMINI_CLI",
+   "sources": [
+    "history 14.15.1->14.15.2",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "agent-exec",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fdcExperience",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "antigravity",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "claude_code",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "cline",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "codex_cli",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "cursor",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "gemini_cli",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "open_code",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "android_studio_agent",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "dataconnect_execute_mutation",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "dataconnect_execute_query",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:IS_GEMINI_CLI_EXTENSION",
+   "sources": [
+    "history 14.17.0->14.18.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "fdcExperience",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "args",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "askUserForEventsConfig",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "askUserForParam",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "change-log",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "checkProjectBilling",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "deploy",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "deploymentSummary",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "diagnose",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "displayExtensionInfo",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "errors",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "etags",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "export",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "extension",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "extensionsApi",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "extensionsHelper",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "integration-test",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "listExtensions",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "localHelper",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "manifest",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "auth_disable_user",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "auth_get_user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:OPENCODE",
+   "sources": [
+    "history 14.15.1->14.15.2",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "agent-exec",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "claude_code",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "cline",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "codex_cli",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "cursor",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "gemini_cli",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "open_code",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "android_studio_agent",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "kiro",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "github_copilot",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "dataconnect_execute_mutation",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "dataconnect_execute_query",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--only",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "Project",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "root",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "directory",
+     "source": "help",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "to",
+     "source": "help",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "current",
+     "source": "help",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "working",
+     "source": "help",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "s",
+     "source": "help",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "stdio",
+     "source": "help",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "win32",
+     "source": "code-compare",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "hosting",
+     "source": "code-list",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "functions",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 0,
+     "lost": 47
+    },
+    {
+     "value": "firestore",
+     "source": "code-list",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "storage",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 0,
+     "lost": 48
+    },
+    {
+     "value": "database",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 0,
+     "lost": 47
+    },
+    {
+     "value": "dataconnect",
+     "source": "code-list",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "apphosting",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 0,
+     "lost": 47
+    },
+    {
+     "value": "ailogic",
+     "source": "code-list",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "run",
+     "source": "code-list",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "firebase-tools",
+     "source": "doc",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 8,
+     "lost": 49
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    }
+   ]
+  },
+  {
+   "setting": "arg:--mode",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "s",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "to",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "stdio",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "sse",
+     "source": "code-compare",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "functions",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "generate-prompt-list",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "generate-resource-list",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "firebase-debug.log",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "internaltesting:frameworks:compose",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "local",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--debug",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--project",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "pick-new",
+     "source": "code-compare",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "integration-test",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "first",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "compile",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "commander",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "colorette",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "firebase-studio-export",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "docs",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "blueprint.md",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "secret",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--account",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "serve",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "node",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "commander",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "colorette",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--dir",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "s",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "to",
+     "source": "help",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "current",
+     "source": "help",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "working",
+     "source": "help",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "directory",
+     "source": "help",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "npx",
+     "source": "code-near",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "firebase-tools",
+     "source": "code-near",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "mcp",
+     "source": "code-near",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "base",
+     "source": "code-near",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "command",
+     "source": "code-near",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    }
+   ]
+  },
+  {
+   "setting": "arg:--non-interactive",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "abiu",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--config",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "postgres.tar.gz",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "sdk",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "generate",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "inherit",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "close",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "build",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--interactive",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--disable-triggers",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "firebasedatabase.instances.update",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "colorette",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:DEBUG",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 47
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 47
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "debug",
+     "source": "code-near",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "exit",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 47
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "arg:--group-alias",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--install-rosetta",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "error",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "build",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--shallow",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--tool",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "Project",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "root",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "directory",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "to",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "current",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "working",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "s",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "stdio",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "file-debug",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "log-debug",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:FIREBASE_DEBUG_PATH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "stdio",
+     "source": "code-compare",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "sse",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "log",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firebase-debug",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "generate-resource-list",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firebase-debug.log",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "env:STORAGE_EMULATOR_DEBUG",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "resumable",
+     "source": "code-compare",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "media",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "start",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "multipart",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "cloudFunctions",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "crc",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "deploy",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "errors",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "files",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "generate_security_rules",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get_download_url",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "metadata",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "persistence",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "prepare",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "release",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "rfc",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "rules",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "server",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "upload",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "adminSdkConfig",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "arg:--all",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "npm",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "ls",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "error",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "dependencies",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--all-collections",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "datastore.entities.list",
+     "source": "code-list",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "datastore.entities.delete",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--allow-unrecognized-version",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--groups",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "crashlytics",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "dataconnect",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "auth",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "database",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firestore",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "firebase",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "remoteconfig",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "storage",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "auth_disable_user,auth_get_user,auth_list_users,auth_set_claim,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_execute,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,firebase_consult_assistant,firebase_get_admin_sdk_config,firestore_get_documents,firestore_get_rules,firestore_validate_rules,remoteconfig_publish_template,remoteconfig_rollback_template,storage_get_rules,storage_validate_rules",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "dataconnect_execute",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  }
+ ],
+ "removed_back": [
+  "crashlytics_batch_get_events",
+  "crashlytics_create_note",
+  "crashlytics_delete_note",
+  "crashlytics_get_issue",
+  "crashlytics_list_events",
+  "crashlytics_list_notes",
+  "crashlytics_update_issue"
+ ],
+ "seconds": 345
+}

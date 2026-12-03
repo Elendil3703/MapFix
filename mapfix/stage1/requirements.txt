@@ -1,0 +1,5 @@
+# Steps 1 to 3 (1_match_tools.py) and study/rq4/table_accuracy/evaluate_matching.py need these packages
+# (versions used for the paper, Python 3.12). The other Stage 1 scripts use only the standard library.
+fastembed==0.9.1
+numpy==2.5.4
+onnxruntime==1.31.1

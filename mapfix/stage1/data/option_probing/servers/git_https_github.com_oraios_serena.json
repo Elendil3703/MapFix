@@ -1,0 +1,5635 @@
+{
+ "server": "git:https://github.com/oraios/serena",
+ "stage": "stage1-final",
+ "version": "v2.1.0",
+ "notes": [],
+ "updates": [
+  {
+   "from": "v0.1.3",
+   "to": "v0.1.4",
+   "dropped": 8,
+   "still_missing": 7
+  },
+  {
+   "from": "v0.1.4",
+   "to": "v1.0.0",
+   "dropped": 4,
+   "still_missing": 4
+  },
+  {
+   "from": "v1.0.0",
+   "to": "v1.1.0",
+   "dropped": 3,
+   "still_missing": 3
+  },
+  {
+   "from": "v1.3.0",
+   "to": "v1.5.0",
+   "dropped": 1,
+   "still_missing": 1
+  },
+  {
+   "from": "v1.7.0",
+   "to": "v2.0.0",
+   "dropped": 20,
+   "still_missing": 20
+  }
+ ],
+ "removed_names": [
+  "activate_project",
+  "check_onboarding_performed",
+  "delete_memory",
+  "edit_memory",
+  "find_declaration",
+  "find_file",
+  "find_implementations",
+  "find_referencing_symbols",
+  "find_symbol",
+  "get_current_config",
+  "get_diagnostics_for_file",
+  "get_symbols_overview",
+  "insert_after_symbol",
+  "insert_before_symbol",
+  "list_dir",
+  "list_memories",
+  "onboarding",
+  "prepare_for_new_conversation",
+  "read_memory",
+  "remove_project",
+  "rename_memory",
+  "rename_symbol",
+  "replace_content",
+  "replace_in_files",
+  "replace_regex",
+  "replace_symbol_body",
+  "restart_language_server",
+  "safe_delete_symbol",
+  "search_for_pattern",
+  "summarize_changes",
+  "switch_modes",
+  "think_about_collected_information",
+  "think_about_task_adherence",
+  "think_about_whether_you_are_done",
+  "write_memory"
+ ],
+ "fetch_failures": [],
+ "argset": [
+  "start-mcp-server"
+ ],
+ "default_tools": [
+  "activate_project",
+  "initial_instructions",
+  "serena_repl"
+ ],
+ "default_network": "offline",
+ "removed_back_by_default_start": [
+  "activate_project"
+ ],
+ "candidates_total": 149,
+ "candidates_history": 80,
+ "cut": [
+  {
+   "setting": "arg:--patch",
+   "sources": [
+    "history v1.0.0->v1.1.0"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--server",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--short",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:AUTO_SERVER",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:EA_INPUT",
+   "sources": [
+    "history v1.7.0->v2.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:GIT_WORKTREE",
+   "sources": [
+    "history v0.1.4->v1.0.0"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:GROOVY_LS_JAR_PATH",
+   "sources": [
+    "history v0.1.4->v1.0.0"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:MCP_TIMEOUT",
+   "sources": [
+    "history v1.0.0->v1.1.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:OLD_NAME",
+   "sources": [
+    "history v1.3.0->v1.5.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:ORIG_PROJECT",
+   "sources": [
+    "history v0.1.4->v1.0.0"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--include-flat-names",
+   "sources": [
+    "history v1.3.0->v1.5.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--include-global",
+   "sources": [
+    "history v1.3.0->v1.5.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--include-read-only",
+   "sources": [
+    "history v1.3.0->v1.5.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--adaptive-lsp-server-enabled",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--allow-multiple-occurrences",
+   "sources": [
+    "history v1.3.0->v1.5.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--fallback-read-dot-merlin",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--include-unmarked",
+   "sources": [
+    "history v1.3.0->v1.5.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--install-dir",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--only-optional",
+   "sources": [
+    "history v0.1.3->v0.1.4",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--tool-path",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:JAVA_HOME",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--background-index",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--bg-secondary",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--btn-primary",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--columns",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--compile-commands-dir",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--content",
+   "sources": [
+    "history v1.3.0->v1.5.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--definitions",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--deploy",
+   "sources": [
+    "history v1.0.0->v1.1.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--docs",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--fuzzy-matching",
+   "sources": [
+    "history v1.3.0->v1.5.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--height",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--history-file",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--in-place",
+   "sources": [
+    "history v1.7.0->v2.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--info",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--java-opt",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--lb",
+   "sources": [
+    "history v1.7.0->v2.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--major",
+   "sources": [
+    "history v1.0.0->v1.1.0"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--minimized",
+   "sources": [
+    "history v0.1.4->v1.0.0"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--needle",
+   "sources": [
+    "history v1.3.0->v1.5.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--registry",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--repl",
+   "sources": [
+    "history v1.3.0->v1.5.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--require",
+   "sources": [
+    "history v1.7.0->v2.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--root",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--runtime",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--slave",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--startup-file",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--text-muted",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--timeout",
+   "sources": [
+    "history v0.1.3->v0.1.4",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--topic",
+   "sources": [
+    "history v1.3.0->v1.5.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--vanilla",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--wait",
+   "sources": [
+    "history v1.7.0->v2.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--width",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:AL_EXTENSION_PATH",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:ELM_HOME",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:HADES_USER",
+   "sources": [
+    "history v1.0.0->v1.1.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:MATLAB_EXTENSION_PATH",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:SERENA_SOLIDITY_STATE_DIR",
+   "sources": [
+    "history v1.7.0->v2.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:UVX",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:WAYLAND_DISPLAY",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--name-only",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--exclude-standard",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--hooks-only",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--indexing-mode",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--only-instructions",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:SERENA_USAGE_REPORTING",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--log",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--language",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--locked",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--ls",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--max-old-space-size",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--name",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--system-prompt",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:GENERATED_BODY",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:IMPORT_ELEMENT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:LLVM_PATH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MIX_ENV",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MIX_TARGET",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:NAMED_PARAMETER",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:NEW_LANGUAGE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PYTEST_MARKERS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:REFERENCE_EXPRESSION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:SERENA_DOCKER",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:SERENA_PORT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:VERSION_21",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:VERSION_25",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:WOLFRAM_PATH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--extension",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--list-runtimes",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--abbrev-ref",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--add-modules",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--add-opens",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--ce",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--client-id",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--encoding",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--from-internal",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--grok-bin",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--grok-config",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--loglevel",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--ng",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--oneline",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--others",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--output",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--plugin",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--prefix",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--repo-root",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--serena-bin",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--serena-hooks-bin",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--skip-unit",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--staged",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--system-path",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--ts",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--work-dir",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--workspace-indexing-limit",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CONTAINER",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:SERENA_DASHBOARD_PORT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:SSH_CLIENT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:SSH_CONNECTION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:TERRAFORM_CLI_PATH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  }
+ ],
+ "cut_count": 119,
+ "accepted_by_no_start": [
+  "arg:--scope",
+  "arg:--all",
+  "arg:--lsp",
+  "arg:--client",
+  "arg:--file",
+  "arg:--from",
+  "arg:--index",
+  "arg:--minor",
+  "arg:--tool-timeout"
+ ],
+ "status": "ok",
+ "switches": [
+  {
+   "setting": "arg:--agent-interface",
+   "spec": {
+    "kind": "arg",
+    "flag": "--agent-interface",
+    "args": [
+     "--agent-interface",
+     "{value}"
+    ],
+    "all": "tools",
+    "groups": [],
+    "per_tool": false,
+    "join": ","
+   },
+   "unknown_value_loads": "fails to start",
+   "found_by": [
+    "help",
+    "history v1.7.0->v2.0.0",
+    "newest"
+   ],
+   "history_updates": 1,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "files": [
+    "src/serena/cli.py"
+   ],
+   "values_gaining": {
+    "tools": {
+     "gained": 27,
+     "lost": 1,
+     "removed_back": [
+      "delete_memory",
+      "edit_memory",
+      "find_declaration",
+      "find_file",
+      "find_implementations",
+      "find_referencing_symbols",
+      "find_symbol",
+      "get_current_config",
+      "get_diagnostics_for_file",
+      "get_symbols_overview",
+      "insert_after_symbol",
+      "insert_before_symbol",
+      "list_dir",
+      "list_memories",
+      "onboarding",
+      "read_memory",
+      "rename_memory",
+      "rename_symbol",
+      "replace_content",
+      "replace_in_files",
+      "replace_symbol_body",
+      "safe_delete_symbol",
+      "search_for_pattern",
+      "write_memory"
+     ],
+     "source": "help"
+    }
+   },
+   "removed_back": [
+    "delete_memory",
+    "edit_memory",
+    "find_declaration",
+    "find_file",
+    "find_implementations",
+    "find_referencing_symbols",
+    "find_symbol",
+    "get_current_config",
+    "get_diagnostics_for_file",
+    "get_symbols_overview",
+    "insert_after_symbol",
+    "insert_before_symbol",
+    "list_dir",
+    "list_memories",
+    "onboarding",
+    "read_memory",
+    "rename_memory",
+    "rename_symbol",
+    "replace_content",
+    "replace_in_files",
+    "replace_symbol_body",
+    "safe_delete_symbol",
+    "search_for_pattern",
+    "write_memory"
+   ],
+   "other_gained": [
+    "create_text_file",
+    "execute_shell_command",
+    "read_file"
+   ]
+  }
+ ],
+ "primary": {
+  "kind": "arg",
+  "flag": "--agent-interface",
+  "args": [
+   "--agent-interface",
+   "{value}"
+  ],
+  "all": "tools",
+  "groups": [],
+  "per_tool": false,
+  "join": ","
+ },
+ "starts": 347,
+ "starts_new": 146,
+ "settings_tested": 30,
+ "responsive": [
+  "arg:--project-from-cwd",
+  "env:SERENA_HOME",
+  "arg:--agent-interface",
+  "arg:--language-backend",
+  "arg:--open-web-dashboard",
+  "arg:--context",
+  "arg:--enable-web-dashboard",
+  "arg:--enable-gui-log-window",
+  "arg:--project",
+  "arg:--project-file",
+  "arg:--trace-lsp-communication"
+ ],
+ "candidates_log": [
+  {
+   "setting": "arg:--scope",
+   "sources": [
+    "history v1.0.0->v1.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mcp",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "remove",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "user",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "setup",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "grok",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "add",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "start-mcp-server",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "claude-code",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "codebuddy",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "find_file",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "list_dir",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:JAVA_TOOL_OPTIONS",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env",
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "ls_path",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "kotlin_lsp_version",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "jvm_options",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "cmd_tools",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "config_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "file_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "jetbrains_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "memory_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "query_project_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "repl_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "symbol_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "tools_base",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "workflow_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "activate_project",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "think_about_collected_information",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--all",
+   "sources": [
+    "history v0.1.3->v0.1.4",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "tool",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "tools",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "max_content_width",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "include_optional",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get_current_config",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "prepare_for_new_conversation",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:CGO_ENABLED",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "gopls",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "ls_specific_settings.go.gopls_settings",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "gopls_settings.env",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "gopls_settings",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "foo",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "bar",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "activate_project",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "think_about_collected_information",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:ENABLE_TOOL_SEARCH",
+   "sources": [
+    "history v0.1.4->v1.0.0"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "cmd_tools",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "config_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "file_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "jetbrains_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "memory_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "query_project_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "repl_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "symbol_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "tools_base",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "workflow_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "activate_project",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "think_about_collected_information",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:TOOL_DEFAULT_MAX_ANSWER_LENGTH",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "lean",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "lake",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "cmd_tools",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "config_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "file_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "jetbrains_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "memory_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "query_project_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "repl_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "symbol_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "tools_base",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "workflow_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "activate_project",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "think_about_collected_information",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--lsp",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "nt",
+     "source": "code-compare",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "terminate_bloop_on_stop",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "typescript_tsgo",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "typescript",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "typescript_version",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "npm_registry",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "indexing_timeout",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "indexing_start_grace",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "typescript_vts",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "python_jedi",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "python_ty",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "activate_project",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "think_about_collected_information",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--project-from-cwd",
+   "sources": [
+    "help",
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "mcp",
+     "source": "code-list",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "list",
+     "source": "code-list",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "language_servers",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "embed_memory",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "serena",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "command",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "args",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "start-mcp-server",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "inspect",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "name",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "grok",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "noproject",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "activate_project",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "think_about_collected_information",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    }
+   ]
+  },
+  {
+   "setting": "env:SERENA_HOME",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env",
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "project_serena_folder_location",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "serena_config.yml",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "agent",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "agno",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "analytics",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "cli",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "code_editor",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "constants",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "dashboard",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "gui_log_viewer",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "hooks",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "language_backend",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "ls_manager",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mcp",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "project",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "project_server",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "prompt_factory",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "session",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "task_executor",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "activate_project",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "think_about_collected_information",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "arg:--client",
+   "sources": [
+    "history v1.0.0->v1.1.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "tray_manager",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "target_file",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "grok",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "serena-live",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "initial_instructions",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "hooks",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "matcher",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "type",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "command",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "timeout",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "w",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "find_file",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "list_dir",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--file",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "service",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "wb",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "commitmsg.txt",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "max_content_width",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "memory_name",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "project",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "file_path",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "activate_project",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "think_about_collected_information",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:DEVSENSE_PHP_LS_LICENSE",
+   "sources": [
+    "history v1.7.0->v2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env",
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "php_devsense",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "node",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "npm",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "ls_path",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "devsense-php-ls",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "devsense_php_ls_version",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "php_version",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "php.version",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "locale",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "en",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "capabilities",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "delete_memory",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "edit_memory",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:DOTNET_ROOT",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "env",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "serena",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "mcp.json",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "activate_project",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "think_about_collected_information",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MATLAB_PATH",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "pwsh",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "matlab_path",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "ls_specific_settings",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "cpp_ccls",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "ccls",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "ls_path",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "marksman",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "marksman_version",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "matlab_extension_version",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "activate_project",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "think_about_collected_information",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--agent-interface",
+   "sources": [
+    "help",
+    "history v1.7.0->v2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "tools",
+     "source": "help",
+     "status": "ok",
+     "gained": 27,
+     "lost": 1
+    },
+    {
+     "value": "repl",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "stdio",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "sse",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "streamable-http",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "initial_instructions",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "serena.tools",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "serena_repl",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "agent_interface",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "excluded_tools",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "included_optional_tools",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "fixed_tools",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "delete_memory",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "edit_memory",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    }
+   ]
+  },
+  {
+   "setting": "arg:--from",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "serena",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "serena-hooks",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "uvx",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "uv",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "pyright",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "pyright-langserver",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "tool",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "run",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "activate_project",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "think_about_collected_information",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--index",
+   "sources": [
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "max_content_width",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "project_path",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "language",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "activate_project",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "think_about_collected_information",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--language-backend",
+   "sources": [
+    "help",
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "JetBrains",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "LSP",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "olb-jvm",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "tools",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "repl",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "language_backend",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "init",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "max_content_width",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "default_modes",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "added_modes",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "activate_project",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "think_about_collected_information",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    }
+   ]
+  },
+  {
+   "setting": "arg:--minor",
+   "sources": [
+    "history v1.0.0->v1.1.0"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "major",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "minor",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "patch",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "target_version",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "find_file",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "list_dir",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--open-web-dashboard",
+   "sources": [
+    "help",
+    "history v0.1.4->v1.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "DEBUG",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "INFO",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "WARNING",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "ERROR",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "CRITICAL",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "start-mcp-server",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "web_dashboard_interface",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dashboard",
+     "source": "directory",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "activate_project",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "think_about_collected_information",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    }
+   ]
+  },
+  {
+   "setting": "arg:--context",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "desktop-app",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mcp",
+     "source": "code-list",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "list",
+     "source": "code-list",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "activation_command_timeout",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "tool_names",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "compose.override.yml",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "oaicompat-agent",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "agent",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "context",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "antigravity",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "chatgpt",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "claude-code",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "codebuddy",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "codex",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "copilot-cli",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "grok",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "ide",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "jb-ai-assistant",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "jb-copilot-plugin",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "junie",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "delete_memory",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "edit_memory",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    }
+   ]
+  },
+  {
+   "setting": "arg:--add-mode",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "base_modes",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "default_modes",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "project.yml",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "added_modes",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "benchmark",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "editing",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "interactive",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "no-memories",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "no-onboarding",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "one-shot",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "planning",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "query-projects",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "delete_memory",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "edit_memory",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--mode",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "literal",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "regex",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "serena_config.yml",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "base_modes",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "default_modes",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "project.yml",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "added_modes",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "start-mcp-server",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "benchmark",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "editing",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "interactive",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "no-memories",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "no-onboarding",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "one-shot",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "planning",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "query-projects",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "delete_memory",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "edit_memory",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--enable-web-dashboard",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dashboard",
+     "source": "directory",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "name",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "grok",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "start-mcp-server",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "mcp",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "add",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "user",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "serena",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "stdio",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "delete_memory",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "edit_memory",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    }
+   ]
+  },
+  {
+   "setting": "arg:--enable-gui-log-window",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "delete_memory",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "edit_memory",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    }
+   ]
+  },
+  {
+   "setting": "arg:--tool-timeout",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "cmd_tools",
+     "source": "directory",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "config_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "file_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "jetbrains_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "memory_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "query_project_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "repl_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "symbol_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "tools_base",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "workflow_tools",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "delete_memory",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "edit_memory",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--project",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "PROJECT_NAME",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "PROJECT_PATH",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "desktop-app",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "language_servers",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "embed_memory",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "language_backend",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "start-mcp-server",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "max_content_width",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "project",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "project_file_arg",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "default_modes",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "delete_memory",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "edit_memory",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "arg:--project-file",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "PROJECT_NAME",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "PROJECT_PATH",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "desktop-app",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "start-mcp-server",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "max_content_width",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "project",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "project_file_arg",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "default_modes",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "delete_memory",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "edit_memory",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "arg:--trace-lsp-communication",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "delete_memory",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "edit_memory",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    }
+   ]
+  },
+  {
+   "setting": "env:FOO_ALLOWED_HOSTS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "solidlsp.dependency_provider",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "find",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "replace",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "get",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "think",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "insert",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "list",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "rename",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "activate_project,check_onboarding_performed,delete_memory,edit_memory,find_declaration,find_file,find_implementations,find_referencing_symbols,find_symbol,get_current_config,get_diagnostics_for_file,get_symbols_overview,insert_after_symbol,insert_before_symbol,list_dir,list_memories,onboarding,prepare_for_new_conversation,read_memory,remove_project,rename_memory,rename_symbol,replace_content,replace_in_files,replace_regex,replace_symbol_body,restart_language_server,safe_delete_symbol,search_for_pattern,summarize_changes,switch_modes,think_about_collected_information,think_about_task_adherence,think_about_whether_you_are_done,write_memory",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "delete_memory",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "edit_memory",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  }
+ ],
+ "removed_back": [
+  "delete_memory",
+  "edit_memory",
+  "find_declaration",
+  "find_file",
+  "find_implementations",
+  "find_referencing_symbols",
+  "find_symbol",
+  "get_current_config",
+  "get_diagnostics_for_file",
+  "get_symbols_overview",
+  "insert_after_symbol",
+  "insert_before_symbol",
+  "list_dir",
+  "list_memories",
+  "onboarding",
+  "read_memory",
+  "rename_memory",
+  "rename_symbol",
+  "replace_content",
+  "replace_in_files",
+  "replace_symbol_body",
+  "safe_delete_symbol",
+  "search_for_pattern",
+  "write_memory"
+ ],
+ "seconds": 89
+}

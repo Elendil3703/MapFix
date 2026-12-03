@@ -1,0 +1,21 @@
+{"env": {}, "args": ["--full", "true"], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"], "error": null}
+{"env": {}, "args": ["--full"], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"], "error": null}
+{"env": {}, "args": ["--full", "all"], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"], "error": null}
+{"env": {}, "args": ["--full", "topic"], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"], "error": null}
+{"env": {}, "args": ["--full", "browser_eval"], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"], "error": null}
+{"env": {"NEXT_TELEMETRY_DISABLED": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"], "error": null}
+{"env": {}, "args": ["--full", "enable_cache_components,init,nextjs_runtime,playwright,upgrade_nextjs_16"], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"], "error": null}
+{"env": {"NEXT_TELEMETRY_DISABLED": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"], "error": null}
+{"env": {"NEXT_TELEMETRY_DISABLED": "event-queue"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"], "error": null}
+{"env": {"NEXT_TELEMETRY_DISABLED": "content-type"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"], "error": null}
+{"env": {"NEXT_TELEMETRY_DISABLED": "telemetry-id"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"], "error": null}
+{"env": {"NEXT_TELEMETRY_DISABLED": "enable_cache_components,init,nextjs_runtime,playwright,upgrade_nextjs_16"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"], "error": null}
+{"env": {"NEXT_DEVTOOLS_HOST": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"], "error": null}
+{"env": {"NEXT_DEVTOOLS_HOST": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"], "error": null}
+{"env": {"NEXT_DEVTOOLS_HOST": "https"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"], "error": null}
+{"env": {"NEXT_DEVTOOLS_HOST": "pid-port"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"], "error": null}
+{"env": {"NEXT_DEVTOOLS_HOST": "enable_cache_components,init,nextjs_runtime,playwright,upgrade_nextjs_16"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"], "error": null}
+{"env": {"ERR_MODULE_NOT_FOUND": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"], "error": null}
+{"env": {"ERR_MODULE_NOT_FOUND": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"], "error": null}
+{"env": {"ERR_MODULE_NOT_FOUND": "telemetry-id"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"], "error": null}
+{"env": {"ERR_MODULE_NOT_FOUND": "enable_cache_components,init,nextjs_runtime,playwright,upgrade_nextjs_16"}, "args": [], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"], "error": null}

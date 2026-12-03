@@ -1,0 +1,4180 @@
+{
+ "server": "npm:chrome-devtools-mcp",
+ "stage": "stage2",
+ "version": "1.12.0",
+ "notes": [],
+ "updates": [
+  {
+   "from": "0.9.0",
+   "to": "0.10.0",
+   "dropped": 3,
+   "still_missing": 3
+  },
+  {
+   "from": "1.0.1",
+   "to": "1.1.0",
+   "dropped": 1,
+   "still_missing": 1
+  }
+ ],
+ "removed_names": [
+  "emulate_cpu",
+  "emulate_network",
+  "navigate_page_history",
+  "take_memory_snapshot"
+ ],
+ "fetch_failures": [],
+ "argset": [],
+ "default_tools": [
+  "click",
+  "close_page",
+  "drag",
+  "emulate",
+  "evaluate_script",
+  "fill",
+  "fill_form",
+  "get_console_message",
+  "get_css_styles",
+  "get_network_request",
+  "handle_dialog",
+  "hover",
+  "lighthouse_audit",
+  "list_console_messages",
+  "list_network_requests",
+  "list_pages",
+  "navigate_page",
+  "new_page",
+  "performance_analyze_insight",
+  "performance_start_trace",
+  "performance_stop_trace",
+  "press_key",
+  "resize_page",
+  "screencast_start",
+  "screencast_stop",
+  "select_page",
+  "take_heapsnapshot",
+  "take_screenshot",
+  "take_snapshot",
+  "type_text",
+  "upload_file",
+  "wait_for"
+ ],
+ "default_network": "offline",
+ "removed_back_by_default_start": [],
+ "candidates_total": 175,
+ "candidates_history": 0,
+ "cut": [
+  {
+   "setting": "arg:--ignore",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--isolated",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--javascript",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--max",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--memory",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--performance",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--proxy",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--redact",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--screencast",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--screenshot",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--screenshot-max-width",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--source",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--usage",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--user",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--include",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:DEBUG",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--auto-open-devtools-for-tabs",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--allow-pre-commit-input",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--allow-unrestricted-paths",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--clearcut-include-pid-header",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--color-text-disabled",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--devtools",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--disable-background-networking",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--disable-background-timer-throttling",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--disable-backgrounding-occluded-windows",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--disable-breakpad",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--disable-client-side-phishing-detection",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--disable-component-extensions-with-background-pages",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--disable-crash-reporter",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--disable-default-apps",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--disable-dev-shm-usage",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--disable-features",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--disable-hang-monitor",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--disable-infobars",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--disable-ipc-flooding-protection",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--disable-popup-blocking",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--disable-prompt-on-repost",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--disable-renderer-backgrounding",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--disable-search-engine-choice-screen",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--disable-sync",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--enable-automation",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--exclude",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--force-color-profile",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--metrics-recording-only",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--preset",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--profile",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--remote-allow-origins",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--remote-debugging",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--remote-debugging-pipe",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--remote-debugging-port",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CHROME_DEVTOOLS_MCP_CATEGORY_EXPERIMENTAL_THIRD_PARTY",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CHROME_DEVTOOLS_MCP_CRASH_ON_UNCAUGHT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PUPPETEER_TEST_EXPERIMENTAL_CHROME_FEATURES",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PUPPETEER_WEBDRIVER_BIDI_ONLY",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:YARGS_DISABLE_WRAP",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:FORM_ELEMENT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--i",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--no",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--output-format",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--p",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--r",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:ERR_MODULE_NOT_FOUND",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:NAVIGATION_0",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PAGE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--evaluation",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--app-color-async",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--app-color-idle",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--app-color-loading",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--app-color-messaging",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--app-color-painting",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--app-color-rendering",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--app-color-scripting",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--app-color-system",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--app-version",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--audit-margi",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--baseline-high-icon-url",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--baseline-limited-icon-url",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--baseline-low-icon-url",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--build",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--check",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--circle-meas",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--clearcut-endpoint",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--clearcut-force-flush-interval-ms",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--color-blue-200",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--color-fail",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--color-gray-600",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--color-highlight",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--color-pass",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--color-text-primary",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--default-padding",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--deploy",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--element-screenshot-url",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--error-icon-url",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--export-tagged-pdf",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--fail-icon-url",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--flag",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--flags",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--flow",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--footer-padding-vertical",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--foreground",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--generate-pdf-document-outline",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--get-yargs-completions",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--hide-crash-restore-bubble",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--hide-scrollbars",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--inspect-brk",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--max-old-space-size",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--metric-array",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--metric-color",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--metric-offset",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--metric-rating",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--mute-audio",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--name",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--os-type",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--package",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--parent-pid",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--pass-icon-url",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--peek-dur",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--plugin-icon-url",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--property",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--python",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--radius",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--report-font-family",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--runner",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--scale-initial",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--score-icon-size",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--screen-info",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--sessionId",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--snippet-highlight-light",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--standalone",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--stroke-width",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--swap-locale-icon-url",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--sys-color-green",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--sys-color-green-bright",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--test",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--via",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--wait-for-browser",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:CHROME_CONFIG_HOME",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:LANGUAGE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLUGIN_DATA",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PUPPETEER_DANGEROUS_NO_SANDBOX",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:WS_NO_BUFFER_UTIL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:WS_NO_UTF_8_VALIDATE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:YARGS_MIN_NODE_VERSION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:ZSH_NAME",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  }
+ ],
+ "cut_count": 145,
+ "accepted_by_no_start": [
+  "arg:--viewport",
+  "arg:--channel"
+ ],
+ "status": "ok",
+ "switches": [
+  {
+   "setting": "arg:--slim",
+   "spec": {
+    "kind": "arg",
+    "flag": "--slim",
+    "args": [
+     "--slim",
+     "{value}"
+    ],
+    "all": "all",
+    "groups": [],
+    "per_tool": false,
+    "join": ","
+   },
+   "unknown_value_loads": "3 more tools",
+   "found_by": [
+    "help",
+    "newest"
+   ],
+   "history_updates": 0,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "files": [
+    "package/build/src/ToolHandler.js",
+    "package/build/src/config/mcp-options.js"
+   ],
+   "values_gaining": {
+    "(bare)": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "bare-flag"
+    },
+    "all": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "generic"
+    },
+    "true": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "generic"
+    },
+    "channel": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "code-list"
+    },
+    "install_extension": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "doc"
+    },
+    "tools": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "directory"
+    },
+    "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "removed-names-all"
+    },
+    "browserUrl": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "code-list"
+    },
+    "wsEndpoint": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "code-list"
+    },
+    "userDataDir": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "code-list"
+    },
+    "executablePath": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "code-list"
+    },
+    "autoConnect": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "code-list"
+    },
+    "isolated": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "code-list"
+    },
+    "blockedUrlPattern": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "code-list"
+    },
+    "allowedUrlPattern": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "code-list"
+    },
+    "allowUnrestrictedPaths": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "code-list"
+    },
+    "categoryPwa": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "code-list"
+    },
+    "filesystemRoot": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "code-list"
+    },
+    "list_pages": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "doc"
+    },
+    "emulate": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "removed-prefix"
+    },
+    "1": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "generic"
+    },
+    "flag": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "code-near"
+    },
+    "*": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "generic"
+    },
+    "emulate_cpu": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "removed-name"
+    },
+    "take_memory_snapshot": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "removed-name"
+    },
+    "click,close_page,drag,emulate,emulate_cpu,emulate_network,evaluate_script,fill,fill_form,get_console_message,get_css_styles,get_network_request,handle_dialog,hover,lighthouse_audit,list_console_messages,list_network_requests,list_pages,navigate_page,navigate_page_history,new_page,performance_analyze_insight,performance_start_trace,performance_stop_trace,press_key,resize_page,screencast_start,screencast_stop,select_page,take_heapsnapshot,take_memory_snapshot,take_screenshot,take_snapshot,type_text,upload_file,wait_for": {
+     "gained": 3,
+     "lost": 32,
+     "removed_back": [],
+     "source": "joined"
+    }
+   },
+   "removed_back": [],
+   "other_gained": [
+    "evaluate",
+    "navigate",
+    "screenshot"
+   ]
+  }
+ ],
+ "primary": {
+  "kind": "arg",
+  "flag": "--slim",
+  "args": [
+   "--slim",
+   "{value}"
+  ],
+  "all": "all",
+  "groups": [],
+  "per_tool": false,
+  "join": ","
+ },
+ "starts": 199,
+ "starts_new": 198,
+ "settings_tested": 30,
+ "responsive": [
+  "arg:--slim",
+  "arg:--config"
+ ],
+ "candidates_log": [
+  {
+   "setting": "arg:--experimental",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "toon",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "gcf",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "start",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mode",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "report.json",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "summary.audits.failed",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "jq",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "lighthouse_audit",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "default",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "disconnected",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "flag",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env",
+    "doc",
+    "doc-env",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "issueDescriptions",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--category",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "emulate",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "click",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "navigate_page",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "install_extension",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "list_pages",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "new_page",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "evaluate_script",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "params",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "execute_3p_developer_tool",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "list_3p_developer_tools",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--enable-features",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "paste",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "autocomplete",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "autofill-prediction",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--allowed",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "internal.corp.",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--disable-extensions",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "arguments",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "provided",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "by",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "Puppeteer",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "shell",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "about:blank",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--disable-setuid-sandbox",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "arguments",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "provided",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "by",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "Puppeteer",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--allow",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "path",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "restriction",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "that",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "applies",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "when",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "the",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "MCP",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "client",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "does",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "not",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "negotiate",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "roots",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "capability",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--browser",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "start",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "status",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--slim",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "channel",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "executablePath",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "browserUrl",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "wsEndpoint",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "userDataDir",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "isolated",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "autoConnect",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "blockedUrlPattern",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "allowedUrlPattern",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "allowUnrestrictedPaths",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "filesystemRoot",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "categoryPwa",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "install_extension",
+     "source": "doc",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "list_pages",
+     "source": "doc",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "tools",
+     "source": "directory",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "flag",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 3,
+     "lost": 32
+    }
+   ]
+  },
+  {
+   "setting": "arg:--headless",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "s",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "to",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "shell",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "darwin",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "win32",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "about:blank",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--log",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "startup_timeout_ms",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--page",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "chrome-devtools",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--viewport",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "emulate",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--blocked",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "internal.corp.",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "array",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--chrome-arg",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "arguments",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "provided",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "by",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "Puppeteer",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--config",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser-options",
+     "source": "directory",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "category-options",
+     "source": "directory",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "cli-commands",
+     "source": "directory",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "cli-options",
+     "source": "directory",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "mcp-options",
+     "source": "directory",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "puppeteer-options",
+     "source": "directory",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "tool-options",
+     "source": "directory",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "node:fs",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "node:os",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "node:path",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "cd4a.config.json",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "chrome",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "fast",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "deploy-treemap",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "deploy-viewer",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "vercel-build",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "dogfood-lhci",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    }
+   ]
+  },
+  {
+   "setting": "arg:--user-data-dir",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "shell",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--ws",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--auto-connect",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--channel",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "is",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "the",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "stable",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "channel",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "version",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "canary",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "dev",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "beta",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--ignore-default-chrome-arg",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "arguments",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "provided",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "by",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "Puppeteer",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--proxy-server",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "ChromeArg",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "Explicitly",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "disable",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "default",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "arguments",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "for",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "Chrome",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "stable",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "chrome-devtools-mcp-cli",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "chrome-devtools-mcp",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--workspace",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "OS",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "temp",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "directory",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--accept",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--auto",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "channel",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "is",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "stable",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--chrome",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "ChromeArg",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "Explicitly",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "disable",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "default",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "arguments",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "for",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "Chrome",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "provided",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "by",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "Puppeteer",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--executable",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "s",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "to",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--file",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "OS",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "temp",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "directory",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--filesystem",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "OS",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "temp",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "directory",
+     "source": "help",
+     "tested": false
+    },
+    {
+     "value": "emulate",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu,emulate_network,navigate_page_history,take_memory_snapshot",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "take_memory_snapshot",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "emulate_cpu",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  }
+ ],
+ "removed_back": [],
+ "seconds": 410
+}

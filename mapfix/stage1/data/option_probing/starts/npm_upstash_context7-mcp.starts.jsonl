@@ -1,0 +1,78 @@
+{"env": {"OTEL_SDK_DISABLED": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"OTEL_SDK_DISABLED": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"OTEL_SDK_DISABLED": "prometheus"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"OTEL_SDK_DISABLED": "get-library-docs,get-library-documentation,list-available-docs"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"CONTEXT7_API_URL": "true"}, "args": [], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {"CONTEXT7_API_URL": "all"}, "args": [], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {"CONTEXT7_API_URL": "fs"}, "args": [], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {"CONTEXT7_API_URL": "get-library-docs,get-library-documentation,list-available-docs"}, "args": [], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {"OTEL_EXPORTER_PROMETHEUS_HOST": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"OTEL_EXPORTER_PROMETHEUS_HOST": "service.name"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"OTEL_EXPORTER_PROMETHEUS_HOST": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"OTEL_EXPORTER_PROMETHEUS_HOST": "get-library-docs,get-library-documentation,list-available-docs"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"OTEL_EXPORTER_PROMETHEUS_PORT": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"OTEL_EXPORTER_PROMETHEUS_PORT": "get-library-docs,get-library-documentation,list-available-docs"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"OTEL_EXPORTER_PROMETHEUS_PORT": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"OTEL_METRICS_EXPORTER": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"OTEL_METRICS_EXPORTER": "get-library-docs,get-library-documentation,list-available-docs"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"OTEL_METRICS_EXPORTER": "prometheus"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"OTEL_METRICS_EXPORTER": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"RESOURCE_URL": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"RESOURCE_URL": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"RESOURCE_URL": "typ"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"RESOURCE_URL": "get-library-docs,get-library-documentation,list-available-docs"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"RESOURCE_URL": "path"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"CLIENT_NAME": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"CLIENT_NAME": "get-library-docs,get-library-documentation,list-available-docs"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"CLIENT_NAME": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"ERR_MODULE_NOT_FOUND": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"ERR_MODULE_NOT_FOUND": "get-library-docs,get-library-documentation,list-available-docs"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"ERR_MODULE_NOT_FOUND": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"ERR_MODULE_NOT_FOUND": "bunx"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"MCP_TRANSPORT": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"MCP_TRANSPORT": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"MCP_TRANSPORT": "servers"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"MCP_TRANSPORT": "get-library-docs,get-library-documentation,list-available-docs"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"NO_DEPRECATION": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"NO_DEPRECATION": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"NO_DEPRECATION": "get-library-docs,get-library-documentation,list-available-docs"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"TRACE_DEPRECATION": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"TRACE_DEPRECATION": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"TRACE_DEPRECATION": "get-library-docs,get-library-documentation,list-available-docs"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {}, "args": ["--claude"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--claude", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--claude", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--claude", "cursor"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--claude", "get-library-docs,get-library-documentation,list-available-docs"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--codex", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--codex"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--codex", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--codex", "get-library-docs,get-library-documentation,list-available-docs"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--codex", "cursor"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--cursor"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--cursor", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--cursor", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--cursor", "get-library-docs,get-library-documentation,list-available-docs"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--gemini"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--cursor", "cursor"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--gemini", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--gemini", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--gemini", "get-library-docs,get-library-documentation,list-available-docs"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--gemini", "cursor"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--mcp"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--mcp", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--mcp", "cursor"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--mcp", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--mcp", "get-library-docs,get-library-documentation,list-available-docs"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--opencode", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--opencode"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--opencode", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {"EMA_ISSUER": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"EMA_ISSUER": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {"EMA_ISSUER": "get-library-docs,get-library-documentation,list-available-docs"}, "args": [], "status": "ok", "network": "offline", "tools": ["query-docs", "resolve-library-id"], "error": null}
+{"env": {}, "args": ["--opencode", "cursor"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--opencode", "get-library-docs,get-library-documentation,list-available-docs"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {"EMA_JWKS_URL": "true"}, "args": [], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {"EMA_JWKS_URL": "all"}, "args": [], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {"EMA_JWKS_URL": "any"}, "args": [], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {"EMA_JWKS_URL": "get-library-docs,get-library-documentation,list-available-docs"}, "args": [], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}

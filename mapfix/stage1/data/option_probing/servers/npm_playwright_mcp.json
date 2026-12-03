@@ -1,0 +1,3209 @@
+{
+ "server": "npm:@playwright/mcp",
+ "stage": "stage2",
+ "version": "0.0.83",
+ "notes": [],
+ "updates": [
+  {
+   "from": "0.0.9",
+   "to": "0.0.10",
+   "dropped": 4,
+   "still_missing": 4
+  },
+  {
+   "from": "0.0.22",
+   "to": "0.0.24",
+   "dropped": 1,
+   "still_missing": 1
+  },
+  {
+   "from": "0.0.30",
+   "to": "0.0.31",
+   "dropped": 2,
+   "still_missing": 2
+  },
+  {
+   "from": "0.0.34",
+   "to": "0.0.35",
+   "dropped": 5,
+   "still_missing": 5
+  },
+  {
+   "from": "0.0.68",
+   "to": "0.0.69",
+   "dropped": 1,
+   "still_missing": 1
+  },
+  {
+   "from": "0.0.71",
+   "to": "0.0.72",
+   "dropped": 1,
+   "still_missing": 1
+  },
+  {
+   "from": "0.0.81",
+   "to": "0.0.82",
+   "dropped": 2,
+   "still_missing": 2
+  }
+ ],
+ "removed_names": [
+  "browser_choose_file",
+  "browser_generate_playwright_test",
+  "browser_go_back",
+  "browser_go_forward",
+  "browser_install",
+  "browser_navigate_forward",
+  "browser_pdf_save",
+  "browser_run_code",
+  "browser_save_as_pdf",
+  "browser_tab_close",
+  "browser_tab_list",
+  "browser_tab_new",
+  "browser_tab_select",
+  "browser_wait",
+  "browser_webmcp_call",
+  "browser_webmcp_list"
+ ],
+ "fetch_failures": [],
+ "argset": [],
+ "default_tools": [
+  "browser_click",
+  "browser_close",
+  "browser_console_messages",
+  "browser_drag",
+  "browser_drop",
+  "browser_emulate_media",
+  "browser_evaluate",
+  "browser_file_upload",
+  "browser_fill_form",
+  "browser_find",
+  "browser_handle_dialog",
+  "browser_hover",
+  "browser_navigate",
+  "browser_navigate_back",
+  "browser_network_request",
+  "browser_network_requests",
+  "browser_press_key",
+  "browser_resize",
+  "browser_run_code_unsafe",
+  "browser_select_option",
+  "browser_snapshot",
+  "browser_tabs",
+  "browser_take_screenshot",
+  "browser_type",
+  "browser_wait_for"
+ ],
+ "default_network": "offline",
+ "removed_back_by_default_start": [],
+ "candidates_total": 96,
+ "candidates_history": 27,
+ "cut": [
+  {
+   "setting": "env:PLAYWRIGHT_MCP_USER_AGENT",
+   "sources": [
+    "history 0.0.30->0.0.31",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_USER_DATA_DIR",
+   "sources": [
+    "history 0.0.30->0.0.31",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_VIEWPORT_SIZE",
+   "sources": [
+    "history 0.0.30->0.0.31",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_WEBMCP",
+   "sources": [
+    "history 0.0.81->0.0.82",
+    "newest"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:PLAYWRIGHT_DEBUGGER_MCP",
+   "sources": [
+    "history 0.0.34->0.0.35"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--vscode",
+   "sources": [
+    "history 0.0.34->0.0.35"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_SAVE_TRACE",
+   "sources": [
+    "history 0.0.30->0.0.31"
+   ],
+   "history": 1
+  },
+  {
+   "setting": "arg:--cdp-header",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--cdp-timeout",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--codegen",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--config",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--console-level",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--device",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--endpoint",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--executable-path",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--extension",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--file-paths",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--grant-permissions",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--headless",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--idle-timeout",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--ignore-https-errors",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--image-responses",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--init-page",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--init-script",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--isolated",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--mobile",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--output-dir",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--output-max-size",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--proxy-bypass",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--proxy-server",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--sandbox",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--save-session",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--snapshot-boxes",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--storage-state",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--test-id-attribute",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--timeout-action",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--timeout-navigation",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--timeout-settle",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--user-agent",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--user-data-dir",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--viewport-size",
+   "sources": [
+    "help"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_ALLOWED_HOSTS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_ALLOW_UNRESTRICTED_FILE_ACCESS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_PROFILE_DIR_NAME",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_SHARED_BROWSER_CONTEXT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_SNAPSHOT_MODE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:ACCESSIBLE_NAME",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_CDP_HEADERS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_CDP_TIMEOUT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_CODEGEN",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_CONSOLE_LEVEL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_ENDPOINT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_EXTENSION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_GRANT_PERMISSIONS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_IDLE_TIMEOUT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_INIT_PAGE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_INIT_SCRIPT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_MOBILE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_NO_SANDBOX",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_OUTPUT_MAX_SIZE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_SAVE_SESSION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_SNAPSHOT_BOXES",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_TEST_ID_ATTRIBUTE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_TIMEOUT_ACTION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_TIMEOUT_NAVIGATION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_TIMEOUT_SETTLE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  }
+ ],
+ "cut_count": 66,
+ "accepted_by_no_start": [
+  "env:PLAYWRIGHT_MCP_CONFIG",
+  "env:PLAYWRIGHT_MCP_FILE_PATHS",
+  "env:PLAYWRIGHT_MCP_IMAGE_RESPONSES",
+  "env:PLAYWRIGHT_MCP_PORT"
+ ],
+ "status": "ok",
+ "switches": [
+  {
+   "setting": "arg:--caps",
+   "spec": {
+    "kind": "arg",
+    "flag": "--caps",
+    "args": [
+     "--caps",
+     "{value}"
+    ],
+    "all": "vision,pdf",
+    "groups": [
+     "pdf",
+     "vision"
+    ],
+    "per_tool": false,
+    "join": ","
+   },
+   "unknown_value_loads": "default",
+   "found_by": [
+    "help",
+    "history 0.0.9->0.0.10"
+   ],
+   "history_updates": 1,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "files": [
+    "package/lib/program.js"
+   ],
+   "values_gaining": {
+    "vision": {
+     "gained": 6,
+     "lost": 0,
+     "removed_back": [],
+     "source": "help"
+    },
+    "pdf": {
+     "gained": 1,
+     "lost": 0,
+     "removed_back": [
+      "browser_pdf_save"
+     ],
+     "source": "help"
+    },
+    "vision,pdf": {
+     "gained": 7,
+     "lost": 0,
+     "removed_back": [
+      "browser_pdf_save"
+     ],
+     "source": "joined"
+    }
+   },
+   "removed_back": [
+    "browser_pdf_save"
+   ],
+   "other_gained": [
+    "browser_mouse_click_xy",
+    "browser_mouse_down",
+    "browser_mouse_drag_xy",
+    "browser_mouse_move_xy",
+    "browser_mouse_up",
+    "browser_mouse_wheel"
+   ]
+  }
+ ],
+ "primary": {
+  "kind": "arg",
+  "flag": "--caps",
+  "args": [
+   "--caps",
+   "{value}"
+  ],
+  "all": "vision,pdf",
+  "groups": [
+   "pdf",
+   "vision"
+  ],
+  "per_tool": false,
+  "join": ","
+ },
+ "starts": 213,
+ "starts_new": 212,
+ "settings_tested": 30,
+ "responsive": [
+  "arg:--caps",
+  "arg:--allow-unrestricted-file-access",
+  "arg:--allowed-hosts",
+  "arg:--allowed-origins",
+  "arg:--profile-dir-name",
+  "arg:--shared-browser-context",
+  "arg:--snapshot-mode",
+  "arg:--block-service-workers",
+  "arg:--blocked-origins",
+  "arg:--browser",
+  "arg:--cdp-endpoint"
+ ],
+ "candidates_log": [
+  {
+   "setting": "env:PLAYWRIGHT_MCP_ALLOWED_ORIGINS",
+   "sources": [
+    "history 0.0.30->0.0.31",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_generate_playwright_test",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_pdf_save",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--caps",
+   "sources": [
+    "help",
+    "history 0.0.9->0.0.10"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "vision",
+     "source": "help",
+     "status": "ok",
+     "gained": 6,
+     "lost": 0
+    },
+    {
+     "value": "pdf",
+     "source": "help",
+     "status": "ok",
+     "gained": 1,
+     "lost": 0
+    },
+    {
+     "value": "devtools.",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "chrome",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firefox",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "webkit",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "msedge",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "chrome-beta",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "chrome-canary",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "chrome-dev",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "msedge-beta",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "msedge-canary",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "msedge-dev",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "tabs",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "history",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "wait",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "files",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "install.",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_choose_file",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_go_back",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_BLOCKED_ORIGINS",
+   "sources": [
+    "history 0.0.30->0.0.31",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "chrome",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firefox",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "webkit",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "msedge.",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "vision",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "pdf",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "devtools.",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_generate_playwright_test",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_pdf_save",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_BLOCK_SERVICE_WORKERS",
+   "sources": [
+    "history 0.0.30->0.0.31",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "chrome",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firefox",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "webkit",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "msedge.",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "vision",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "pdf",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "devtools.",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_generate_playwright_test",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_pdf_save",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_BROWSER",
+   "sources": [
+    "history 0.0.30->0.0.31",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "chrome",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firefox",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "webkit",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "msedge.",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "vision",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "pdf",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "devtools.",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_generate_playwright_test",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_pdf_save",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_CAPS",
+   "sources": [
+    "history 0.0.30->0.0.31",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "chrome",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firefox",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "webkit",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "msedge.",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "vision",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "pdf",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "devtools.",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_generate_playwright_test",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_pdf_save",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_CDP_ENDPOINT",
+   "sources": [
+    "history 0.0.30->0.0.31",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "chrome",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firefox",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "webkit",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "msedge.",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "vision",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "pdf",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "devtools.",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_generate_playwright_test",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_pdf_save",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_CONFIG",
+   "sources": [
+    "history 0.0.30->0.0.31",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_generate_playwright_test",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_pdf_save",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_DEVICE",
+   "sources": [
+    "history 0.0.30->0.0.31",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_generate_playwright_test",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_pdf_save",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_EXECUTABLE_PATH",
+   "sources": [
+    "history 0.0.30->0.0.31",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_generate_playwright_test",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_pdf_save",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_FILE_PATHS",
+   "sources": [
+    "history 0.0.81->0.0.82",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_webmcp_call",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_webmcp_list",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_HEADLESS",
+   "sources": [
+    "history 0.0.30->0.0.31",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_generate_playwright_test",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_pdf_save",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_HOST",
+   "sources": [
+    "history 0.0.30->0.0.31",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_generate_playwright_test",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_pdf_save",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_IGNORE_HTTPS_ERRORS",
+   "sources": [
+    "history 0.0.30->0.0.31",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_generate_playwright_test",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_pdf_save",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_IMAGE_RESPONSES",
+   "sources": [
+    "history 0.0.30->0.0.31",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_generate_playwright_test",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_pdf_save",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_ISOLATED",
+   "sources": [
+    "history 0.0.30->0.0.31",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_generate_playwright_test",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_pdf_save",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_OUTPUT_DIR",
+   "sources": [
+    "history 0.0.30->0.0.31",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_generate_playwright_test",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_pdf_save",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_PORT",
+   "sources": [
+    "history 0.0.30->0.0.31",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_generate_playwright_test",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_pdf_save",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_SANDBOX",
+   "sources": [
+    "history 0.0.30->0.0.31",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "x",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "y",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "width",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "heigh",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_generate_playwright_test",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_pdf_save",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:PLAYWRIGHT_MCP_STORAGE_STATE",
+   "sources": [
+    "history 0.0.30->0.0.31",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "x",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "y",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "width",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "height",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_generate_playwright_test",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_pdf_save",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--allow-unrestricted-file-access",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "access",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "to",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "file",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "system",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "is",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_webmcp_call",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_webmcp_list",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    }
+   ]
+  },
+  {
+   "setting": "arg:--allowed-hosts",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "s",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "to",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "the",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "host",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "server",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "is",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "bound",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_webmcp_call",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_webmcp_list",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "arg:--allowed-origins",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "is",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "to",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "allow",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_webmcp_call",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_webmcp_list",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "arg:--profile-dir-name",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "s",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "to",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "the",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "last",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "used",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "profile",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "that",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_webmcp_call",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_webmcp_list",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "arg:--shared-browser-context",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_webmcp_call",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_webmcp_list",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    }
+   ]
+  },
+  {
+   "setting": "arg:--snapshot-mode",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "is",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_webmcp_call",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_webmcp_list",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "arg:--block-service-workers",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "chrome",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "firefox",
+     "source": "help",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_webmcp_call",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_webmcp_list",
+     "source": "removed-name",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    }
+   ]
+  },
+  {
+   "setting": "arg:--blocked-origins",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_webmcp_call",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_webmcp_list",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "arg:--browser",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "chrome",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "firefox",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "vi",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_webmcp_call",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_webmcp_list",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "arg:--cdp-endpoint",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "s",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "to",
+     "source": "help",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_choose_file,browser_generate_playwright_test,browser_go_back,browser_go_forward,browser_install,browser_navigate_forward,browser_pdf_save,browser_run_code,browser_save_as_pdf,browser_tab_close,browser_tab_list,browser_tab_new,browser_tab_select,browser_wait,browser_webmcp_call,browser_webmcp_list",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_webmcp_call",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_webmcp_list",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  }
+ ],
+ "removed_back": [
+  "browser_pdf_save"
+ ],
+ "seconds": 445
+}

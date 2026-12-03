@@ -1,0 +1,130 @@
+{
+ "docker:ghcr.io/github/github-mcp-server": [
+  {
+   "setting": "arg:--insiders",
+   "spec": {
+    "kind": "arg",
+    "flag": "--insiders",
+    "args": [
+     "--insiders",
+     "{value}"
+    ],
+    "all": "all",
+    "groups": [],
+    "per_tool": false,
+    "join": ","
+   },
+   "removed_back": [],
+   "other_gained": [
+    "get_file_blame",
+    "issue_dependency_read",
+    "issue_dependency_write"
+   ],
+   "found_by": [
+    "help",
+    "newest"
+   ]
+  }
+ ],
+ "git:https://github.com/oraios/serena": [],
+ "npm:@angular/cli": [],
+ "npm:exa-mcp-server": [
+  {
+   "setting": "env:TOOLS",
+   "spec": {
+    "kind": "env",
+    "key": "TOOLS",
+    "all": "company_research,company_research_exa,competitor_finder_exa,crawling_exa,deep_researcher_check,deep_researcher_start,get_code_context_exa,github_search_exa,linkedin_search_exa,research_paper_search,research_paper_search_exa,search,web_fetch_exa,web_search,web_search_exa,wikipedia_search_exa",
+    "groups": [],
+    "per_tool": true,
+    "join": ","
+   },
+   "removed_back": [
+    "company_research_exa",
+    "crawling_exa",
+    "deep_researcher_check",
+    "deep_researcher_start",
+    "get_code_context_exa",
+    "linkedin_search_exa"
+   ],
+   "other_gained": [],
+   "found_by": [
+    "newest"
+   ]
+  }
+ ],
+ "npm:firebase-tools": [
+  {
+   "setting": "arg:--tools",
+   "spec": {
+    "kind": "arg",
+    "flag": "--tools",
+    "args": [
+     "--tools",
+     "{value}"
+    ],
+    "all": "apphosting_fetch_logs,apphosting_list_backends,auth_disable_user,auth_get_user,auth_get_users,auth_list_users,auth_set_claim,auth_set_sms_region_policy,auth_update_user,crashlytics_add_note,crashlytics_batch_get_events,crashlytics_create_note,crashlytics_delete_note,crashlytics_get_issue,crashlytics_get_issue_details,crashlytics_get_sample_crash_for_issue,crashlytics_get_top_android_devices,crashlytics_get_top_apple_devices,crashlytics_get_top_issues,crashlytics_get_top_operating_systems,crashlytics_get_top_variants,crashlytics_get_top_versions,crashlytics_list_events,crashlytics_list_notes,crashlytics_list_top_devices,crashlytics_list_top_issues,crashlytics_list_top_operating_systems,crashlytics_list_top_versions,crashlytics_update_issue,database_get_data,database_get_rules,database_set_data,database_validate_rules,dataconnect_build,dataconnect_execute,dataconnect_execute_graphql,dataconnect_execute_graphql_read,dataconnect_execute_in_emulator,dataconnect_execute_mutation,dataconnect_execute_query,dataconnect_generate_operation,dataconnect_generate_query,dataconnect_generate_query_from_schema,dataconnect_generate_schema,dataconnect_get_connectors,dataconnect_get_schema,dataconnect_info,dataconnect_list_locations,dataconnect_list_services,developerknowledge_answer_query,developerknowledge_get_documents,developerknowledge_search_documents,firebase_consult_assistant,firebase_create_android_sha,firebase_create_app,firebase_create_project,firebase_deploy,firebase_deploy_status,firebase_get_admin_sdk_config,firebase_get_environment,firebase_get_project,firebase_get_sdk_config,firebase_get_security_rules,firebase_init,firebase_list_apps,firebase_list_projects,firebase_login,firebase_logout,firebase_read_resources,firebase_update_environment,firebase_validate_security_rules,firestore_add_document,firestore_create_backup_schedule,firestore_create_database,firestore_create_index,firestore_delete_backup,firestore_delete_backup_schedule,firestore_delete_database,firestore_delete_document,firestore_delete_index,firestore_get_backup,firestore_get_backup_schedule,firestore_get_database,firestore_get_document,firestore_get_documents,firestore_get_index,firestore_get_rules,firestore_list_backup_schedules,firestore_list_backups,firestore_list_collections,firestore_list_databases,firestore_list_documents,firestore_list_indexes,firestore_query_collection,firestore_update_backup_schedule,firestore_update_database,firestore_update_document,firestore_validate_rules,functions_get_logs,functions_list_functions,messaging_send_message,realtimedatabase_get_data,realtimedatabase_set_data,remoteconfig_get_template,remoteconfig_publish_template,remoteconfig_rollback_template,remoteconfig_update_template,storage_get_object_download_url,storage_get_rules,storage_validate_rules",
+    "groups": [],
+    "per_tool": true,
+    "join": ","
+   },
+   "removed_back": [
+    "crashlytics_batch_get_events",
+    "crashlytics_create_note",
+    "crashlytics_delete_note",
+    "crashlytics_get_issue",
+    "crashlytics_list_events",
+    "crashlytics_list_notes",
+    "crashlytics_update_issue"
+   ],
+   "other_gained": [],
+   "found_by": [
+    "help",
+    "history 15.0.0->15.1.0",
+    "newest"
+   ]
+  }
+ ],
+ "npm:@playwright/mcp": [],
+ "npm:task-master-ai": [],
+ "npm:xcodebuildmcp": [
+  {
+   "setting": "env:XCODEBUILDMCP_DEBUG",
+   "spec": {
+    "kind": "env",
+    "key": "XCODEBUILDMCP_DEBUG",
+    "all": "true",
+    "groups": [],
+    "per_tool": false,
+    "join": ","
+   },
+   "removed_back": [
+    "doctor"
+   ],
+   "other_gained": [],
+   "found_by": [
+    "history 1.15.1->2.0.0",
+    "newest"
+   ]
+  },
+  {
+   "setting": "env:XCODEBUILDMCP_EXPERIMENTAL_WORKFLOW_DISCOVERY",
+   "spec": {
+    "kind": "env",
+    "key": "XCODEBUILDMCP_EXPERIMENTAL_WORKFLOW_DISCOVERY",
+    "all": "true",
+    "groups": [],
+    "per_tool": false,
+    "join": ","
+   },
+   "removed_back": [],
+   "other_gained": [
+    "manage-workflows"
+   ],
+   "found_by": [
+    "history 1.15.1->2.0.0",
+    "newest"
+   ]
+  }
+ ]
+}

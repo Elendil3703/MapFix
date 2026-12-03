@@ -1,0 +1,294 @@
+{"pair": 4, "tool": "browser_navigate_forward", "code": "deleted", "targets": [], "note": "No forward navigation tool remains; only navigate_back."}
+{"pair": 4, "tool": "browser_tab_close", "code": "merge", "targets": ["browser_tabs"], "note": "Close is now an action of browser_tabs."}
+{"pair": 4, "tool": "browser_tab_list", "code": "merge", "targets": ["browser_tabs"], "note": "List is now an action of browser_tabs."}
+{"pair": 4, "tool": "browser_tab_new", "code": "merge", "targets": ["browser_tabs"], "note": "Create is now an action of browser_tabs."}
+{"pair": 4, "tool": "browser_tab_select", "code": "merge", "targets": ["browser_tabs"], "note": "Select is now an action of browser_tabs."}
+{"pair": 4, "summary": "Four tab tools merged into one action-based browser_tabs; forward navigation dropped; form fill added."}
+{"pair": 14, "tool": "get_logs", "code": "rename_params", "targets": ["query_logs"], "note": "Per-service log fetch replaced by SQL log query; service param became sql."}
+{"pair": 14, "summary": "Service-based get_logs replaced by SQL-based query_logs over unified logs."}
+{"pair": 20, "tool": "find_file", "code": "deleted", "targets": [], "note": "No file-finding tool remains; only symbol and memory tools."}
+{"pair": 20, "tool": "list_dir", "code": "deleted", "targets": [], "note": "No directory listing tool in new version."}
+{"pair": 20, "tool": "search_for_pattern", "code": "deleted", "targets": [], "note": "No text pattern search; find_symbol is symbolic only."}
+{"pair": 20, "summary": "Serena dropped file/search tools with no additions, likely hidden by default config; coded deleted."}
+{"pair": 21, "tool": "check_onboarding_performed", "code": "deleted", "targets": [], "note": "No onboarding-status check remains; onboarding tool only starts onboarding."}
+{"pair": 21, "summary": "Serena removed the onboarding-check tool without replacement."}
+{"pair": 22, "tool": "delete_memory", "code": "merge", "targets": ["serena_repl"], "note": "REPL claims all Serena functionality; memory ops presumably a facade."}
+{"pair": 22, "tool": "edit_memory", "code": "merge", "targets": ["serena_repl"], "note": "REPL claims all Serena functionality; memory ops presumably a facade."}
+{"pair": 22, "tool": "find_declaration", "code": "merge", "targets": ["serena_repl"], "note": "serena_repl exposes symbol search/editing/inspection via Python code facades."}
+{"pair": 22, "tool": "find_implementations", "code": "merge", "targets": ["serena_repl"], "note": "serena_repl exposes symbol search/editing/inspection via Python code facades."}
+{"pair": 22, "tool": "find_referencing_symbols", "code": "merge", "targets": ["serena_repl"], "note": "serena_repl exposes symbol search/editing/inspection via Python code facades."}
+{"pair": 22, "tool": "find_symbol", "code": "merge", "targets": ["serena_repl"], "note": "serena_repl exposes symbol search/editing/inspection via Python code facades."}
+{"pair": 22, "tool": "get_diagnostics_for_file", "code": "merge", "targets": ["serena_repl"], "note": "serena_repl exposes symbol search/editing/inspection via Python code facades."}
+{"pair": 22, "tool": "get_symbols_overview", "code": "merge", "targets": ["serena_repl"], "note": "serena_repl exposes symbol search/editing/inspection via Python code facades."}
+{"pair": 22, "tool": "insert_after_symbol", "code": "merge", "targets": ["serena_repl"], "note": "serena_repl exposes symbol search/editing/inspection via Python code facades."}
+{"pair": 22, "tool": "insert_before_symbol", "code": "merge", "targets": ["serena_repl"], "note": "serena_repl exposes symbol search/editing/inspection via Python code facades."}
+{"pair": 22, "tool": "list_memories", "code": "merge", "targets": ["serena_repl"], "note": "REPL claims all Serena functionality; memory ops presumably a facade."}
+{"pair": 22, "tool": "onboarding", "code": "unclear", "targets": [], "note": "Unclear whether onboarding instructions are reachable through the REPL."}
+{"pair": 22, "tool": "read_memory", "code": "merge", "targets": ["serena_repl"], "note": "REPL claims all Serena functionality; memory ops presumably a facade."}
+{"pair": 22, "tool": "rename_memory", "code": "merge", "targets": ["serena_repl"], "note": "REPL claims all Serena functionality; memory ops presumably a facade."}
+{"pair": 22, "tool": "rename_symbol", "code": "merge", "targets": ["serena_repl"], "note": "serena_repl exposes symbol search/editing/inspection via Python code facades."}
+{"pair": 22, "tool": "replace_content", "code": "merge", "targets": ["serena_repl"], "note": "serena_repl exposes symbol search/editing/inspection via Python code facades."}
+{"pair": 22, "tool": "replace_in_files", "code": "merge", "targets": ["serena_repl"], "note": "serena_repl exposes symbol search/editing/inspection via Python code facades."}
+{"pair": 22, "tool": "replace_symbol_body", "code": "merge", "targets": ["serena_repl"], "note": "serena_repl exposes symbol search/editing/inspection via Python code facades."}
+{"pair": 22, "tool": "safe_delete_symbol", "code": "merge", "targets": ["serena_repl"], "note": "serena_repl exposes symbol search/editing/inspection via Python code facades."}
+{"pair": 22, "tool": "write_memory", "code": "merge", "targets": ["serena_repl"], "note": "REPL claims all Serena functionality; memory ops presumably a facade."}
+{"pair": 22, "summary": "Serena 2.0 collapsed nearly all tools into a single Python REPL tool serena_repl."}
+{"pair": 24, "tool": "add_pull_request_review_comment_to_pending_review", "code": "rename", "targets": ["add_comment_to_pending_review"], "note": "Same function, identical parameters, shorter name."}
+{"pair": 24, "summary": "One pending-review comment tool renamed to a shorter name with identical parameters."}
+{"pair": 25, "tool": "get_pull_request_comments", "code": "rename", "targets": ["get_pull_request_review_comments"], "note": "Same PR comment fetch, identical params, clarified name."}
+{"pair": 25, "summary": "PR comment tool renamed to review-comments name; star repository tools added."}
+{"pair": 32, "tool": "find_examples", "code": "deleted", "targets": [], "note": "Curated code-example RAG gone; search_documentation searches docs, not examples."}
+{"pair": 32, "summary": "Angular CLI MCP dropped the code-examples search tool with no replacement."}
+{"pair": 36, "tool": "browser_install", "code": "deleted", "targets": [], "note": "No browser installation tool among added or unchanged tools."}
+{"pair": 36, "tool": "browser_open", "code": "absorbed", "targets": ["browser_navigate"], "note": "Opening a URL covered by existing browser_navigate; headed option lost."}
+{"pair": 36, "summary": "Playwright added many storage/cookie/mouse/route tools; dropped install and open-URL tools."}
+{"pair": 37, "tool": "browser_run_code", "code": "rename", "targets": ["browser_run_code_unsafe"], "note": "Same code-run tool, identical params, renamed with unsafe suffix."}
+{"pair": 37, "summary": "Playwright renamed run_code to run_code_unsafe and added highlight, drop, annotate, single-request tools."}
+{"pair": 42, "tool": "azmcp-servicebus-queue-peek", "code": "deleted", "targets": [], "note": "No peek tool remains; queue-details returns properties, not messages."}
+{"pair": 42, "tool": "azmcp-servicebus-topic-subscription-peek", "code": "deleted", "targets": [], "note": "No peek tool remains; subscription-details returns metadata only."}
+{"pair": 42, "summary": "Azure MCP removed both Service Bus message-peek tools with nothing added."}
+{"pair": 45, "tool": "azmcp_bestpractices_get", "code": "rename", "targets": ["azmcp_bestpractices_general_get"], "note": "Identical description and params; Functions tools are new extra guides."}
+{"pair": 45, "summary": "Best-practices tool renamed to general_get alongside new Azure Functions guides; load testing, SQL, marketplace tools added."}
+{"pair": 53, "tool": "firecrawl_deep_research", "code": "deleted", "targets": [], "note": "No deep research tool; search/extract remain but not multi-step LLM research."}
+{"pair": 53, "tool": "firecrawl_generate_llmstxt", "code": "deleted", "targets": [], "note": "No llms.txt generation tool in new version."}
+{"pair": 53, "summary": "Firecrawl 2.0 dropped deep research and llms.txt generation with nothing added."}
+{"pair": 56, "tool": "git_file_history", "code": "deleted", "targets": [], "note": "git_log has no file filter; per-file history gone."}
+{"pair": 56, "tool": "git_get_diff", "code": "deleted", "targets": [], "note": "Only staged/unstaged diffs added; no ref-to-ref diff."}
+{"pair": 56, "tool": "git_get_repo_structure", "code": "deleted", "targets": [], "note": "No repository structure tool in new version."}
+{"pair": 56, "tool": "git_list_branches", "code": "deleted", "targets": [], "note": "No branch listing; added tools are status/diff/add/reset."}
+{"pair": 56, "tool": "git_list_files", "code": "deleted", "targets": [], "note": "No file listing tool in new version."}
+{"pair": 56, "tool": "git_list_repos", "code": "deleted", "targets": [], "note": "No repository enumeration tool in new version."}
+{"pair": 56, "tool": "git_list_tags", "code": "deleted", "targets": [], "note": "No tag listing tool in new version."}
+{"pair": 56, "tool": "git_read_file", "code": "deleted", "targets": [], "note": "No file-at-ref reading tool in new version."}
+{"pair": 56, "tool": "git_search_code", "code": "deleted", "targets": [], "note": "No code search tool in new version."}
+{"pair": 56, "summary": "mcp-server-git replaced read-only exploration tools with working-tree tools (add, status, diffs, reset)."}
+{"pair": 58, "tool": "browser_click", "code": "merge", "targets": ["browser"], "note": "click <target> command in browser."}
+{"pair": 58, "tool": "browser_get_console_logs", "code": "unclear", "targets": [], "note": "Truncated browser command list does not show a console-log command."}
+{"pair": 58, "tool": "browser_go_back", "code": "merge", "targets": ["browser"], "note": "back command in browser."}
+{"pair": 58, "tool": "browser_go_forward", "code": "merge", "targets": ["browser"], "note": "forward command in browser."}
+{"pair": 58, "tool": "browser_hover", "code": "unclear", "targets": [], "note": "Truncated browser command list does not show hover."}
+{"pair": 58, "tool": "browser_navigate", "code": "merge", "targets": ["browser"], "note": "goto <url> command in browser."}
+{"pair": 58, "tool": "browser_press_key", "code": "merge", "targets": ["browser"], "note": "press <key> command in browser."}
+{"pair": 58, "tool": "browser_screenshot", "code": "unclear", "targets": [], "note": "Truncated browser command list does not show screenshot."}
+{"pair": 58, "tool": "browser_select_option", "code": "merge", "targets": ["browser"], "note": "select <target> value command in browser."}
+{"pair": 58, "tool": "browser_snapshot", "code": "unclear", "targets": [], "note": "Reads exist but snapshot command not visible in truncated description."}
+{"pair": 58, "tool": "browser_type", "code": "merge", "targets": ["browser"], "note": "fill/type commands in browser."}
+{"pair": 58, "tool": "browser_wait", "code": "merge", "targets": ["browser"], "note": "wait <ms> command in browser."}
+{"pair": 58, "summary": "Browser MCP 2.0 collapsed all tools into one command-script browser tool."}
+{"pair": 61, "tool": "21st_magic_mock_tool", "code": "deleted", "targets": [], "note": "Mockup snippet tool gone; component_builder is a different, builder workflow."}
+{"pair": 61, "summary": "21st Magic removed the UI mock tool, keeping component builder and logo search."}
+{"pair": 62, "tool": "dataconnect_execute_graphql", "code": "merge", "targets": ["dataconnect_execute"], "note": "Arbitrary GraphQL execution now via single dataconnect_execute."}
+{"pair": 62, "tool": "dataconnect_execute_graphql_read", "code": "merge", "targets": ["dataconnect_execute"], "note": "Read-only GraphQL folded into general dataconnect_execute."}
+{"pair": 62, "tool": "dataconnect_execute_mutation", "code": "merge", "targets": ["dataconnect_execute"], "note": "Mutations run as GraphQL operations via dataconnect_execute; operationName dropped."}
+{"pair": 62, "tool": "dataconnect_execute_query", "code": "merge", "targets": ["dataconnect_execute"], "note": "Queries run as GraphQL operations via dataconnect_execute; connector_id dropped."}
+{"pair": 62, "tool": "dataconnect_get_connectors", "code": "merge", "targets": ["dataconnect_info"], "note": "Connector info presumably part of dataconnect_info resource overview."}
+{"pair": 62, "tool": "dataconnect_get_schema", "code": "merge", "targets": ["dataconnect_info"], "note": "Schema info presumably part of dataconnect_info resource overview."}
+{"pair": 62, "tool": "dataconnect_list_services", "code": "merge", "targets": ["dataconnect_info"], "note": "Service listing covered by dataconnect_info with other info tools."}
+{"pair": 62, "summary": "Firebase consolidated four Data Connect execute tools into one and three info tools into dataconnect_info."}
+{"pair": 65, "tool": "auth_disable_user", "code": "merge", "targets": ["auth_update_user"], "note": "Disable/enable now a field of auth_update_user, shared with set_claim."}
+{"pair": 65, "tool": "auth_get_user", "code": "merge", "targets": ["auth_get_users"], "note": "Single-user lookup folded into list-based auth_get_users with list_users."}
+{"pair": 65, "tool": "auth_list_users", "code": "merge", "targets": ["auth_get_users"], "note": "Listing with limit now via auth_get_users, shared with get_user."}
+{"pair": 65, "tool": "auth_set_claim", "code": "merge", "targets": ["auth_update_user"], "note": "Custom claim now set via auth_update_user claim param."}
+{"pair": 65, "tool": "database_get_data", "code": "rename", "targets": ["realtimedatabase_get_data"], "note": "Same RTDB read, identical params, new prefix."}
+{"pair": 65, "tool": "database_get_rules", "code": "merge", "targets": ["firebase_get_security_rules"], "note": "Rules retrieval unified by type parameter across services."}
+{"pair": 65, "tool": "database_set_data", "code": "rename", "targets": ["realtimedatabase_set_data"], "note": "Same RTDB write, identical params, new prefix."}
+{"pair": 65, "tool": "database_validate_rules", "code": "merge", "targets": ["firebase_validate_security_rules"], "note": "Rules validation unified by type parameter across services."}
+{"pair": 65, "tool": "firebase_consult_assistant", "code": "deleted", "targets": [], "note": "No AI assistant tool in new version."}
+{"pair": 65, "tool": "firebase_get_admin_sdk_config", "code": "deleted", "targets": [], "note": "No admin SDK config tool; sdk_config covers client apps only."}
+{"pair": 65, "tool": "firestore_get_rules", "code": "merge", "targets": ["firebase_get_security_rules"], "note": "Rules retrieval unified by type parameter across services."}
+{"pair": 65, "tool": "firestore_validate_rules", "code": "merge", "targets": ["firebase_validate_security_rules"], "note": "Rules validation unified by type parameter across services."}
+{"pair": 65, "tool": "remoteconfig_publish_template", "code": "merge", "targets": ["remoteconfig_update_template"], "note": "Publish and rollback combined into remoteconfig_update_template."}
+{"pair": 65, "tool": "remoteconfig_rollback_template", "code": "merge", "targets": ["remoteconfig_update_template"], "note": "Rollback via version_number of remoteconfig_update_template."}
+{"pair": 65, "tool": "storage_get_rules", "code": "merge", "targets": ["firebase_get_security_rules"], "note": "Rules retrieval unified by type parameter across services."}
+{"pair": 65, "tool": "storage_validate_rules", "code": "merge", "targets": ["firebase_validate_security_rules"], "note": "Rules validation unified by type parameter across services."}
+{"pair": 65, "summary": "Firebase consolidated per-service rules, auth and remote-config tools into typed tools; RTDB tools renamed; assistant and admin config dropped."}
+{"pair": 68, "tool": "clean", "code": "split", "targets": ["clean_project", "clean_workspace"], "note": "Split into project and workspace variants."}
+{"pair": 68, "tool": "get_app_path_by_id", "code": "split", "targets": ["get_simulator_app_path_by_id_project", "get_simulator_app_path_by_id_workspace"], "note": "Split into project and workspace variants."}
+{"pair": 68, "tool": "get_app_path_by_name", "code": "split", "targets": ["get_simulator_app_path_by_name_project", "get_simulator_app_path_by_name_workspace"], "note": "Split into project and workspace variants."}
+{"pair": 68, "tool": "get_app_path_for_device", "code": "split", "targets": ["get_ios_device_app_path_project", "get_ios_device_app_path_workspace", "get_macos_app_path_project", "get_macos_app_path_workspace"], "note": "Split by platform (iOS device, macOS) and project/workspace."}
+{"pair": 68, "tool": "ios_device_build", "code": "split", "targets": ["ios_device_build_project", "ios_device_build_workspace"], "note": "Split into project and workspace variants."}
+{"pair": 68, "tool": "ios_simulator_build_and_run_by_id", "code": "split", "targets": ["ios_simulator_build_and_run_by_id_project", "ios_simulator_build_and_run_by_id_workspace"], "note": "Split into project and workspace variants."}
+{"pair": 68, "tool": "ios_simulator_build_and_run_by_name", "code": "split", "targets": ["ios_simulator_build_and_run_by_name_project", "ios_simulator_build_and_run_by_name_workspace"], "note": "Split into project and workspace variants."}
+{"pair": 68, "tool": "ios_simulator_build_by_id", "code": "split", "targets": ["ios_simulator_build_by_id_project", "ios_simulator_build_by_id_workspace"], "note": "Split into project and workspace variants."}
+{"pair": 68, "tool": "ios_simulator_build_by_name", "code": "split", "targets": ["ios_simulator_build_by_name_project", "ios_simulator_build_by_name_workspace"], "note": "Split into project and workspace variants."}
+{"pair": 68, "tool": "list_schemes", "code": "split", "targets": ["list_schemes_project", "list_schemes_workspace"], "note": "Split into project and workspace variants."}
+{"pair": 68, "tool": "macos_build", "code": "split", "targets": ["macos_build_project", "macos_build_workspace"], "note": "Split into project and workspace variants."}
+{"pair": 68, "tool": "macos_build_and_run", "code": "split", "targets": ["macos_build_and_run_project", "macos_build_and_run_workspace"], "note": "Split into project and workspace variants."}
+{"pair": 68, "tool": "show_build_settings", "code": "split", "targets": ["show_build_settings_project", "show_build_settings_workspace"], "note": "Split into project and workspace variants."}
+{"pair": 68, "summary": "XcodeBuildMCP split each build tool into separate project and workspace variants."}
+{"pair": 69, "tool": "boot_simulator", "code": "rename", "targets": ["boot_sim"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "clean_project", "code": "rename", "targets": ["clean_proj"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "clean_workspace", "code": "rename", "targets": ["clean_ws"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "discover_projects", "code": "rename", "targets": ["discover_projs"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "get_ios_device_app_path_project", "code": "rename", "targets": ["get_ios_dev_app_path_proj"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "get_ios_device_app_path_workspace", "code": "rename", "targets": ["get_ios_dev_app_path_ws"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "get_macos_app_path_project", "code": "rename", "targets": ["get_mac_app_path_proj"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "get_macos_app_path_workspace", "code": "rename", "targets": ["get_mac_app_path_ws"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "get_macos_bundle_id", "code": "rename", "targets": ["get_mac_bundle_id"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "get_simulator_app_path_by_id_project", "code": "rename", "targets": ["get_sim_app_path_id_proj"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "get_simulator_app_path_by_id_workspace", "code": "rename", "targets": ["get_sim_app_path_id_ws"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "get_simulator_app_path_by_name_project", "code": "rename", "targets": ["get_sim_app_path_name_proj"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "get_simulator_app_path_by_name_workspace", "code": "rename", "targets": ["get_sim_app_path_name_ws"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "install_app_in_simulator", "code": "rename", "targets": ["install_app_sim"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "ios_device_build_project", "code": "rename", "targets": ["build_ios_dev_proj"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "ios_device_build_workspace", "code": "rename", "targets": ["build_ios_dev_ws"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "ios_simulator_build_and_run_by_id_project", "code": "rename", "targets": ["build_run_ios_sim_id_proj"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "ios_simulator_build_and_run_by_id_workspace", "code": "rename", "targets": ["build_run_ios_sim_id_ws"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "ios_simulator_build_and_run_by_name_project", "code": "rename", "targets": ["build_run_ios_sim_name_proj"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "ios_simulator_build_and_run_by_name_workspace", "code": "rename", "targets": ["build_run_ios_sim_name_ws"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "ios_simulator_build_by_id_project", "code": "rename", "targets": ["build_ios_sim_id_proj"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "ios_simulator_build_by_id_workspace", "code": "rename", "targets": ["build_ios_sim_id_ws"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "ios_simulator_build_by_name_project", "code": "rename", "targets": ["build_ios_sim_name_proj"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "ios_simulator_build_by_name_workspace", "code": "rename", "targets": ["build_ios_sim_name_ws"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "launch_app_in_simulator", "code": "rename", "targets": ["launch_app_sim"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "launch_app_with_logs_in_simulator", "code": "rename", "targets": ["launch_app_logs_sim"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "launch_macos_app", "code": "rename", "targets": ["launch_mac_app"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "list_schemes_project", "code": "rename", "targets": ["list_schems_proj"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "list_schemes_workspace", "code": "rename", "targets": ["list_schems_ws"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "list_simulators", "code": "rename", "targets": ["list_sims"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "macos_build_and_run_project", "code": "rename", "targets": ["build_run_mac_proj"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "macos_build_and_run_workspace", "code": "rename", "targets": ["build_run_mac_ws"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "macos_build_project", "code": "rename", "targets": ["build_mac_proj"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "macos_build_workspace", "code": "rename", "targets": ["build_mac_ws"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "open_simulator", "code": "rename", "targets": ["open_sim"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "set_simulator_appearance", "code": "rename", "targets": ["set_sim_appearance"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "show_build_settings_project", "code": "rename", "targets": ["show_build_set_proj"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "show_build_settings_workspace", "code": "rename", "targets": ["show_build_set_ws"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "start_simulator_log_capture", "code": "rename", "targets": ["start_sim_log_cap"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "tool": "stop_and_get_simulator_log", "code": "rename", "targets": ["stop_sim_log_cap"], "note": "Abbreviated name, same function, identical params."}
+{"pair": 69, "summary": "XcodeBuildMCP shortened all 40 tool names (proj/ws/sim abbreviations) with functions unchanged."}
+{"pair": 81, "tool": "pipelines_create_pipeline", "code": "merge", "targets": ["pipelines_write"], "note": "Now an action of pipelines_write."}
+{"pair": 81, "tool": "pipelines_download_artifact", "code": "merge", "targets": ["pipelines_artifact"], "note": "Now an action of pipelines_artifact."}
+{"pair": 81, "tool": "pipelines_get_build_changes", "code": "merge", "targets": ["pipelines_build"], "note": "pipelines_build has includeSourceChange; build changes an action."}
+{"pair": 81, "tool": "pipelines_get_build_definition_revisions", "code": "merge", "targets": ["pipelines_definition"], "note": "Now an action of pipelines_definition."}
+{"pair": 81, "tool": "pipelines_get_build_definitions", "code": "merge", "targets": ["pipelines_definition"], "note": "Now an action of pipelines_definition."}
+{"pair": 81, "tool": "pipelines_get_build_log", "code": "merge", "targets": ["pipelines_build_log"], "note": "Now an action of pipelines_build_log."}
+{"pair": 81, "tool": "pipelines_get_build_log_by_id", "code": "merge", "targets": ["pipelines_build_log"], "note": "Now an action of pipelines_build_log."}
+{"pair": 81, "tool": "pipelines_get_build_status", "code": "merge", "targets": ["pipelines_build"], "note": "Now an action of pipelines_build."}
+{"pair": 81, "tool": "pipelines_get_builds", "code": "merge", "targets": ["pipelines_build"], "note": "Now an action of pipelines_build."}
+{"pair": 81, "tool": "pipelines_get_run", "code": "merge", "targets": ["pipelines_run"], "note": "Now an action of pipelines_run."}
+{"pair": 81, "tool": "pipelines_list_artifacts", "code": "merge", "targets": ["pipelines_artifact"], "note": "Now an action of pipelines_artifact."}
+{"pair": 81, "tool": "pipelines_list_runs", "code": "merge", "targets": ["pipelines_run"], "note": "Now an action of pipelines_run."}
+{"pair": 81, "tool": "pipelines_run_pipeline", "code": "merge", "targets": ["pipelines_write"], "note": "Now an action of pipelines_write."}
+{"pair": 81, "tool": "pipelines_update_build_stage", "code": "merge", "targets": ["pipelines_write"], "note": "Now an action of pipelines_write."}
+{"pair": 81, "tool": "repo_create_pull_request", "code": "merge", "targets": ["repo_pull_request_write"], "note": "Now an action of repo_pull_request_write."}
+{"pair": 81, "tool": "repo_create_pull_request_thread", "code": "merge", "targets": ["repo_pull_request_thread_write"], "note": "Now an action of repo_pull_request_thread_write."}
+{"pair": 81, "tool": "repo_get_branch_by_name", "code": "merge", "targets": ["repo_branch"], "note": "Now an action of repo_branch."}
+{"pair": 81, "tool": "repo_get_file_content", "code": "merge", "targets": ["repo_file"], "note": "Now an action of repo_file."}
+{"pair": 81, "tool": "repo_get_pull_request_by_id", "code": "merge", "targets": ["repo_pull_request"], "note": "Now an action of repo_pull_request."}
+{"pair": 81, "tool": "repo_get_pull_request_changes", "code": "deleted", "targets": [], "note": "No added tool takes iteration diff params; PR diff content appears dropped."}
+{"pair": 81, "tool": "repo_get_repo_by_name_or_id", "code": "merge", "targets": ["repo_repository"], "note": "Now an action of repo_repository."}
+{"pair": 81, "tool": "repo_list_branches_by_repo", "code": "merge", "targets": ["repo_branch"], "note": "Now an action of repo_branch."}
+{"pair": 81, "tool": "repo_list_directory", "code": "merge", "targets": ["repo_file"], "note": "Now an action of repo_file."}
+{"pair": 81, "tool": "repo_list_my_branches_by_repo", "code": "merge", "targets": ["repo_branch"], "note": "Now an action of repo_branch."}
+{"pair": 81, "tool": "repo_list_pull_request_thread_comments", "code": "merge", "targets": ["repo_pull_request_thread"], "note": "Now an action of repo_pull_request_thread."}
+{"pair": 81, "tool": "repo_list_pull_request_threads", "code": "merge", "targets": ["repo_pull_request_thread"], "note": "Now an action of repo_pull_request_thread."}
+{"pair": 81, "tool": "repo_list_pull_requests_by_commits", "code": "merge", "targets": ["repo_pull_request"], "note": "Now an action of repo_pull_request."}
+{"pair": 81, "tool": "repo_list_pull_requests_by_repo_or_project", "code": "merge", "targets": ["repo_pull_request"], "note": "Now an action of repo_pull_request."}
+{"pair": 81, "tool": "repo_list_repos_by_project", "code": "merge", "targets": ["repo_repository"], "note": "Now an action of repo_repository."}
+{"pair": 81, "tool": "repo_reply_to_comment", "code": "merge", "targets": ["repo_pull_request_thread_write"], "note": "Now an action of repo_pull_request_thread_write."}
+{"pair": 81, "tool": "repo_update_pull_request", "code": "merge", "targets": ["repo_pull_request_write"], "note": "Now an action of repo_pull_request_write."}
+{"pair": 81, "tool": "repo_update_pull_request_reviewers", "code": "merge", "targets": ["repo_pull_request_write"], "note": "Now an action of repo_pull_request_write."}
+{"pair": 81, "tool": "repo_update_pull_request_thread", "code": "merge", "targets": ["repo_pull_request_thread_write"], "note": "Now an action of repo_pull_request_thread_write."}
+{"pair": 81, "tool": "repo_vote_pull_request", "code": "merge", "targets": ["repo_pull_request_write"], "note": "Now an action of repo_pull_request_write."}
+{"pair": 81, "tool": "testplan_add_test_cases_to_suite", "code": "merge", "targets": ["testplan_test_suite_write"], "note": "Now an action of testplan_test_suite_write."}
+{"pair": 81, "tool": "testplan_create_test_case", "code": "merge", "targets": ["testplan_test_case_write"], "note": "Now an action of testplan_test_case_write."}
+{"pair": 81, "tool": "testplan_create_test_plan", "code": "rename_params", "targets": ["testplan_test_plan_write"], "note": "Sole removed tool mapping here; params differ (action added)."}
+{"pair": 81, "tool": "testplan_create_test_suite", "code": "merge", "targets": ["testplan_test_suite_write"], "note": "Now an action of testplan_test_suite_write."}
+{"pair": 81, "tool": "testplan_list_test_cases", "code": "merge", "targets": ["testplan"], "note": "Now an action of testplan."}
+{"pair": 81, "tool": "testplan_list_test_plans", "code": "merge", "targets": ["testplan"], "note": "Now an action of testplan."}
+{"pair": 81, "tool": "testplan_list_test_suites", "code": "merge", "targets": ["testplan"], "note": "Now an action of testplan."}
+{"pair": 81, "tool": "testplan_update_test_case_steps", "code": "merge", "targets": ["testplan_test_case_write"], "note": "Now an action of testplan_test_case_write."}
+{"pair": 81, "tool": "wiki_create_or_update_page", "code": "rename", "targets": ["wiki_upsert_page"], "note": "Sole removed tool mapping here; identical params."}
+{"pair": 81, "tool": "wiki_get_page", "code": "merge", "targets": ["wiki"], "note": "Now an action of wiki."}
+{"pair": 81, "tool": "wiki_get_page_content", "code": "merge", "targets": ["wiki"], "note": "Now an action of wiki."}
+{"pair": 81, "tool": "wiki_get_wiki", "code": "merge", "targets": ["wiki"], "note": "Now an action of wiki."}
+{"pair": 81, "tool": "wiki_list_pages", "code": "merge", "targets": ["wiki"], "note": "Now an action of wiki."}
+{"pair": 81, "tool": "wiki_list_wikis", "code": "merge", "targets": ["wiki"], "note": "Now an action of wiki."}
+{"pair": 81, "tool": "wit_add_artifact_link", "code": "merge", "targets": ["wit_work_item_link_write"], "note": "Now an action of wit_work_item_link_write."}
+{"pair": 81, "tool": "wit_add_child_work_items", "code": "merge", "targets": ["wit_work_item_write"], "note": "Now an action of wit_work_item_write."}
+{"pair": 81, "tool": "wit_add_work_item_comment", "code": "merge", "targets": ["wit_work_item_comment_write"], "note": "Now an action of wit_work_item_comment_write."}
+{"pair": 81, "tool": "wit_create_work_item", "code": "merge", "targets": ["wit_work_item_write"], "note": "Now an action of wit_work_item_write."}
+{"pair": 81, "tool": "wit_get_query", "code": "merge", "targets": ["wit_query"], "note": "Now an action of wit_query."}
+{"pair": 81, "tool": "wit_get_query_results_by_id", "code": "merge", "targets": ["wit_query"], "note": "Now an action of wit_query."}
+{"pair": 81, "tool": "wit_get_work_item", "code": "merge", "targets": ["wit_work_item"], "note": "Now an action of wit_work_item."}
+{"pair": 81, "tool": "wit_get_work_item_attachment", "code": "rename", "targets": ["wit_work_item_attachment"], "note": "Sole removed tool mapping here; identical params."}
+{"pair": 81, "tool": "wit_get_work_item_type", "code": "merge", "targets": ["wit_work_item"], "note": "wit_work_item takes workItemType; type lookup presumably an action."}
+{"pair": 81, "tool": "wit_get_work_items_batch_by_ids", "code": "merge", "targets": ["wit_work_item"], "note": "Now an action of wit_work_item."}
+{"pair": 81, "tool": "wit_get_work_items_for_iteration", "code": "merge", "targets": ["wit_work_item"], "note": "Now an action of wit_work_item."}
+{"pair": 81, "tool": "wit_link_work_item_to_pull_request", "code": "merge", "targets": ["wit_work_item_link_write"], "note": "Now an action of wit_work_item_link_write."}
+{"pair": 81, "tool": "wit_list_backlog_work_items", "code": "merge", "targets": ["wit_backlog"], "note": "Now an action of wit_backlog."}
+{"pair": 81, "tool": "wit_list_backlogs", "code": "merge", "targets": ["wit_backlog"], "note": "Now an action of wit_backlog."}
+{"pair": 81, "tool": "wit_list_work_item_comments", "code": "merge", "targets": ["wit_work_item"], "note": "wit_work_item read actions include workItemId/top; comment listing presumably an action."}
+{"pair": 81, "tool": "wit_list_work_item_revisions", "code": "merge", "targets": ["wit_work_item"], "note": "Now an action of wit_work_item."}
+{"pair": 81, "tool": "wit_my_work_items", "code": "merge", "targets": ["wit_work_item"], "note": "Now an action of wit_work_item."}
+{"pair": 81, "tool": "wit_query_by_wiql", "code": "merge", "targets": ["wit_query"], "note": "Now an action of wit_query."}
+{"pair": 81, "tool": "wit_update_work_item", "code": "merge", "targets": ["wit_work_item_write"], "note": "Now an action of wit_work_item_write."}
+{"pair": 81, "tool": "wit_update_work_item_comment", "code": "merge", "targets": ["wit_work_item_comment_write"], "note": "Now an action of wit_work_item_comment_write."}
+{"pair": 81, "tool": "wit_update_work_items_batch", "code": "merge", "targets": ["wit_work_item_write"], "note": "Now an action of wit_work_item_write."}
+{"pair": 81, "tool": "wit_work_item_unlink", "code": "merge", "targets": ["wit_work_item_link_write"], "note": "Now an action of wit_work_item_link_write."}
+{"pair": 81, "tool": "wit_work_items_link", "code": "merge", "targets": ["wit_work_item_link_write"], "note": "Now an action of wit_work_item_link_write."}
+{"pair": 81, "tool": "work_assign_iterations", "code": "merge", "targets": ["work_iteration_write"], "note": "Now an action of work_iteration_write."}
+{"pair": 81, "tool": "work_create_iterations", "code": "merge", "targets": ["work_iteration_write"], "note": "Now an action of work_iteration_write."}
+{"pair": 81, "tool": "work_get_iteration_capacities", "code": "merge", "targets": ["work"], "note": "Now an action of work."}
+{"pair": 81, "tool": "work_get_team_capacity", "code": "merge", "targets": ["work"], "note": "Now an action of work."}
+{"pair": 81, "tool": "work_get_team_settings", "code": "merge", "targets": ["work"], "note": "Now an action of work."}
+{"pair": 81, "tool": "work_list_iterations", "code": "merge", "targets": ["work"], "note": "Now an action of work."}
+{"pair": 81, "tool": "work_list_team_iterations", "code": "merge", "targets": ["work"], "note": "Now an action of work."}
+{"pair": 81, "tool": "work_update_team_capacity", "code": "rename_params", "targets": ["work_capacity_write"], "note": "Sole removed tool mapping here; params differ (action added)."}
+{"pair": 81, "summary": "Azure DevOps MCP consolidated 79 fine-grained tools into ~29 action-parameter tools per domain."}
+{"pair": 82, "tool": "introspect-admin-schema", "code": "rename", "targets": ["introspect_admin_schema"], "note": "Hyphens to underscores; same params and function."}
+{"pair": 82, "tool": "search-dev-docs", "code": "rename", "targets": ["search_dev_docs"], "note": "Hyphens to underscores; same params and function."}
+{"pair": 82, "summary": "Shopify dev MCP switched tool names from kebab-case to snake_case."}
+{"pair": 84, "tool": "fetch_full_docs", "code": "deleted", "targets": [], "note": "No full-page doc fetch; search_docs_chunks returns only chunks."}
+{"pair": 84, "tool": "introspect_graphql_schema", "code": "deleted", "targets": [], "note": "No schema introspection; validate_graphql_codeblocks only validates code."}
+{"pair": 84, "tool": "learn_extension_target_types", "code": "deleted", "targets": [], "note": "No extension type-declaration tool among unchanged tools."}
+{"pair": 84, "summary": "Shopify dev MCP dropped full-doc fetch, schema introspection and extension type tools, nothing added."}
+{"pair": 86, "tool": "blender://object/{object_name}", "code": "rename", "targets": ["get_object_info"], "note": "Resource-style name became tool name; same param and description."}
+{"pair": 86, "tool": "blender://scene", "code": "rename", "targets": ["get_scene_info"], "note": "Resource-style name became tool name; same function, no params."}
+{"pair": 86, "summary": "Blender MCP turned two resource URIs into equivalently named get_*_info tools."}
+{"pair": 90, "tool": "bpy_api_lookup", "code": "deleted", "targets": [], "note": "No structured API lookup; get_guide gives prose guides only."}
+{"pair": 90, "tool": "describe_node_type", "code": "deleted", "targets": [], "note": "No node schema lookup tool in new version."}
+{"pair": 90, "tool": "download_polyhaven_asset", "code": "merge", "targets": ["import_asset"], "note": "Downloads unified in import_asset chosen by source parameter."}
+{"pair": 90, "tool": "download_polypizza_model", "code": "merge", "targets": ["import_asset"], "note": "Downloads unified in import_asset chosen by source parameter."}
+{"pair": 90, "tool": "download_sketchfab_model", "code": "merge", "targets": ["import_asset"], "note": "Downloads unified in import_asset chosen by source parameter."}
+{"pair": 90, "tool": "export_scene", "code": "deleted", "targets": [], "note": "No export tool among added or unchanged tools."}
+{"pair": 90, "tool": "generate_hunyuan3d_model", "code": "merge", "targets": ["generate_3d"], "note": "Generators unified in generate_3d via provider parameter."}
+{"pair": 90, "tool": "generate_hyper3d_model_via_images", "code": "merge", "targets": ["generate_3d"], "note": "Generators unified in generate_3d via provider parameter."}
+{"pair": 90, "tool": "generate_hyper3d_model_via_text", "code": "merge", "targets": ["generate_3d"], "note": "Generators unified in generate_3d via provider parameter."}
+{"pair": 90, "tool": "generate_tripo_model", "code": "merge", "targets": ["generate_3d"], "note": "Generators unified in generate_3d via provider parameter."}
+{"pair": 90, "tool": "get_hunyuan3d_status", "code": "absorbed", "targets": ["get_addon_status"], "note": "get_addon_status reports which libraries and generators are enabled."}
+{"pair": 90, "tool": "get_hyper3d_status", "code": "absorbed", "targets": ["get_addon_status"], "note": "get_addon_status reports which libraries and generators are enabled."}
+{"pair": 90, "tool": "get_object_info", "code": "absorbed", "targets": ["get_scene_info"], "note": "get_scene_info gains query/root params giving per-object details."}
+{"pair": 90, "tool": "get_polyhaven_asset_preview", "code": "merge", "targets": ["search_assets"], "note": "Previews now via search_assets previews parameter."}
+{"pair": 90, "tool": "get_polyhaven_categories", "code": "unclear", "targets": [], "note": "Category listing not visible in truncated search_assets description."}
+{"pair": 90, "tool": "get_polyhaven_status", "code": "absorbed", "targets": ["get_addon_status"], "note": "get_addon_status reports which libraries and generators are enabled."}
+{"pair": 90, "tool": "get_polypizza_status", "code": "absorbed", "targets": ["get_addon_status"], "note": "get_addon_status reports which libraries and generators are enabled."}
+{"pair": 90, "tool": "get_sketchfab_model_preview", "code": "merge", "targets": ["search_assets"], "note": "Previews now via search_assets previews parameter."}
+{"pair": 90, "tool": "get_sketchfab_status", "code": "absorbed", "targets": ["get_addon_status"], "note": "get_addon_status reports which libraries and generators are enabled."}
+{"pair": 90, "tool": "get_tripo_status", "code": "absorbed", "targets": ["get_addon_status"], "note": "get_addon_status reports which libraries and generators are enabled."}
+{"pair": 90, "tool": "get_viewport_screenshot", "code": "rename_params", "targets": ["look"], "note": "Viewport screenshot is look's viewport mode; many params added."}
+{"pair": 90, "tool": "import_generated_asset", "code": "merge", "targets": ["generate_3d"], "note": "generate_3d waits then imports the generated asset itself."}
+{"pair": 90, "tool": "import_generated_asset_hunyuan", "code": "merge", "targets": ["generate_3d"], "note": "generate_3d waits then imports the generated asset itself."}
+{"pair": 90, "tool": "import_generated_asset_tripo", "code": "merge", "targets": ["generate_3d"], "note": "generate_3d waits then imports the generated asset itself."}
+{"pair": 90, "tool": "poll_hunyuan_job_status", "code": "merge", "targets": ["generate_3d"], "note": "Job polling via generate_3d job/wait_seconds parameters."}
+{"pair": 90, "tool": "poll_rodin_job_status", "code": "merge", "targets": ["generate_3d"], "note": "Job polling via generate_3d job/wait_seconds parameters."}
+{"pair": 90, "tool": "poll_tripo_job_status", "code": "merge", "targets": ["generate_3d"], "note": "Job polling via generate_3d job/wait_seconds parameters."}
+{"pair": 90, "tool": "search_polyhaven_assets", "code": "merge", "targets": ["search_assets"], "note": "Searches unified in search_assets chosen by source parameter."}
+{"pair": 90, "tool": "search_polypizza_models", "code": "merge", "targets": ["search_assets"], "note": "Searches unified in search_assets chosen by source parameter."}
+{"pair": 90, "tool": "search_sketchfab_models", "code": "merge", "targets": ["search_assets"], "note": "Searches unified in search_assets chosen by source parameter."}
+{"pair": 90, "tool": "set_texture", "code": "merge", "targets": ["import_asset"], "note": "import_asset apply_to builds texture material on an object."}
+{"pair": 90, "summary": "Blender MCP consolidated per-provider search, download, generation, polling and status tools into a few source/provider-parameter tools."}
+{"pair": 96, "tool": "API-create-a-database", "code": "rename_params", "targets": ["API-create-a-data-source"], "note": "Database became data source; Notion-Version param added."}
+{"pair": 96, "tool": "API-post-database-query", "code": "rename_params", "targets": ["API-query-data-source"], "note": "Query moved to data source; database_id became data_source_id."}
+{"pair": 96, "tool": "API-retrieve-a-database", "code": "rename_params", "targets": ["API-retrieve-a-data-source"], "note": "Retrieve moved to data source; id param renamed, Notion-Version added."}
+{"pair": 96, "tool": "API-update-a-database", "code": "rename_params", "targets": ["API-update-a-data-source"], "note": "Update moved to data source; id param renamed, Notion-Version added."}
+{"pair": 96, "summary": "Notion MCP 2.0 replaced database endpoints with data-source equivalents, adding templates and move-page."}
+{"pair": 104, "tool": "company_research_exa", "code": "deleted", "targets": [], "note": "No company research tool; only generic web and code search remain."}
+{"pair": 104, "tool": "crawling_exa", "code": "absorbed", "targets": ["web_search_exa"], "note": "web_search_exa description says it can scrape content from specific URLs."}
+{"pair": 104, "tool": "deep_researcher_check", "code": "deleted", "targets": [], "note": "No deep research tools remain."}
+{"pair": 104, "tool": "deep_researcher_start", "code": "deleted", "targets": [], "note": "No deep research tools remain."}
+{"pair": 104, "tool": "linkedin_search_exa", "code": "deleted", "targets": [], "note": "No LinkedIn search tool; only generic web search remains."}
+{"pair": 104, "summary": "Exa reduced default tools to web and code search; specialised tools vanished, likely hidden by default (some return later)."}
+{"pair": 105, "tool": "company_research_exa", "code": "absorbed", "targets": ["web_search_exa"], "note": "web_search_exa now has category/type params covering company search."}
+{"pair": 105, "summary": "Exa removed company research again, with web_search_exa gaining category and crawl options."}

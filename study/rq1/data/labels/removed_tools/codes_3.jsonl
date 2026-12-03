@@ -1,0 +1,224 @@
+{"pair": 1, "tool": "browser_choose_file", "code": "rename", "targets": ["browser_file_upload"], "note": "Same function (upload files), same params [paths*]"}
+{"pair": 1, "tool": "browser_go_back", "code": "rename", "targets": ["browser_navigate_back"], "note": "Identical description and empty params"}
+{"pair": 1, "tool": "browser_go_forward", "code": "rename", "targets": ["browser_navigate_forward"], "note": "Identical description and empty params"}
+{"pair": 1, "tool": "browser_save_as_pdf", "code": "rename", "targets": ["browser_pdf_save"], "note": "Identical description and empty params"}
+{"pair": 1, "summary": "Playwright renamed navigation/file/PDF tools to browser_<noun>_<verb> scheme and added tab and drag tools."}
+{"pair": 5, "tool": "browser_install", "code": "deleted", "targets": [], "note": "No added tool; no unchanged tool installs browsers"}
+{"pair": 5, "summary": "Playwright dropped the browser_install tool with no replacement."}
+{"pair": 7, "tool": "browser_webmcp_call", "code": "deleted", "targets": [], "note": "WebMCP support dropped; only unrelated emulate_media added"}
+{"pair": 7, "tool": "browser_webmcp_list", "code": "deleted", "targets": [], "note": "WebMCP support dropped; no listing tool remains"}
+{"pair": 7, "summary": "Playwright removed the experimental WebMCP tools and added a media-emulation tool."}
+{"pair": 9, "tool": "get-library-docs", "code": "rename_params", "targets": ["query-docs"], "note": "Same docs-fetch role; params changed to libraryId*, query*"}
+{"pair": 9, "summary": "Context7 2.0 replaced get-library-docs with query-docs taking a required query instead of topic/mode/page."}
+{"pair": 20, "tool": "find_file", "code": "deleted", "targets": [], "note": "No added tool; no unchanged tool finds files by mask"}
+{"pair": 20, "tool": "list_dir", "code": "deleted", "targets": [], "note": "No added tool; no unchanged tool lists directories"}
+{"pair": 20, "tool": "search_for_pattern", "code": "deleted", "targets": [], "note": "No added tool; find_symbol is symbolic, not arbitrary pattern search"}
+{"pair": 20, "summary": "Serena removed its file-system tools (find_file, list_dir, search_for_pattern), likely disabled by default, with no replacement."}
+{"pair": 22, "tool": "find_declaration", "code": "merge", "targets": ["serena_repl"], "note": "REPL exposes symbol search, editing, refactoring, inspections via code"}
+{"pair": 22, "tool": "find_implementations", "code": "merge", "targets": ["serena_repl"], "note": "REPL exposes symbol search, editing, refactoring, inspections via code"}
+{"pair": 22, "tool": "find_referencing_symbols", "code": "merge", "targets": ["serena_repl"], "note": "REPL exposes symbol search, editing, refactoring, inspections via code"}
+{"pair": 22, "tool": "find_symbol", "code": "merge", "targets": ["serena_repl"], "note": "REPL exposes symbol search, editing, refactoring, inspections via code"}
+{"pair": 22, "tool": "get_diagnostics_for_file", "code": "merge", "targets": ["serena_repl"], "note": "REPL exposes symbol search, editing, refactoring, inspections via code"}
+{"pair": 22, "tool": "get_symbols_overview", "code": "merge", "targets": ["serena_repl"], "note": "REPL exposes symbol search, editing, refactoring, inspections via code"}
+{"pair": 22, "tool": "insert_after_symbol", "code": "merge", "targets": ["serena_repl"], "note": "REPL exposes symbol search, editing, refactoring, inspections via code"}
+{"pair": 22, "tool": "insert_before_symbol", "code": "merge", "targets": ["serena_repl"], "note": "REPL exposes symbol search, editing, refactoring, inspections via code"}
+{"pair": 22, "tool": "rename_symbol", "code": "merge", "targets": ["serena_repl"], "note": "REPL exposes symbol search, editing, refactoring, inspections via code"}
+{"pair": 22, "tool": "replace_content", "code": "merge", "targets": ["serena_repl"], "note": "REPL exposes symbol search, editing, refactoring, inspections via code"}
+{"pair": 22, "tool": "replace_in_files", "code": "merge", "targets": ["serena_repl"], "note": "REPL exposes symbol search, editing, refactoring, inspections via code"}
+{"pair": 22, "tool": "replace_symbol_body", "code": "merge", "targets": ["serena_repl"], "note": "REPL exposes symbol search, editing, refactoring, inspections via code"}
+{"pair": 22, "tool": "safe_delete_symbol", "code": "merge", "targets": ["serena_repl"], "note": "REPL exposes symbol search, editing, refactoring, inspections via code"}
+{"pair": 22, "tool": "delete_memory", "code": "merge", "targets": ["serena_repl"], "note": "REPL claims all Serena functionality; memory facade not named explicitly"}
+{"pair": 22, "tool": "edit_memory", "code": "merge", "targets": ["serena_repl"], "note": "REPL claims all Serena functionality; memory facade not named explicitly"}
+{"pair": 22, "tool": "list_memories", "code": "merge", "targets": ["serena_repl"], "note": "REPL claims all Serena functionality; memory facade not named explicitly"}
+{"pair": 22, "tool": "read_memory", "code": "merge", "targets": ["serena_repl"], "note": "REPL claims all Serena functionality; memory facade not named explicitly"}
+{"pair": 22, "tool": "rename_memory", "code": "merge", "targets": ["serena_repl"], "note": "REPL claims all Serena functionality; memory facade not named explicitly"}
+{"pair": 22, "tool": "write_memory", "code": "merge", "targets": ["serena_repl"], "note": "REPL claims all Serena functionality; memory facade not named explicitly"}
+{"pair": 22, "tool": "onboarding", "code": "merge", "targets": ["serena_repl"], "note": "REPL claims all Serena functionality; onboarding not named explicitly"}
+{"pair": 22, "summary": "Serena 2.0 collapsed 20 tools into a single serena_repl tool that runs Python against Serena facades."}
+{"pair": 23, "tool": "add_pull_request_review_comment", "code": "rename_params", "targets": ["add_pull_request_review_comment_to_pending_review"], "note": "Comment now added to pending review; camelCase params, in_reply_to/commit_id dropped"}
+{"pair": 23, "tool": "create_pull_request_review", "code": "split", "targets": ["create_and_submit_pull_request_review", "create_pending_pull_request_review", "submit_pending_pull_request_review"], "note": "One-shot review with comments split into pending-review workflow tools"}
+{"pair": 23, "summary": "GitHub MCP replaced one-shot PR review tools with a pending-review workflow and added notification tools."}
+{"pair": 24, "tool": "add_pull_request_review_comment_to_pending_review", "code": "rename", "targets": ["add_comment_to_pending_review"], "note": "Same description and identical params"}
+{"pair": 24, "summary": "GitHub MCP shortened the pending-review comment tool name; nothing else removed."}
+{"pair": 25, "tool": "get_pull_request_comments", "code": "rename", "targets": ["get_pull_request_review_comments"], "note": "Same PR comment fetch, clarified as review comments; identical params"}
+{"pair": 25, "summary": "GitHub MCP renamed the PR comments tool to make explicit it returns review comments, and added starring tools."}
+{"pair": 27, "tool": "add_project_item", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "cancel_workflow_run", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "create_gist", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "delete_project_item", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "delete_workflow_run_logs", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "dismiss_notification", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "download_workflow_run_artifact", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "get_code_scanning_alert", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "get_dependabot_alert", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "get_discussion", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "get_discussion_comments", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "get_global_security_advisory", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "get_job_logs", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "get_notification_details", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "get_project", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "get_project_field", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "get_project_item", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "get_pull_request", "code": "merge", "targets": ["pull_request_read"], "note": "PR read operation now chosen via pull_request_read method parameter"}
+{"pair": 27, "tool": "get_pull_request_diff", "code": "merge", "targets": ["pull_request_read"], "note": "PR read operation now chosen via pull_request_read method parameter"}
+{"pair": 27, "tool": "get_pull_request_files", "code": "merge", "targets": ["pull_request_read"], "note": "PR read operation now chosen via pull_request_read method parameter"}
+{"pair": 27, "tool": "get_pull_request_review_comments", "code": "merge", "targets": ["pull_request_read"], "note": "PR read operation now chosen via pull_request_read method parameter"}
+{"pair": 27, "tool": "get_pull_request_reviews", "code": "merge", "targets": ["pull_request_read"], "note": "PR read operation now chosen via pull_request_read method parameter"}
+{"pair": 27, "tool": "get_pull_request_status", "code": "merge", "targets": ["pull_request_read"], "note": "PR read operation now chosen via pull_request_read method parameter"}
+{"pair": 27, "tool": "get_secret_scanning_alert", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "get_workflow_run", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "get_workflow_run_logs", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "get_workflow_run_usage", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "list_code_scanning_alerts", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "list_dependabot_alerts", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "list_discussion_categories", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "list_discussions", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "list_gists", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "list_global_security_advisories", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "list_notifications", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "list_org_repository_security_advisories", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "list_project_fields", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "list_project_items", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "list_projects", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "list_repository_security_advisories", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "list_secret_scanning_alerts", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "list_starred_repositories", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "list_workflow_jobs", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "list_workflow_run_artifacts", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "list_workflow_runs", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "list_workflows", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "manage_notification_subscription", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "manage_repository_notification_subscription", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "mark_all_notifications_read", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "rerun_failed_jobs", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "rerun_workflow_run", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "run_workflow", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "search_orgs", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "star_repository", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "unstar_repository", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "tool": "update_gist", "code": "deleted", "targets": [], "note": "No added or unchanged tool covers it; toolset likely off by default"}
+{"pair": 27, "summary": "GitHub MCP v0.18 merged six PR read tools into pull_request_read and dropped 49 tools (actions, security, projects, notifications, gists, discussions), likely by shrinking default toolsets."}
+{"pair": 31, "tool": "onpush-zoneless-migration", "code": "rename", "targets": ["onpush_zoneless_migration"], "note": "Hyphens to underscores; identical description and params"}
+{"pair": 31, "summary": "Angular CLI MCP changed one tool name from kebab-case to snake_case."}
+{"pair": 38, "tool": "nx_current_running_task_output", "code": "deleted", "targets": [], "note": "No added tool; no unchanged tool returns running task output"}
+{"pair": 38, "tool": "nx_current_running_tasks_details", "code": "deleted", "targets": [], "note": "No added tool; no unchanged tool lists running tasks"}
+{"pair": 38, "summary": "nx-mcp removed its two running-task inspection tools with no replacement."}
+{"pair": 41, "tool": "navigate", "code": "rename_params", "targets": ["puppeteer_navigate"], "note": "Prefixed name; url became required"}
+{"pair": 41, "summary": "Puppeteer server prefixed navigate as puppeteer_navigate and added click, fill, evaluate, screenshot tools."}
+{"pair": 45, "tool": "azmcp_bestpractices_get", "code": "rename", "targets": ["azmcp_bestpractices_general_get"], "note": "Identical description and empty params; Functions-specific tools are new"}
+{"pair": 45, "summary": "Azure MCP renamed the SDK best-practices tool to bestpractices_general_get and added Functions, load testing, SQL and other tools."}
+{"pair": 47, "tool": "bestpractices", "code": "rename", "targets": ["get_bestpractices"], "note": "Identical description and identical params"}
+{"pair": 47, "summary": "Azure MCP renamed the bestpractices router tool to get_bestpractices."}
+{"pair": 51, "tool": "extension_azqr", "code": "deleted", "targets": [], "note": "No added or unchanged tool runs Azure Quick Review reports"}
+{"pair": 51, "summary": "Azure MCP 3.0 dropped the azqr extension tool and added nine new service router tools."}
+{"pair": 54, "tool": "firecrawl_browser_create", "code": "absorbed", "targets": ["firecrawl_scrape", "firecrawl_interact"], "note": "Deprecated; scrape returns scrapeId session used by interact"}
+{"pair": 54, "tool": "firecrawl_browser_delete", "code": "absorbed", "targets": ["firecrawl_interact_stop"], "note": "Ending a session now done by interact_stop on scrapeId"}
+{"pair": 54, "tool": "firecrawl_browser_execute", "code": "absorbed", "targets": ["firecrawl_interact"], "note": "interact runs code/language in live browser session of scraped page"}
+{"pair": 54, "tool": "firecrawl_browser_list", "code": "deleted", "targets": [], "note": "No tool lists browser or interact sessions"}
+{"pair": 54, "summary": "Firecrawl removed the deprecated browser-session tools in favour of the existing scrape + interact flow."}
+{"pair": 66, "tool": "crashlytics_batch_get_events", "code": "deleted", "targets": [], "note": "No added tool; no unchanged tool covers Crashlytics"}
+{"pair": 66, "tool": "crashlytics_create_note", "code": "deleted", "targets": [], "note": "No added tool; no unchanged tool covers Crashlytics"}
+{"pair": 66, "tool": "crashlytics_delete_note", "code": "deleted", "targets": [], "note": "No added tool; no unchanged tool covers Crashlytics"}
+{"pair": 66, "tool": "crashlytics_get_issue", "code": "deleted", "targets": [], "note": "No added tool; no unchanged tool covers Crashlytics"}
+{"pair": 66, "tool": "crashlytics_get_top_android_devices", "code": "deleted", "targets": [], "note": "No added tool; no unchanged tool covers Crashlytics"}
+{"pair": 66, "tool": "crashlytics_get_top_apple_devices", "code": "deleted", "targets": [], "note": "No added tool; no unchanged tool covers Crashlytics"}
+{"pair": 66, "tool": "crashlytics_get_top_issues", "code": "deleted", "targets": [], "note": "No added tool; no unchanged tool covers Crashlytics"}
+{"pair": 66, "tool": "crashlytics_get_top_operating_systems", "code": "deleted", "targets": [], "note": "No added tool; no unchanged tool covers Crashlytics"}
+{"pair": 66, "tool": "crashlytics_get_top_variants", "code": "deleted", "targets": [], "note": "No added tool; no unchanged tool covers Crashlytics"}
+{"pair": 66, "tool": "crashlytics_get_top_versions", "code": "deleted", "targets": [], "note": "No added tool; no unchanged tool covers Crashlytics"}
+{"pair": 66, "tool": "crashlytics_list_events", "code": "deleted", "targets": [], "note": "No added tool; no unchanged tool covers Crashlytics"}
+{"pair": 66, "tool": "crashlytics_list_notes", "code": "deleted", "targets": [], "note": "No added tool; no unchanged tool covers Crashlytics"}
+{"pair": 66, "tool": "crashlytics_update_issue", "code": "deleted", "targets": [], "note": "No added tool; no unchanged tool covers Crashlytics"}
+{"pair": 66, "summary": "firebase-tools removed all 13 Crashlytics tools with no replacement, likely hidden or moved out of default set."}
+{"pair": 67, "tool": "dataconnect_execute", "code": "split", "targets": ["dataconnect_execute_graphql", "dataconnect_execute_graphql_read", "dataconnect_execute_in_emulator"], "note": "use_emulator branch split: emulator tool vs deployed-service graphql tools"}
+{"pair": 67, "summary": "firebase-tools split dataconnect_execute into emulator and deployed-service GraphQL tools and added query/schema generation tools."}
+{"pair": 69, "tool": "boot_simulator", "code": "rename", "targets": ["boot_sim"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "clean_project", "code": "rename", "targets": ["clean_proj"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "clean_workspace", "code": "rename", "targets": ["clean_ws"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "discover_projects", "code": "rename", "targets": ["discover_projs"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "get_ios_device_app_path_project", "code": "rename", "targets": ["get_ios_dev_app_path_proj"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "get_ios_device_app_path_workspace", "code": "rename", "targets": ["get_ios_dev_app_path_ws"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "get_macos_app_path_project", "code": "rename", "targets": ["get_mac_app_path_proj"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "get_macos_app_path_workspace", "code": "rename", "targets": ["get_mac_app_path_ws"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "get_macos_bundle_id", "code": "rename", "targets": ["get_mac_bundle_id"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "get_simulator_app_path_by_id_project", "code": "rename", "targets": ["get_sim_app_path_id_proj"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "get_simulator_app_path_by_id_workspace", "code": "rename", "targets": ["get_sim_app_path_id_ws"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "get_simulator_app_path_by_name_project", "code": "rename", "targets": ["get_sim_app_path_name_proj"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "get_simulator_app_path_by_name_workspace", "code": "rename", "targets": ["get_sim_app_path_name_ws"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "install_app_in_simulator", "code": "rename", "targets": ["install_app_sim"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "ios_device_build_project", "code": "rename", "targets": ["build_ios_dev_proj"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "ios_device_build_workspace", "code": "rename", "targets": ["build_ios_dev_ws"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "ios_simulator_build_and_run_by_id_project", "code": "rename", "targets": ["build_run_ios_sim_id_proj"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "ios_simulator_build_and_run_by_id_workspace", "code": "rename", "targets": ["build_run_ios_sim_id_ws"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "ios_simulator_build_and_run_by_name_project", "code": "rename", "targets": ["build_run_ios_sim_name_proj"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "ios_simulator_build_and_run_by_name_workspace", "code": "rename", "targets": ["build_run_ios_sim_name_ws"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "ios_simulator_build_by_id_project", "code": "rename", "targets": ["build_ios_sim_id_proj"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "ios_simulator_build_by_id_workspace", "code": "rename", "targets": ["build_ios_sim_id_ws"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "ios_simulator_build_by_name_project", "code": "rename", "targets": ["build_ios_sim_name_proj"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "ios_simulator_build_by_name_workspace", "code": "rename", "targets": ["build_ios_sim_name_ws"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "launch_app_in_simulator", "code": "rename", "targets": ["launch_app_sim"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "launch_app_with_logs_in_simulator", "code": "rename", "targets": ["launch_app_logs_sim"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "launch_macos_app", "code": "rename", "targets": ["launch_mac_app"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "list_schemes_project", "code": "rename", "targets": ["list_schems_proj"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "list_schemes_workspace", "code": "rename", "targets": ["list_schems_ws"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "list_simulators", "code": "rename", "targets": ["list_sims"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "macos_build_and_run_project", "code": "rename", "targets": ["build_run_mac_proj"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "macos_build_and_run_workspace", "code": "rename", "targets": ["build_run_mac_ws"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "macos_build_project", "code": "rename", "targets": ["build_mac_proj"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "macos_build_workspace", "code": "rename", "targets": ["build_mac_ws"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "open_simulator", "code": "rename", "targets": ["open_sim"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "set_simulator_appearance", "code": "rename", "targets": ["set_sim_appearance"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "show_build_settings_project", "code": "rename", "targets": ["show_build_set_proj"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "show_build_settings_workspace", "code": "rename", "targets": ["show_build_set_ws"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "start_simulator_log_capture", "code": "rename", "targets": ["start_sim_log_cap"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "tool": "stop_and_get_simulator_log", "code": "rename", "targets": ["stop_sim_log_cap"], "note": "Abbreviated name; same description and params"}
+{"pair": 69, "summary": "xcodebuildmcp shortened all 40 tool names (e.g. _project to _proj, simulator to sim) with no functional change."}
+{"pair": 70, "tool": "build_ios_dev_proj", "code": "rename", "targets": ["build_dev_proj"], "note": "Generalised from iOS to all Apple platforms; same params"}
+{"pair": 70, "tool": "build_ios_dev_ws", "code": "rename", "targets": ["build_dev_ws"], "note": "Generalised from iOS to all Apple platforms; same params"}
+{"pair": 70, "tool": "build_ios_sim_id_proj", "code": "rename", "targets": ["build_sim_id_proj"], "note": "Generalised from iOS to all Apple platforms; same params"}
+{"pair": 70, "tool": "build_ios_sim_id_ws", "code": "rename", "targets": ["build_sim_id_ws"], "note": "Generalised from iOS to all Apple platforms; same params"}
+{"pair": 70, "tool": "build_ios_sim_name_proj", "code": "rename", "targets": ["build_sim_name_proj"], "note": "Generalised from iOS to all Apple platforms; same params"}
+{"pair": 70, "tool": "build_ios_sim_name_ws", "code": "rename", "targets": ["build_sim_name_ws"], "note": "Generalised from iOS to all Apple platforms; same params"}
+{"pair": 70, "tool": "build_run_ios_sim_id_proj", "code": "rename", "targets": ["build_run_sim_id_proj"], "note": "Generalised from iOS to all Apple platforms; same params"}
+{"pair": 70, "tool": "build_run_ios_sim_id_ws", "code": "rename", "targets": ["build_run_sim_id_ws"], "note": "Generalised from iOS to all Apple platforms; same params"}
+{"pair": 70, "tool": "build_run_ios_sim_name_proj", "code": "rename", "targets": ["build_run_sim_name_proj"], "note": "Generalised from iOS to all Apple platforms; same params"}
+{"pair": 70, "tool": "build_run_ios_sim_name_ws", "code": "rename", "targets": ["build_run_sim_name_ws"], "note": "Generalised from iOS to all Apple platforms; same params"}
+{"pair": 70, "tool": "get_ios_bundle_id", "code": "rename", "targets": ["get_app_bundle_id"], "note": "Generalised from iOS to all Apple platforms; same params"}
+{"pair": 70, "tool": "get_ios_dev_app_path_proj", "code": "rename_params", "targets": ["get_device_app_path_proj"], "note": "Generalised from iOS to all Apple platforms; params changed: platform"}
+{"pair": 70, "tool": "get_ios_dev_app_path_ws", "code": "rename_params", "targets": ["get_device_app_path_ws"], "note": "Generalised from iOS to all Apple platforms; params changed: platform"}
+{"pair": 70, "tool": "test_ios_dev_proj", "code": "rename_params", "targets": ["test_device_proj"], "note": "Generalised from iOS to all Apple platforms; params changed: deviceId*,platform"}
+{"pair": 70, "tool": "test_ios_dev_ws", "code": "rename_params", "targets": ["test_device_ws"], "note": "Generalised from iOS to all Apple platforms; params changed: deviceId*,platform"}
+{"pair": 70, "tool": "test_ios_sim_id_proj", "code": "rename", "targets": ["test_sim_id_proj"], "note": "Generalised from iOS to all Apple platforms; same params"}
+{"pair": 70, "tool": "test_ios_sim_id_ws", "code": "rename", "targets": ["test_sim_id_ws"], "note": "Generalised from iOS to all Apple platforms; same params"}
+{"pair": 70, "tool": "test_ios_sim_name_proj", "code": "rename", "targets": ["test_sim_name_proj"], "note": "Generalised from iOS to all Apple platforms; same params"}
+{"pair": 70, "tool": "test_ios_sim_name_ws", "code": "rename", "targets": ["test_sim_name_ws"], "note": "Generalised from iOS to all Apple platforms; same params"}
+{"pair": 70, "summary": "xcodebuildmcp dropped the ios_ infix to generalise tools to all Apple platforms and added physical-device tools."}
+{"pair": 74, "tool": "launch_app_logs_sim", "code": "absorbed", "targets": ["launch_app_sim"], "note": "launch_app_sim now captures runtime logs automatically and returns log path"}
+{"pair": 74, "tool": "start_sim_log_cap", "code": "absorbed", "targets": ["launch_app_sim", "build_run_sim"], "note": "Log capture now automatic on launch; subsystemFilter option lost"}
+{"pair": 74, "tool": "stop_sim_log_cap", "code": "absorbed", "targets": ["stop_app_sim"], "note": "stop_app_sim stops app; logs already written to file path from launch"}
+{"pair": 74, "summary": "xcodebuildmcp removed explicit simulator log-capture tools because launch tools now capture logs automatically."}
+{"pair": 85, "tool": "validate_component_codeblocks", "code": "merge", "targets": ["validate"], "note": "validate covers UI components and GraphQL, chosen by api parameter"}
+{"pair": 85, "tool": "validate_graphql_codeblocks", "code": "merge", "targets": ["validate"], "note": "validate covers GraphQL and components; codeblocks became code"}
+{"pair": 85, "summary": "Shopify dev MCP merged its component and GraphQL validators into a single validate tool keyed by api."}
+{"pair": 88, "tool": "create_object", "code": "deleted", "targets": [], "note": "No dedicated tool; only generic execute_blender_code remains as fallback"}
+{"pair": 88, "tool": "delete_object", "code": "deleted", "targets": [], "note": "No dedicated tool; only generic execute_blender_code remains as fallback"}
+{"pair": 88, "tool": "modify_object", "code": "deleted", "targets": [], "note": "No dedicated tool; only generic execute_blender_code remains as fallback"}
+{"pair": 88, "tool": "set_material", "code": "deleted", "targets": [], "note": "No dedicated tool; set_texture only applies Polyhaven textures"}
+{"pair": 88, "summary": "blender-mcp removed its primitive object/material editing tools, leaving scene edits to execute_blender_code."}
+{"pair": 91, "tool": "get_guide", "code": "deleted", "targets": [], "note": "No added tool; no unchanged tool serves workflow guides"}
+{"pair": 91, "summary": "blender-mcp removed the get_guide workflow-guide tool with no replacement."}
+{"pair": 97, "tool": "atlas-create-access-list", "code": "deleted", "targets": [], "note": "No Atlas tool remains; only mongodb-logs added; Atlas tools likely config-gated"}
+{"pair": 97, "tool": "atlas-create-db-user", "code": "deleted", "targets": [], "note": "No Atlas tool remains; only mongodb-logs added; Atlas tools likely config-gated"}
+{"pair": 97, "tool": "atlas-create-free-cluster", "code": "deleted", "targets": [], "note": "No Atlas tool remains; only mongodb-logs added; Atlas tools likely config-gated"}
+{"pair": 97, "tool": "atlas-create-project", "code": "deleted", "targets": [], "note": "No Atlas tool remains; only mongodb-logs added; Atlas tools likely config-gated"}
+{"pair": 97, "tool": "atlas-inspect-access-list", "code": "deleted", "targets": [], "note": "No Atlas tool remains; only mongodb-logs added; Atlas tools likely config-gated"}
+{"pair": 97, "tool": "atlas-inspect-cluster", "code": "deleted", "targets": [], "note": "No Atlas tool remains; only mongodb-logs added; Atlas tools likely config-gated"}
+{"pair": 97, "tool": "atlas-list-clusters", "code": "deleted", "targets": [], "note": "No Atlas tool remains; only mongodb-logs added; Atlas tools likely config-gated"}
+{"pair": 97, "tool": "atlas-list-db-users", "code": "deleted", "targets": [], "note": "No Atlas tool remains; only mongodb-logs added; Atlas tools likely config-gated"}
+{"pair": 97, "tool": "atlas-list-orgs", "code": "deleted", "targets": [], "note": "No Atlas tool remains; only mongodb-logs added; Atlas tools likely config-gated"}
+{"pair": 97, "tool": "atlas-list-projects", "code": "deleted", "targets": [], "note": "No Atlas tool remains; only mongodb-logs added; Atlas tools likely config-gated"}
+{"pair": 97, "summary": "mongodb-mcp-server dropped all ten Atlas management tools (likely now gated behind API credentials) and added mongodb-logs."}
+{"pair": 99, "tool": "search", "code": "rename_params", "targets": ["web_search"], "note": "Same web search description; livecrawl parameter dropped"}
+{"pair": 99, "summary": "exa-mcp-server renamed search to web_search (dropping livecrawl) and added research_paper_search."}
+{"pair": 102, "tool": "web_search", "code": "rename", "targets": ["web_search_exa"], "note": "Exa suffix added; identical description and params"}
+{"pair": 102, "summary": "exa-mcp-server suffixed web_search with _exa."}

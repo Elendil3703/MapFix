@@ -1,0 +1,65 @@
+{"env": {}, "args": ["--format", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format", "s"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format", "get_file,get_image,get_node"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format", "json"], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {}, "args": ["--image-dir"], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {}, "args": ["--image-dir", "true"], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {}, "args": ["--image-dir", "all"], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {}, "args": ["--image-dir", "default"], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {}, "args": ["--image-dir", "explicit"], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {}, "args": ["--image-dir", "s"], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {}, "args": ["--image-dir", "get_file,get_image,get_node"], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {}, "args": ["--env"], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {}, "args": ["--env", "all"], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {}, "args": ["--env", "true"], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {}, "args": ["--env", "get_file,get_image,get_node"], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {}, "args": ["--proxy", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--proxy", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--proxy", "get_file,get_image,get_node"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--proxy"], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {}, "args": ["--skip-image-downloads"], "status": "ok", "network": "offline", "tools": ["get_figma_data"], "error": null}
+{"env": {}, "args": ["--skip-image-downloads", "true"], "status": "ok", "network": "offline", "tools": ["get_figma_data"], "error": null}
+{"env": {}, "args": ["--skip-image-downloads", "all"], "status": "ok", "network": "offline", "tools": ["get_figma_data"], "error": null}
+{"env": {}, "args": ["--skip-image-downloads", "get_file,get_image,get_node"], "status": "ok", "network": "offline", "tools": ["get_figma_data"], "error": null}
+{"env": {}, "args": ["--original-width"], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {}, "args": ["--original-width", "true"], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {}, "args": ["--original-width", "all"], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {}, "args": ["--original-width", "cover"], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {}, "args": ["--original-width", "get_file,get_image,get_node"], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {"DO_NOT_TRACK": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {"DO_NOT_TRACK": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {"DO_NOT_TRACK": "off"}, "args": [], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {"DO_NOT_TRACK": "json"}, "args": [], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {"DO_NOT_TRACK": "get_file,get_image,get_node"}, "args": [], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {"FRAMELINK_TELEMETRY": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {"FRAMELINK_TELEMETRY": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {"FRAMELINK_TELEMETRY": "off"}, "args": [], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {"FRAMELINK_TELEMETRY": "json"}, "args": [], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {"FRAMELINK_TELEMETRY": "get_file,get_image,get_node"}, "args": [], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {}, "args": ["--format", "current"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format", "the"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format", "working"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format", "to"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format", "get"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format", "1"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format", "*"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format", "cli"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format", "default"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format", "figma-developer-mcp"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format", "env"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format", "get_file"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--proxy", "get"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format", "get_image"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format", "yaml"], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {}, "args": ["--proxy", "*"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--proxy", "1"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--proxy", "get_file"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--proxy", "get_image"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--format", "tree"], "status": "ok", "network": "offline", "tools": ["download_figma_images", "get_figma_data"], "error": null}
+{"env": {}, "args": ["--skip-image-downloads", "get"], "status": "ok", "network": "offline", "tools": ["get_figma_data"], "error": null}
+{"env": {}, "args": ["--skip-image-downloads", "1"], "status": "ok", "network": "offline", "tools": ["get_figma_data"], "error": null}
+{"env": {}, "args": ["--skip-image-downloads", "*"], "status": "ok", "network": "offline", "tools": ["get_figma_data"], "error": null}
+{"env": {}, "args": ["--skip-image-downloads", "get_file"], "status": "ok", "network": "offline", "tools": ["get_figma_data"], "error": null}
+{"env": {}, "args": ["--skip-image-downloads", "get_image"], "status": "ok", "network": "offline", "tools": ["get_figma_data"], "error": null}

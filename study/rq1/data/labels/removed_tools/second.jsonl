@@ -1,0 +1,169 @@
+{"pair": 1, "tool": "browser_choose_file", "code": "rename", "targets": ["browser_file_upload"], "note": "Same function, same params [paths*]; renamed to file_upload."}
+{"pair": 1, "tool": "browser_go_back", "code": "rename", "targets": ["browser_navigate_back"], "note": "Identical description and empty params."}
+{"pair": 1, "tool": "browser_go_forward", "code": "rename", "targets": ["browser_navigate_forward"], "note": "Identical description and empty params."}
+{"pair": 1, "tool": "browser_save_as_pdf", "code": "rename", "targets": ["browser_pdf_save"], "note": "Identical description and empty params."}
+{"pair": 1, "summary": "Playwright MCP renamed four tools to a grouped naming scheme and added tab and drag tools."}
+{"pair": 5, "tool": "browser_install", "code": "deleted", "targets": [], "note": "No added tool; no unchanged tool installs browsers."}
+{"pair": 5, "summary": "Playwright MCP dropped the browser_install tool without replacement."}
+{"pair": 6, "tool": "browser_run_code", "code": "rename", "targets": ["browser_run_code_unsafe"], "note": "Same function and params [code, filename]; name flags it unsafe."}
+{"pair": 6, "summary": "Playwright MCP renamed run_code to run_code_unsafe and added a single network request tool."}
+{"pair": 19, "tool": "activate_project", "code": "deleted", "targets": [], "note": "No added or unchanged tool activates a project by name."}
+{"pair": 19, "tool": "think_about_collected_information", "code": "deleted", "targets": [], "note": "Reflection prompt gone; initial_instructions is a manual, not this function."}
+{"pair": 19, "tool": "think_about_task_adherence", "code": "deleted", "targets": [], "note": "Reflection prompt gone; initial_instructions does not describe providing it."}
+{"pair": 19, "tool": "think_about_whether_you_are_done", "code": "deleted", "targets": [], "note": "Reflection prompt gone; no tool offers a done-check."}
+{"pair": 19, "summary": "Serena 1.0 dropped project activation and the think_about reflection tools, adding memory and refactoring tools."}
+{"pair": 30, "tool": "list_projects", "code": "deleted", "targets": [], "note": "No added tool; remaining tools only cover docs and best practices."}
+{"pair": 30, "summary": "Angular CLI MCP removed list_projects with no replacement in this release."}
+{"pair": 28, "tool": "create_and_submit_pull_request_review", "code": "merge", "targets": ["pull_request_review_write"], "note": "method=create with event submits the review."}
+{"pair": 28, "tool": "create_pending_pull_request_review", "code": "merge", "targets": ["pull_request_review_write"], "note": "method=create without event creates pending review."}
+{"pair": 28, "tool": "delete_pending_pull_request_review", "code": "merge", "targets": ["pull_request_review_write"], "note": "Description says the new tool can also delete a review."}
+{"pair": 28, "tool": "submit_pending_pull_request_review", "code": "merge", "targets": ["pull_request_review_write"], "note": "method=submit_pending submits existing pending review."}
+{"pair": 28, "summary": "GitHub MCP consolidated four PR review tools into one method-dispatched pull_request_review_write tool."}
+{"pair": 34, "tool": "generate", "code": "deleted", "targets": [], "note": "No remaining tool generates per-task files from tasks.json."}
+{"pair": 34, "summary": "Task Master removed the generate tool for task files; nothing was added."}
+{"pair": 59, "tool": "ruvllm_chat_format", "code": "deleted", "targets": [], "note": "No remaining tool formats chat templates; ruvllm group removed."}
+{"pair": 59, "tool": "ruvllm_generate_config", "code": "deleted", "targets": [], "note": "No remaining tool builds generation configs; ruvllm group removed."}
+{"pair": 59, "tool": "ruvllm_hnsw_add", "code": "deleted", "targets": [], "note": "Explicit HNSW router management gone; memory HNSW is internal only."}
+{"pair": 59, "tool": "ruvllm_hnsw_create", "code": "deleted", "targets": [], "note": "No tool creates a WASM HNSW router."}
+{"pair": 59, "tool": "ruvllm_hnsw_route", "code": "deleted", "targets": [], "note": "Routing by raw embedding not offered; hooks_route routes tasks differently."}
+{"pair": 59, "tool": "ruvllm_microlora_adapt", "code": "deleted", "targets": [], "note": "No MicroLoRA tool remains."}
+{"pair": 59, "tool": "ruvllm_microlora_create", "code": "deleted", "targets": [], "note": "No MicroLoRA tool remains."}
+{"pair": 59, "tool": "ruvllm_sona_adapt", "code": "deleted", "targets": [], "note": "SONA only via hooks learning cycles, not direct quality adaptation."}
+{"pair": 59, "tool": "ruvllm_sona_create", "code": "deleted", "targets": [], "note": "No tool creates a standalone SONA loop."}
+{"pair": 59, "tool": "ruvllm_status", "code": "deleted", "targets": [], "note": "ruvllm-wasm status tool gone with whole group."}
+{"pair": 59, "tool": "wasm_agent_create", "code": "deleted", "targets": [], "note": "Sandboxed WASM agents removed; agent_spawn is a different agent type."}
+{"pair": 59, "tool": "wasm_agent_export", "code": "deleted", "targets": [], "note": "No tool exports WASM agent state."}
+{"pair": 59, "tool": "wasm_agent_files", "code": "deleted", "targets": [], "note": "No WASM agent info tool remains."}
+{"pair": 59, "tool": "wasm_agent_list", "code": "deleted", "targets": [], "note": "agent_list lists swarm agents, not WASM sandbox agents."}
+{"pair": 59, "tool": "wasm_agent_prompt", "code": "deleted", "targets": [], "note": "No tool prompts a WASM agent."}
+{"pair": 59, "tool": "wasm_agent_terminate", "code": "deleted", "targets": [], "note": "agent_terminate targets swarm agents, not WASM sandboxes."}
+{"pair": 59, "tool": "wasm_agent_tool", "code": "deleted", "targets": [], "note": "No tool executes WASM sandbox file tools."}
+{"pair": 59, "tool": "wasm_gallery_create", "code": "deleted", "targets": [], "note": "WASM gallery removed; no replacement."}
+{"pair": 59, "tool": "wasm_gallery_list", "code": "deleted", "targets": [], "note": "WASM gallery removed; no replacement."}
+{"pair": 59, "tool": "wasm_gallery_search", "code": "deleted", "targets": [], "note": "WASM gallery removed; no replacement."}
+{"pair": 59, "summary": "claude-flow dropped the whole ruvllm and WASM agent/gallery tool groups with no additions (restored in 3.5.40)."}
+{"pair": 64, "tool": "crashlytics_add_note", "code": "rename_params", "targets": ["crashlytics_create_note"], "note": "Same function; params renamed to camelCase appId, issueId."}
+{"pair": 64, "tool": "crashlytics_get_issue_details", "code": "rename_params", "targets": ["crashlytics_get_issue"], "note": "Same issue details function; params renamed to camelCase."}
+{"pair": 64, "tool": "crashlytics_get_sample_crash_for_issue", "code": "rename_params", "targets": ["crashlytics_list_events"], "note": "list_events fetches sample crashes via filter; params differ."}
+{"pair": 64, "tool": "crashlytics_list_top_devices", "code": "split", "targets": ["crashlytics_get_top_android_devices", "crashlytics_get_top_apple_devices"], "note": "Top devices now split into Android and Apple tools."}
+{"pair": 64, "tool": "crashlytics_list_top_issues", "code": "rename_params", "targets": ["crashlytics_get_top_issues"], "note": "Same grouping by issue; params now appId, filter, pageSize."}
+{"pair": 64, "tool": "crashlytics_list_top_operating_systems", "code": "rename_params", "targets": ["crashlytics_get_top_operating_systems"], "note": "Same grouping by OS; params now appId, filter, pageSize."}
+{"pair": 64, "tool": "crashlytics_list_top_versions", "code": "rename_params", "targets": ["crashlytics_get_top_versions"], "note": "Same grouping by version; params now appId, filter, pageSize."}
+{"pair": 64, "summary": "Firebase redesigned its Crashlytics tools with camelCase params and filter-based report tools, splitting devices by platform."}
+{"pair": 70, "tool": "build_ios_dev_proj", "code": "rename", "targets": ["build_dev_proj"], "note": "Same device build generalized to Apple devices; identical params."}
+{"pair": 70, "tool": "build_ios_dev_ws", "code": "rename", "targets": ["build_dev_ws"], "note": "Same device build generalized to Apple devices; identical params."}
+{"pair": 70, "tool": "build_ios_sim_id_proj", "code": "rename", "targets": ["build_sim_id_proj"], "note": "Same build, generalized from iOS to Apple; identical params."}
+{"pair": 70, "tool": "build_ios_sim_id_ws", "code": "rename", "targets": ["build_sim_id_ws"], "note": "Same build, generalized from iOS to Apple; identical params."}
+{"pair": 70, "tool": "build_ios_sim_name_proj", "code": "rename", "targets": ["build_sim_name_proj"], "note": "Same build, generalized from iOS to Apple; identical params."}
+{"pair": 70, "tool": "build_ios_sim_name_ws", "code": "rename", "targets": ["build_sim_name_ws"], "note": "Same build, generalized from iOS to Apple; identical params."}
+{"pair": 70, "tool": "build_run_ios_sim_id_proj", "code": "rename", "targets": ["build_run_sim_id_proj"], "note": "Same build-and-run, generalized naming; identical params."}
+{"pair": 70, "tool": "build_run_ios_sim_id_ws", "code": "rename", "targets": ["build_run_sim_id_ws"], "note": "Same build-and-run, generalized naming; identical params."}
+{"pair": 70, "tool": "build_run_ios_sim_name_proj", "code": "rename", "targets": ["build_run_sim_name_proj"], "note": "Same build-and-run, generalized naming; identical params."}
+{"pair": 70, "tool": "build_run_ios_sim_name_ws", "code": "rename", "targets": ["build_run_sim_name_ws"], "note": "Same build-and-run, generalized naming; identical params."}
+{"pair": 70, "tool": "get_ios_bundle_id", "code": "rename", "targets": ["get_app_bundle_id"], "note": "Same bundle id extraction for any Apple platform; same [appPath*]."}
+{"pair": 70, "tool": "get_ios_dev_app_path_proj", "code": "rename_params", "targets": ["get_device_app_path_proj"], "note": "Same function; new optional platform param."}
+{"pair": 70, "tool": "get_ios_dev_app_path_ws", "code": "rename_params", "targets": ["get_device_app_path_ws"], "note": "Same function; new optional platform param."}
+{"pair": 70, "tool": "test_ios_dev_proj", "code": "rename_params", "targets": ["test_device_proj"], "note": "Same device test; adds required deviceId and platform."}
+{"pair": 70, "tool": "test_ios_dev_ws", "code": "rename_params", "targets": ["test_device_ws"], "note": "Same device test; adds required deviceId and platform."}
+{"pair": 70, "tool": "test_ios_sim_id_proj", "code": "rename", "targets": ["test_sim_id_proj"], "note": "Same simulator test function; identical params."}
+{"pair": 70, "tool": "test_ios_sim_id_ws", "code": "rename", "targets": ["test_sim_id_ws"], "note": "Same simulator test function; identical params."}
+{"pair": 70, "tool": "test_ios_sim_name_proj", "code": "rename", "targets": ["test_sim_name_proj"], "note": "Same simulator test function; identical params."}
+{"pair": 70, "tool": "test_ios_sim_name_ws", "code": "rename", "targets": ["test_sim_name_ws"], "note": "Same simulator test function; identical params."}
+{"pair": 70, "summary": "XcodeBuildMCP generalized iOS-specific tool names to Apple-platform names and added physical-device tools."}
+{"pair": 72, "tool": "build_dev_proj", "code": "merge", "targets": ["build_device"], "note": "Proj and ws variants merged; chosen by projectPath or workspacePath."}
+{"pair": 72, "tool": "build_dev_ws", "code": "merge", "targets": ["build_device"], "note": "Proj and ws variants merged; chosen by projectPath or workspacePath."}
+{"pair": 72, "tool": "build_mac_proj", "code": "merge", "targets": ["build_macos"], "note": "Proj and ws macOS builds merged into one tool."}
+{"pair": 72, "tool": "build_mac_ws", "code": "merge", "targets": ["build_macos"], "note": "Proj and ws macOS builds merged into one tool."}
+{"pair": 72, "tool": "build_run_mac_proj", "code": "merge", "targets": ["build_run_macos"], "note": "Proj and ws macOS build-run merged into one tool."}
+{"pair": 72, "tool": "build_run_mac_ws", "code": "merge", "targets": ["build_run_macos"], "note": "Proj and ws macOS build-run merged into one tool."}
+{"pair": 72, "tool": "build_run_sim_id_proj", "code": "merge", "targets": ["build_run_sim"], "note": "Four id/name proj/ws variants merged; chosen by path and simulator params."}
+{"pair": 72, "tool": "build_run_sim_id_ws", "code": "merge", "targets": ["build_run_sim"], "note": "Four id/name proj/ws variants merged; chosen by path and simulator params."}
+{"pair": 72, "tool": "build_run_sim_name_proj", "code": "merge", "targets": ["build_run_sim"], "note": "Four id/name proj/ws variants merged; chosen by path and simulator params."}
+{"pair": 72, "tool": "build_run_sim_name_ws", "code": "merge", "targets": ["build_run_sim"], "note": "Four id/name proj/ws variants merged; chosen by path and simulator params."}
+{"pair": 72, "tool": "build_sim_id_proj", "code": "merge", "targets": ["build_sim"], "note": "Four id/name proj/ws variants merged; chosen by path and simulator params."}
+{"pair": 72, "tool": "build_sim_id_ws", "code": "merge", "targets": ["build_sim"], "note": "Four id/name proj/ws variants merged; chosen by path and simulator params."}
+{"pair": 72, "tool": "build_sim_name_proj", "code": "merge", "targets": ["build_sim"], "note": "Four id/name proj/ws variants merged; chosen by path and simulator params."}
+{"pair": 72, "tool": "build_sim_name_ws", "code": "merge", "targets": ["build_sim"], "note": "Four id/name proj/ws variants merged; chosen by path and simulator params."}
+{"pair": 72, "tool": "clean_proj", "code": "merge", "targets": ["clean"], "note": "Proj and ws clean merged into one tool."}
+{"pair": 72, "tool": "clean_ws", "code": "merge", "targets": ["clean"], "note": "Proj and ws clean merged into one tool."}
+{"pair": 72, "tool": "diagnostic", "code": "rename", "targets": ["doctor"], "note": "Identical description and params [enabled]."}
+{"pair": 72, "tool": "discover_tools", "code": "deleted", "targets": [], "note": "No tool enables workflows from a task description anymore."}
+{"pair": 72, "tool": "get_device_app_path_proj", "code": "merge", "targets": ["get_device_app_path"], "note": "Proj and ws variants merged into one tool."}
+{"pair": 72, "tool": "get_device_app_path_ws", "code": "merge", "targets": ["get_device_app_path"], "note": "Proj and ws variants merged into one tool."}
+{"pair": 72, "tool": "get_mac_app_path_proj", "code": "merge", "targets": ["get_mac_app_path"], "note": "Proj and ws variants merged into one tool."}
+{"pair": 72, "tool": "get_mac_app_path_ws", "code": "merge", "targets": ["get_mac_app_path"], "note": "Proj and ws variants merged into one tool."}
+{"pair": 72, "tool": "get_sim_app_path_id_proj", "code": "merge", "targets": ["get_sim_app_path"], "note": "Four id/name proj/ws variants merged into one tool."}
+{"pair": 72, "tool": "get_sim_app_path_id_ws", "code": "merge", "targets": ["get_sim_app_path"], "note": "Four id/name proj/ws variants merged into one tool."}
+{"pair": 72, "tool": "get_sim_app_path_name_proj", "code": "merge", "targets": ["get_sim_app_path"], "note": "Four id/name proj/ws variants merged into one tool."}
+{"pair": 72, "tool": "get_sim_app_path_name_ws", "code": "merge", "targets": ["get_sim_app_path"], "note": "Four id/name proj/ws variants merged into one tool."}
+{"pair": 72, "tool": "launch_app_sim_name_ws", "code": "absorbed", "targets": ["launch_app_sim"], "note": "Unchanged launch_app_sim now accepts simulatorName."}
+{"pair": 72, "tool": "list_schems_proj", "code": "merge", "targets": ["list_schemes"], "note": "Proj and ws scheme listing merged into one tool."}
+{"pair": 72, "tool": "list_schems_ws", "code": "merge", "targets": ["list_schemes"], "note": "Proj and ws scheme listing merged into one tool."}
+{"pair": 72, "tool": "reset_simulator_location", "code": "rename", "targets": ["reset_sim_location"], "note": "Identical description and params."}
+{"pair": 72, "tool": "set_simulator_location", "code": "rename", "targets": ["set_sim_location"], "note": "Identical description and params."}
+{"pair": 72, "tool": "show_build_set_proj", "code": "merge", "targets": ["show_build_settings"], "note": "Proj and ws build settings merged into one tool."}
+{"pair": 72, "tool": "show_build_set_ws", "code": "merge", "targets": ["show_build_settings"], "note": "Proj and ws build settings merged into one tool."}
+{"pair": 72, "tool": "stop_app_sim_name_ws", "code": "absorbed", "targets": ["stop_app_sim"], "note": "Unchanged stop_app_sim now accepts simulatorName."}
+{"pair": 72, "tool": "test_device_proj", "code": "merge", "targets": ["test_device"], "note": "Proj and ws device tests merged into one tool."}
+{"pair": 72, "tool": "test_device_ws", "code": "merge", "targets": ["test_device"], "note": "Proj and ws device tests merged into one tool."}
+{"pair": 72, "tool": "test_macos_proj", "code": "merge", "targets": ["test_macos"], "note": "Proj and ws macOS tests merged into one tool."}
+{"pair": 72, "tool": "test_macos_ws", "code": "merge", "targets": ["test_macos"], "note": "Proj and ws macOS tests merged into one tool."}
+{"pair": 72, "tool": "test_sim_id_proj", "code": "merge", "targets": ["test_sim"], "note": "Four id/name proj/ws test variants merged into one tool."}
+{"pair": 72, "tool": "test_sim_id_ws", "code": "merge", "targets": ["test_sim"], "note": "Four id/name proj/ws test variants merged into one tool."}
+{"pair": 72, "tool": "test_sim_name_proj", "code": "merge", "targets": ["test_sim"], "note": "Four id/name proj/ws test variants merged into one tool."}
+{"pair": 72, "tool": "test_sim_name_ws", "code": "merge", "targets": ["test_sim"], "note": "Four id/name proj/ws test variants merged into one tool."}
+{"pair": 72, "summary": "XcodeBuildMCP 1.12 collapsed project/workspace and simulator id/name variants into unified tools selected by parameters."}
+{"pair": 75, "tool": "wit_add_child_work_item", "code": "rename_params", "targets": ["wit_add_child_work_items"], "note": "Now creates one or many children; title/description moved into items."}
+{"pair": 75, "summary": "Azure DevOps MCP pluralized child work item creation and added build stage and commit search tools."}
+{"pair": 77, "tool": "repo_update_pull_request_status", "code": "rename_params", "targets": ["repo_update_pull_request"], "note": "General PR update covers status; status now optional, more fields added."}
+{"pair": 77, "summary": "Azure DevOps MCP generalized PR status update into a full PR update tool and added Advanced Security tools."}
+{"pair": 80, "tool": "repo_resolve_comment", "code": "rename_params", "targets": ["repo_update_pull_request_thread"], "note": "Thread update with status resolves threads; params changed (status, project)."}
+{"pair": 80, "summary": "Azure DevOps MCP replaced resolve_comment with a general thread update tool and added pipeline, suite, revision tools."}
+{"pair": 85, "tool": "validate_component_codeblocks", "code": "merge", "targets": ["validate"], "note": "validate covers UI components and GraphQL, chosen by api."}
+{"pair": 85, "tool": "validate_graphql_codeblocks", "code": "merge", "targets": ["validate"], "note": "validate also checks GraphQL operations; codeblocks became code."}
+{"pair": 85, "summary": "Shopify dev MCP merged component and GraphQL code validation into a single validate tool."}
+{"pair": 87, "tool": "create_primitive", "code": "absorbed", "targets": ["create_object"], "note": "Existing create_object creates the same primitives; color via set_material."}
+{"pair": 87, "tool": "set_object_property", "code": "absorbed", "targets": ["modify_object", "set_material"], "note": "modify_object sets location/rotation/scale/visible; set_material sets color."}
+{"pair": 87, "summary": "Blender MCP dropped redundant primitive/property tools covered by existing object tools and added Polyhaven asset tools."}
+{"pair": 88, "tool": "create_object", "code": "deleted", "targets": [], "note": "No dedicated tool; only generic execute_blender_code Python remains."}
+{"pair": 88, "tool": "delete_object", "code": "deleted", "targets": [], "note": "No dedicated tool; only generic execute_blender_code remains."}
+{"pair": 88, "tool": "modify_object", "code": "deleted", "targets": [], "note": "No dedicated tool; only generic execute_blender_code remains."}
+{"pair": 88, "tool": "set_material", "code": "deleted", "targets": [], "note": "No material tool; set_texture only applies Polyhaven textures."}
+{"pair": 88, "summary": "Blender MCP removed its basic object and material tools, leaving arbitrary code execution and asset generation tools."}
+{"pair": 89, "tool": "disable_telemetry", "code": "deleted", "targets": [], "note": "No remaining tool turns off data collection."}
+{"pair": 89, "summary": "Blender MCP removed the disable_telemetry opt-out tool (restored in 1.8.3)."}
+{"pair": 92, "tool": "mastraBlog", "code": "deleted", "targets": [], "note": "No remaining tool fetches blog posts."}
+{"pair": 92, "tool": "mastraChanges", "code": "deleted", "targets": [], "note": "No remaining tool returns package changelogs; mastraMigration is upgrade guides."}
+{"pair": 92, "tool": "mastraExamples", "code": "deleted", "targets": [], "note": "Examples directory source gone; local docs only mention examples loosely."}
+{"pair": 92, "summary": "Mastra docs server dropped its remote blog, changelog and examples tools, keeping docs, migration, local package and course tools."}
+{"pair": 93, "tool": "getAnimations", "code": "merge", "targets": ["getRegistryItem"], "note": "Category details now via getRegistryItem by component name."}
+{"pair": 93, "tool": "getBackgrounds", "code": "merge", "targets": ["getRegistryItem"], "note": "Category details now via getRegistryItem by component name."}
+{"pair": 93, "tool": "getButtons", "code": "merge", "targets": ["getRegistryItem"], "note": "Category details now via getRegistryItem by component name."}
+{"pair": 93, "tool": "getComponents", "code": "merge", "targets": ["getRegistryItem"], "note": "Category details now via getRegistryItem by component name."}
+{"pair": 93, "tool": "getDeviceMocks", "code": "merge", "targets": ["getRegistryItem"], "note": "Category details now via getRegistryItem by component name."}
+{"pair": 93, "tool": "getSpecialEffects", "code": "merge", "targets": ["getRegistryItem"], "note": "Category details now via getRegistryItem by component name."}
+{"pair": 93, "tool": "getTextAnimations", "code": "merge", "targets": ["getRegistryItem"], "note": "Category details now via getRegistryItem by component name."}
+{"pair": 93, "tool": "getUIComponents", "code": "rename_params", "targets": ["listRegistryItems"], "note": "Listing all components now listRegistryItems with optional filters."}
+{"pair": 93, "summary": "Magic UI MCP 2.0 replaced per-category component tools with generic registry list, search and get tools."}
+{"pair": 97, "tool": "atlas-create-access-list", "code": "deleted", "targets": [], "note": "No Atlas tool remains; likely hidden without Atlas credentials."}
+{"pair": 97, "tool": "atlas-create-db-user", "code": "deleted", "targets": [], "note": "No Atlas tool remains; likely hidden without Atlas credentials."}
+{"pair": 97, "tool": "atlas-create-free-cluster", "code": "deleted", "targets": [], "note": "No Atlas tool remains; likely hidden without Atlas credentials."}
+{"pair": 97, "tool": "atlas-create-project", "code": "deleted", "targets": [], "note": "No Atlas tool remains; likely hidden without Atlas credentials."}
+{"pair": 97, "tool": "atlas-inspect-access-list", "code": "deleted", "targets": [], "note": "No Atlas tool remains; likely hidden without Atlas credentials."}
+{"pair": 97, "tool": "atlas-inspect-cluster", "code": "deleted", "targets": [], "note": "No Atlas tool remains; likely hidden without Atlas credentials."}
+{"pair": 97, "tool": "atlas-list-clusters", "code": "deleted", "targets": [], "note": "No Atlas tool remains; likely hidden without Atlas credentials."}
+{"pair": 97, "tool": "atlas-list-db-users", "code": "deleted", "targets": [], "note": "No Atlas tool remains; likely hidden without Atlas credentials."}
+{"pair": 97, "tool": "atlas-list-orgs", "code": "deleted", "targets": [], "note": "No Atlas tool remains; likely hidden without Atlas credentials."}
+{"pair": 97, "tool": "atlas-list-projects", "code": "deleted", "targets": [], "note": "No Atlas tool remains; likely hidden without Atlas credentials."}
+{"pair": 97, "summary": "MongoDB MCP no longer exposes any of its ten Atlas admin tools (probably hidden by config by default); only a logs tool was added."}
+{"pair": 98, "tool": "tavily-crawl", "code": "rename", "targets": ["tavily_crawl"], "note": "Hyphen to underscore; identical params and description."}
+{"pair": 98, "tool": "tavily-extract", "code": "rename", "targets": ["tavily_extract"], "note": "Hyphen to underscore; identical params and description."}
+{"pair": 98, "tool": "tavily-map", "code": "rename", "targets": ["tavily_map"], "note": "Hyphen to underscore; identical params and description."}
+{"pair": 98, "tool": "tavily-search", "code": "rename", "targets": ["tavily_search"], "note": "Hyphen to underscore; identical params and description."}
+{"pair": 98, "summary": "Tavily MCP renamed all four tools from hyphenated to underscored names without other changes."}
+{"pair": 99, "tool": "search", "code": "rename_params", "targets": ["web_search"], "note": "Same web search; livecrawl param dropped. Paper search is new."}
+{"pair": 99, "summary": "Exa MCP renamed search to web_search (dropping livecrawl) and added a research paper search tool."}
+{"pair": 100, "tool": "research_paper_search", "code": "deleted", "targets": [], "note": "Dedicated paper search gone; only generic web_search remains."}
+{"pair": 100, "summary": "Exa MCP removed the research paper search tool, leaving only web search."}
+{"pair": 102, "tool": "web_search", "code": "rename", "targets": ["web_search_exa"], "note": "Suffix added; identical params and description."}
+{"pair": 102, "summary": "Exa MCP renamed web_search to web_search_exa."}

@@ -1,0 +1,352 @@
+{"pair": 4, "tool": "browser_navigate_forward", "code": "deleted", "targets": [], "note": "No forward-navigation tool remains; only navigate and navigate_back."}
+{"pair": 4, "tool": "browser_tab_close", "code": "merge", "targets": ["browser_tabs"], "note": "browser_tabs action=close; four tab tools merged."}
+{"pair": 4, "tool": "browser_tab_list", "code": "merge", "targets": ["browser_tabs"], "note": "browser_tabs action=list."}
+{"pair": 4, "tool": "browser_tab_new", "code": "merge", "targets": ["browser_tabs"], "note": "browser_tabs action=create."}
+{"pair": 4, "tool": "browser_tab_select", "code": "merge", "targets": ["browser_tabs"], "note": "browser_tabs action=select with index."}
+{"pair": 4, "summary": "Four tab tools merged into action-based browser_tabs; forward navigation dropped; form filling added."}
+{"pair": 17, "tool": "enable_cache_components", "code": "deleted", "targets": [], "note": "No remaining tool performs Cache Components migration."}
+{"pair": 17, "tool": "init", "code": "deleted", "targets": [], "note": "No initialization tool remains; nextjs_docs does not set context."}
+{"pair": 17, "tool": "upgrade_nextjs_16", "code": "deleted", "targets": [], "note": "No upgrade-guide tool remains."}
+{"pair": 17, "summary": "Three workflow/guide tools (init, upgrade, cache migration) removed without replacement."}
+{"pair": 18, "tool": "get_current_config", "code": "deleted", "targets": [], "note": "No config-printing tool in the new version."}
+{"pair": 18, "tool": "initial_instructions", "code": "deleted", "targets": [], "note": "No instructions tool remains; restored in v1.0.0."}
+{"pair": 18, "tool": "prepare_for_new_conversation", "code": "deleted", "targets": [], "note": "No equivalent tool remains."}
+{"pair": 18, "tool": "remove_project", "code": "deleted", "targets": [], "note": "No project-removal tool; only activate_project."}
+{"pair": 18, "tool": "replace_regex", "code": "deleted", "targets": [], "note": "Only symbol-level replace remains; no regex file replace."}
+{"pair": 18, "tool": "restart_language_server", "code": "deleted", "targets": [], "note": "No restart tool remains."}
+{"pair": 18, "tool": "summarize_changes", "code": "deleted", "targets": [], "note": "No summarize tool remains; other think_about tools unchanged."}
+{"pair": 18, "tool": "switch_modes", "code": "deleted", "targets": [], "note": "No mode-switching tool remains."}
+{"pair": 18, "summary": "Eight tools vanished with nothing added; possibly optional tools disabled by default in this context."}
+{"pair": 21, "tool": "check_onboarding_performed", "code": "deleted", "targets": [], "note": "No tool checks onboarding status; onboarding itself only gives instructions."}
+{"pair": 21, "summary": "Single onboarding-check tool removed without replacement."}
+{"pair": 26, "tool": "update_project_item", "code": "deleted", "targets": [], "note": "No remaining project tool updates item fields; add/get/delete only."}
+{"pair": 26, "summary": "Patch release dropped the project-item update tool; all other tools unchanged."}
+{"pair": 29, "tool": "add_sub_issue", "code": "merge", "targets": ["sub_issue_write"], "note": "sub_issue_write with method; also takes remove and reprioritize."}
+{"pair": 29, "tool": "create_issue", "code": "merge", "targets": ["issue_write"], "note": "issue_write method=create; shared with update_issue."}
+{"pair": 29, "tool": "get_issue", "code": "merge", "targets": ["issue_read"], "note": "issue_read method selects get; shared with comments."}
+{"pair": 29, "tool": "get_issue_comments", "code": "merge", "targets": ["issue_read"], "note": "issue_read method with page/perPage for comments."}
+{"pair": 29, "tool": "list_label", "code": "unclear", "targets": [], "note": "Repo label listing gone; issue labels maybe via issue_read method, unstated."}
+{"pair": 29, "tool": "list_sub_issues", "code": "merge", "targets": ["issue_read"], "note": "Paginated per-issue read; most plausibly an issue_read method."}
+{"pair": 29, "tool": "remove_sub_issue", "code": "merge", "targets": ["sub_issue_write"], "note": "sub_issue_write method=remove."}
+{"pair": 29, "tool": "reprioritize_sub_issue", "code": "merge", "targets": ["sub_issue_write"], "note": "sub_issue_write has after_id/before_id for reprioritize."}
+{"pair": 29, "tool": "update_issue", "code": "merge", "targets": ["issue_write"], "note": "issue_write method=update with same fields."}
+{"pair": 29, "summary": "Issue and sub-issue tools consolidated into method-based issue_read, issue_write and sub_issue_write."}
+{"pair": 30, "tool": "list_projects", "code": "deleted", "targets": [], "note": "No workspace-listing tool remains; restored in 20.1.5."}
+{"pair": 30, "summary": "Patch release temporarily dropped list_projects, restored next release."}
+{"pair": 32, "tool": "find_examples", "code": "deleted", "targets": [], "note": "No code-example search remains; search_documentation covers docs only."}
+{"pair": 32, "summary": "Major release removed the curated example-search tool."}
+{"pair": 35, "tool": "add_dependency", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "add_subtask", "code": "deleted", "targets": [], "note": "expand_task generates subtasks by AI, not manual add; likely hidden tier."}
+{"pair": 35, "tool": "add_tag", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "add_task", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "analyze_project_complexity", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "autopilot_abort", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "autopilot_commit", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "autopilot_complete_phase", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "autopilot_finalize", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "autopilot_next", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "autopilot_resume", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "autopilot_start", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "autopilot_status", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "clear_subtasks", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "complexity_report", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "copy_tag", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "delete_tag", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "expand_all", "code": "deleted", "targets": [], "note": "expand_task only expands one task; bulk expansion gone; likely hidden tier."}
+{"pair": 35, "tool": "fix_dependencies", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "generate", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "initialize_project", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "list_tags", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "models", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "move_task", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "remove_dependency", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "remove_subtask", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "remove_task", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "rename_tag", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "research", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "response-language", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "rules", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "scope_down_task", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "scope_up_task", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "update", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "update_task", "code": "deleted", "targets": [], "note": "update_subtask covers subtasks only; task update gone; likely hidden tier."}
+{"pair": 35, "tool": "use_tag", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "tool": "validate_dependencies", "code": "deleted", "targets": [], "note": "No remaining tool provides this; likely hidden by default tool tier."}
+{"pair": 35, "summary": "37 of 44 tools vanished with none added; looks like a default core-tools tier hiding the rest."}
+{"pair": 40, "tool": "get_file", "code": "merge", "targets": ["get_figma_data"], "note": "get_figma_data without nodeId returns whole file; also takes get_node."}
+{"pair": 40, "tool": "get_image", "code": "rename_params", "targets": ["download_figma_images"], "note": "Same image download; nodeId/fileName replaced by nodes list."}
+{"pair": 40, "tool": "get_node", "code": "merge", "targets": ["get_figma_data"], "note": "get_figma_data with optional nodeId covers node lookup."}
+{"pair": 40, "summary": "File and node fetch merged into get_figma_data; image fetch renamed to batch download."}
+{"pair": 43, "tool": "azmcp-monitor-log-query", "code": "rename", "targets": ["azmcp-monitor-workspace-log-query"], "note": "Identical description and parameter set; resource-log-query is a new capability."}
+{"pair": 43, "summary": "Workspace log query renamed; new resource log query, metrics and bicep schema tools added."}
+{"pair": 46, "tool": "azmcp_aks_cluster_list", "code": "rename_params", "targets": ["aks"], "note": "Sole tool now a sub-command of the aks router via intent/command/parameters."}
+{"pair": 46, "tool": "azmcp_appconfig_account_list", "code": "merge", "targets": ["appconfig"], "note": "Now a sub-command of the hierarchical appconfig router with 6 others."}
+{"pair": 46, "tool": "azmcp_appconfig_kv_delete", "code": "merge", "targets": ["appconfig"], "note": "Now a sub-command of the hierarchical appconfig router with 6 others."}
+{"pair": 46, "tool": "azmcp_appconfig_kv_list", "code": "merge", "targets": ["appconfig"], "note": "Now a sub-command of the hierarchical appconfig router with 6 others."}
+{"pair": 46, "tool": "azmcp_appconfig_kv_lock", "code": "merge", "targets": ["appconfig"], "note": "Now a sub-command of the hierarchical appconfig router with 6 others."}
+{"pair": 46, "tool": "azmcp_appconfig_kv_set", "code": "merge", "targets": ["appconfig"], "note": "Now a sub-command of the hierarchical appconfig router with 6 others."}
+{"pair": 46, "tool": "azmcp_appconfig_kv_show", "code": "merge", "targets": ["appconfig"], "note": "Now a sub-command of the hierarchical appconfig router with 6 others."}
+{"pair": 46, "tool": "azmcp_appconfig_kv_unlock", "code": "merge", "targets": ["appconfig"], "note": "Now a sub-command of the hierarchical appconfig router with 6 others."}
+{"pair": 46, "tool": "azmcp_azureterraformbestpractices_get", "code": "rename_params", "targets": ["azureterraformbestpractices"], "note": "Sole tool now a sub-command of the azureterraformbestpractices router via intent/command/parameters."}
+{"pair": 46, "tool": "azmcp_bestpractices_azurefunctions_get-code-generation", "code": "merge", "targets": ["bestpractices"], "note": "Now a sub-command of the hierarchical bestpractices router with 2 others."}
+{"pair": 46, "tool": "azmcp_bestpractices_azurefunctions_get-deployment", "code": "merge", "targets": ["bestpractices"], "note": "Now a sub-command of the hierarchical bestpractices router with 2 others."}
+{"pair": 46, "tool": "azmcp_bestpractices_general_get", "code": "merge", "targets": ["bestpractices"], "note": "Now a sub-command of the hierarchical bestpractices router with 2 others."}
+{"pair": 46, "tool": "azmcp_bicepschema_get", "code": "rename_params", "targets": ["bicepschema"], "note": "Sole tool now a sub-command of the bicepschema router via intent/command/parameters."}
+{"pair": 46, "tool": "azmcp_cosmos_account_list", "code": "merge", "targets": ["cosmos"], "note": "Now a sub-command of the hierarchical cosmos router with 3 others."}
+{"pair": 46, "tool": "azmcp_cosmos_database_container_item_query", "code": "merge", "targets": ["cosmos"], "note": "Now a sub-command of the hierarchical cosmos router with 3 others."}
+{"pair": 46, "tool": "azmcp_cosmos_database_container_list", "code": "merge", "targets": ["cosmos"], "note": "Now a sub-command of the hierarchical cosmos router with 3 others."}
+{"pair": 46, "tool": "azmcp_cosmos_database_list", "code": "merge", "targets": ["cosmos"], "note": "Now a sub-command of the hierarchical cosmos router with 3 others."}
+{"pair": 46, "tool": "azmcp_datadog_monitoredresources_list", "code": "rename_params", "targets": ["datadog"], "note": "Sole tool now a sub-command of the datadog router via intent/command/parameters."}
+{"pair": 46, "tool": "azmcp_extension_az", "code": "rename", "targets": ["extension_az"], "note": "Prefix dropped; identical parameters and description."}
+{"pair": 46, "tool": "azmcp_extension_azd", "code": "rename", "targets": ["extension_azd"], "note": "Prefix dropped; identical parameters and description."}
+{"pair": 46, "tool": "azmcp_extension_azqr", "code": "rename", "targets": ["extension_azqr"], "note": "Prefix dropped; identical parameters and description."}
+{"pair": 46, "tool": "azmcp_foundry_models_deploy", "code": "merge", "targets": ["foundry"], "note": "Now a sub-command of the hierarchical foundry router with 2 others."}
+{"pair": 46, "tool": "azmcp_foundry_models_deployments_list", "code": "merge", "targets": ["foundry"], "note": "Now a sub-command of the hierarchical foundry router with 2 others."}
+{"pair": 46, "tool": "azmcp_foundry_models_list", "code": "merge", "targets": ["foundry"], "note": "Now a sub-command of the hierarchical foundry router with 2 others."}
+{"pair": 46, "tool": "azmcp_grafana_list", "code": "rename_params", "targets": ["grafana"], "note": "Sole tool now a sub-command of the grafana router via intent/command/parameters."}
+{"pair": 46, "tool": "azmcp_group_list", "code": "rename_params", "targets": ["group"], "note": "Sole tool now a sub-command of the group router via intent/command/parameters."}
+{"pair": 46, "tool": "azmcp_keyvault_key_create", "code": "merge", "targets": ["keyvault"], "note": "Now a sub-command of the hierarchical keyvault router with 3 others."}
+{"pair": 46, "tool": "azmcp_keyvault_key_get", "code": "merge", "targets": ["keyvault"], "note": "Now a sub-command of the hierarchical keyvault router with 3 others."}
+{"pair": 46, "tool": "azmcp_keyvault_key_list", "code": "merge", "targets": ["keyvault"], "note": "Now a sub-command of the hierarchical keyvault router with 3 others."}
+{"pair": 46, "tool": "azmcp_keyvault_secret_get", "code": "merge", "targets": ["keyvault"], "note": "Now a sub-command of the hierarchical keyvault router with 3 others."}
+{"pair": 46, "tool": "azmcp_kusto_cluster_get", "code": "merge", "targets": ["kusto"], "note": "Now a sub-command of the hierarchical kusto router with 6 others."}
+{"pair": 46, "tool": "azmcp_kusto_cluster_list", "code": "merge", "targets": ["kusto"], "note": "Now a sub-command of the hierarchical kusto router with 6 others."}
+{"pair": 46, "tool": "azmcp_kusto_database_list", "code": "merge", "targets": ["kusto"], "note": "Now a sub-command of the hierarchical kusto router with 6 others."}
+{"pair": 46, "tool": "azmcp_kusto_query", "code": "merge", "targets": ["kusto"], "note": "Now a sub-command of the hierarchical kusto router with 6 others."}
+{"pair": 46, "tool": "azmcp_kusto_sample", "code": "merge", "targets": ["kusto"], "note": "Now a sub-command of the hierarchical kusto router with 6 others."}
+{"pair": 46, "tool": "azmcp_kusto_table_list", "code": "merge", "targets": ["kusto"], "note": "Now a sub-command of the hierarchical kusto router with 6 others."}
+{"pair": 46, "tool": "azmcp_kusto_table_schema", "code": "merge", "targets": ["kusto"], "note": "Now a sub-command of the hierarchical kusto router with 6 others."}
+{"pair": 46, "tool": "azmcp_loadtesting_test_create", "code": "merge", "targets": ["loadtesting"], "note": "Now a sub-command of the hierarchical loadtesting router with 7 others."}
+{"pair": 46, "tool": "azmcp_loadtesting_test_get", "code": "merge", "targets": ["loadtesting"], "note": "Now a sub-command of the hierarchical loadtesting router with 7 others."}
+{"pair": 46, "tool": "azmcp_loadtesting_testresource_create", "code": "merge", "targets": ["loadtesting"], "note": "Now a sub-command of the hierarchical loadtesting router with 7 others."}
+{"pair": 46, "tool": "azmcp_loadtesting_testresource_list", "code": "merge", "targets": ["loadtesting"], "note": "Now a sub-command of the hierarchical loadtesting router with 7 others."}
+{"pair": 46, "tool": "azmcp_loadtesting_testrun_create", "code": "merge", "targets": ["loadtesting"], "note": "Now a sub-command of the hierarchical loadtesting router with 7 others."}
+{"pair": 46, "tool": "azmcp_loadtesting_testrun_get", "code": "merge", "targets": ["loadtesting"], "note": "Now a sub-command of the hierarchical loadtesting router with 7 others."}
+{"pair": 46, "tool": "azmcp_loadtesting_testrun_list", "code": "merge", "targets": ["loadtesting"], "note": "Now a sub-command of the hierarchical loadtesting router with 7 others."}
+{"pair": 46, "tool": "azmcp_loadtesting_testrun_update", "code": "merge", "targets": ["loadtesting"], "note": "Now a sub-command of the hierarchical loadtesting router with 7 others."}
+{"pair": 46, "tool": "azmcp_marketplace_product_get", "code": "rename_params", "targets": ["marketplace"], "note": "Sole tool now a sub-command of the marketplace router via intent/command/parameters."}
+{"pair": 46, "tool": "azmcp_monitor_healthmodels_entity_gethealth", "code": "merge", "targets": ["monitor"], "note": "Now a sub-command of the hierarchical monitor router with 7 others."}
+{"pair": 46, "tool": "azmcp_monitor_metrics_definitions", "code": "merge", "targets": ["monitor"], "note": "Now a sub-command of the hierarchical monitor router with 7 others."}
+{"pair": 46, "tool": "azmcp_monitor_metrics_query", "code": "merge", "targets": ["monitor"], "note": "Now a sub-command of the hierarchical monitor router with 7 others."}
+{"pair": 46, "tool": "azmcp_monitor_resource_log_query", "code": "merge", "targets": ["monitor"], "note": "Now a sub-command of the hierarchical monitor router with 7 others."}
+{"pair": 46, "tool": "azmcp_monitor_table_list", "code": "merge", "targets": ["monitor"], "note": "Now a sub-command of the hierarchical monitor router with 7 others."}
+{"pair": 46, "tool": "azmcp_monitor_table_type_list", "code": "merge", "targets": ["monitor"], "note": "Now a sub-command of the hierarchical monitor router with 7 others."}
+{"pair": 46, "tool": "azmcp_monitor_workspace_list", "code": "merge", "targets": ["monitor"], "note": "Now a sub-command of the hierarchical monitor router with 7 others."}
+{"pair": 46, "tool": "azmcp_monitor_workspace_log_query", "code": "merge", "targets": ["monitor"], "note": "Now a sub-command of the hierarchical monitor router with 7 others."}
+{"pair": 46, "tool": "azmcp_postgres_database_list", "code": "merge", "targets": ["postgres"], "note": "Now a sub-command of the hierarchical postgres router with 7 others."}
+{"pair": 46, "tool": "azmcp_postgres_database_query", "code": "merge", "targets": ["postgres"], "note": "Now a sub-command of the hierarchical postgres router with 7 others."}
+{"pair": 46, "tool": "azmcp_postgres_server_config", "code": "merge", "targets": ["postgres"], "note": "Now a sub-command of the hierarchical postgres router with 7 others."}
+{"pair": 46, "tool": "azmcp_postgres_server_list", "code": "merge", "targets": ["postgres"], "note": "Now a sub-command of the hierarchical postgres router with 7 others."}
+{"pair": 46, "tool": "azmcp_postgres_server_param", "code": "merge", "targets": ["postgres"], "note": "Now a sub-command of the hierarchical postgres router with 7 others."}
+{"pair": 46, "tool": "azmcp_postgres_server_setparam", "code": "merge", "targets": ["postgres"], "note": "Now a sub-command of the hierarchical postgres router with 7 others."}
+{"pair": 46, "tool": "azmcp_postgres_table_list", "code": "merge", "targets": ["postgres"], "note": "Now a sub-command of the hierarchical postgres router with 7 others."}
+{"pair": 46, "tool": "azmcp_postgres_table_schema", "code": "merge", "targets": ["postgres"], "note": "Now a sub-command of the hierarchical postgres router with 7 others."}
+{"pair": 46, "tool": "azmcp_redis_cache_accesspolicy_list", "code": "merge", "targets": ["redis"], "note": "Now a sub-command of the hierarchical redis router with 3 others."}
+{"pair": 46, "tool": "azmcp_redis_cache_list", "code": "merge", "targets": ["redis"], "note": "Now a sub-command of the hierarchical redis router with 3 others."}
+{"pair": 46, "tool": "azmcp_redis_cluster_database_list", "code": "merge", "targets": ["redis"], "note": "Now a sub-command of the hierarchical redis router with 3 others."}
+{"pair": 46, "tool": "azmcp_redis_cluster_list", "code": "merge", "targets": ["redis"], "note": "Now a sub-command of the hierarchical redis router with 3 others."}
+{"pair": 46, "tool": "azmcp_role_assignment_list", "code": "rename_params", "targets": ["role"], "note": "Sole tool now a sub-command of the role router via intent/command/parameters."}
+{"pair": 46, "tool": "azmcp_search_index_describe", "code": "merge", "targets": ["search"], "note": "Now a sub-command of the hierarchical search router with 3 others."}
+{"pair": 46, "tool": "azmcp_search_index_list", "code": "merge", "targets": ["search"], "note": "Now a sub-command of the hierarchical search router with 3 others."}
+{"pair": 46, "tool": "azmcp_search_index_query", "code": "merge", "targets": ["search"], "note": "Now a sub-command of the hierarchical search router with 3 others."}
+{"pair": 46, "tool": "azmcp_search_service_list", "code": "merge", "targets": ["search"], "note": "Now a sub-command of the hierarchical search router with 3 others."}
+{"pair": 46, "tool": "azmcp_servicebus_queue_details", "code": "merge", "targets": ["servicebus"], "note": "Now a sub-command of the hierarchical servicebus router with 2 others."}
+{"pair": 46, "tool": "azmcp_servicebus_topic_details", "code": "merge", "targets": ["servicebus"], "note": "Now a sub-command of the hierarchical servicebus router with 2 others."}
+{"pair": 46, "tool": "azmcp_servicebus_topic_subscription_details", "code": "merge", "targets": ["servicebus"], "note": "Now a sub-command of the hierarchical servicebus router with 2 others."}
+{"pair": 46, "tool": "azmcp_sql_db_show", "code": "merge", "targets": ["sql"], "note": "Now a sub-command of the hierarchical sql router with 3 others."}
+{"pair": 46, "tool": "azmcp_sql_elastic-pool_list", "code": "merge", "targets": ["sql"], "note": "Now a sub-command of the hierarchical sql router with 3 others."}
+{"pair": 46, "tool": "azmcp_sql_server_entra-admin_list", "code": "merge", "targets": ["sql"], "note": "Now a sub-command of the hierarchical sql router with 3 others."}
+{"pair": 46, "tool": "azmcp_sql_server_firewall-rule_list", "code": "merge", "targets": ["sql"], "note": "Now a sub-command of the hierarchical sql router with 3 others."}
+{"pair": 46, "tool": "azmcp_storage_account_list", "code": "merge", "targets": ["storage"], "note": "Now a sub-command of the hierarchical storage router with 5 others."}
+{"pair": 46, "tool": "azmcp_storage_blob_container_details", "code": "merge", "targets": ["storage"], "note": "Now a sub-command of the hierarchical storage router with 5 others."}
+{"pair": 46, "tool": "azmcp_storage_blob_container_list", "code": "merge", "targets": ["storage"], "note": "Now a sub-command of the hierarchical storage router with 5 others."}
+{"pair": 46, "tool": "azmcp_storage_blob_list", "code": "merge", "targets": ["storage"], "note": "Now a sub-command of the hierarchical storage router with 5 others."}
+{"pair": 46, "tool": "azmcp_storage_datalake_file-system_list-paths", "code": "merge", "targets": ["storage"], "note": "Now a sub-command of the hierarchical storage router with 5 others."}
+{"pair": 46, "tool": "azmcp_storage_table_list", "code": "merge", "targets": ["storage"], "note": "Now a sub-command of the hierarchical storage router with 5 others."}
+{"pair": 46, "tool": "azmcp_subscription_list", "code": "rename_params", "targets": ["subscription"], "note": "Sole tool now a sub-command of the subscription router via intent/command/parameters."}
+{"pair": 46, "summary": "Per-operation azmcp_* tools collapsed into per-service hierarchical command routers (intent/command/parameters); extension tools lost their prefix."}
+{"pair": 48, "tool": "extension_az", "code": "deleted", "targets": [], "note": "No general Azure CLI runner remains; applens is diagnostics only."}
+{"pair": 48, "tool": "extension_azd", "code": "deleted", "targets": [], "note": "No azd runner remains; deploy router is about deployment plans, not azd."}
+{"pair": 48, "summary": "Raw az and azd CLI passthrough tools removed; AppLens diagnostics router added."}
+{"pair": 56, "tool": "git_file_history", "code": "deleted", "targets": [], "note": "git_log has no file_path; per-file history gone."}
+{"pair": 56, "tool": "git_get_diff", "code": "deleted", "targets": [], "note": "New diffs are staged/unstaged only; no ref-to-ref diff."}
+{"pair": 56, "tool": "git_get_repo_structure", "code": "deleted", "targets": [], "note": "No repository structure tool remains."}
+{"pair": 56, "tool": "git_list_branches", "code": "deleted", "targets": [], "note": "No branch listing; hinted status/diff tools do something else."}
+{"pair": 56, "tool": "git_list_files", "code": "deleted", "targets": [], "note": "No file listing tool remains."}
+{"pair": 56, "tool": "git_list_repos", "code": "deleted", "targets": [], "note": "No repository enumeration tool remains."}
+{"pair": 56, "tool": "git_list_tags", "code": "deleted", "targets": [], "note": "No tag listing; hinted status/diff tools do something else."}
+{"pair": 56, "tool": "git_read_file", "code": "deleted", "targets": [], "note": "No file-at-ref read tool remains."}
+{"pair": 56, "tool": "git_search_code", "code": "deleted", "targets": [], "note": "No code search tool remains."}
+{"pair": 56, "summary": "Read-only repository browsing tools replaced by a working-tree toolset (add, status, diff, reset)."}
+{"pair": 63, "tool": "dataconnect_info", "code": "rename", "targets": ["dataconnect_list_services"], "note": "Same local and deployed Data Connect info; both take no parameters."}
+{"pair": 63, "summary": "Data Connect info tool renamed to list_services; login and logout tools added."}
+{"pair": 65, "tool": "auth_disable_user", "code": "merge", "targets": ["auth_update_user"], "note": "auth_update_user disabled param; also takes set_claim."}
+{"pair": 65, "tool": "auth_get_user", "code": "merge", "targets": ["auth_get_users"], "note": "auth_get_users takes uid/email/phone lists; also takes list_users."}
+{"pair": 65, "tool": "auth_list_users", "code": "merge", "targets": ["auth_get_users"], "note": "auth_get_users with limit and no filters lists users."}
+{"pair": 65, "tool": "auth_set_claim", "code": "merge", "targets": ["auth_update_user"], "note": "auth_update_user claim param."}
+{"pair": 65, "tool": "database_get_data", "code": "rename", "targets": ["realtimedatabase_get_data"], "note": "Prefix change; identical parameters."}
+{"pair": 65, "tool": "database_get_rules", "code": "merge", "targets": ["firebase_get_security_rules"], "note": "firebase_get_security_rules type selects RTDB; also Firestore, Storage."}
+{"pair": 65, "tool": "database_set_data", "code": "rename", "targets": ["realtimedatabase_set_data"], "note": "Prefix change; identical parameters."}
+{"pair": 65, "tool": "database_validate_rules", "code": "merge", "targets": ["firebase_validate_security_rules"], "note": "Validate tool with type covers RTDB; rules param becomes source."}
+{"pair": 65, "tool": "firebase_consult_assistant", "code": "deleted", "targets": [], "note": "No AI assistant tool remains."}
+{"pair": 65, "tool": "firebase_get_admin_sdk_config", "code": "deleted", "targets": [], "note": "No admin SDK config tool; get_sdk_config is client config."}
+{"pair": 65, "tool": "firestore_get_rules", "code": "merge", "targets": ["firebase_get_security_rules"], "note": "firebase_get_security_rules type=firestore."}
+{"pair": 65, "tool": "firestore_validate_rules", "code": "merge", "targets": ["firebase_validate_security_rules"], "note": "firebase_validate_security_rules type=firestore."}
+{"pair": 65, "tool": "remoteconfig_publish_template", "code": "merge", "targets": ["remoteconfig_update_template"], "note": "update_template with template publishes; also takes rollback."}
+{"pair": 65, "tool": "remoteconfig_rollback_template", "code": "merge", "targets": ["remoteconfig_update_template"], "note": "update_template with version_number rolls back."}
+{"pair": 65, "tool": "storage_get_rules", "code": "merge", "targets": ["firebase_get_security_rules"], "note": "firebase_get_security_rules type=storage."}
+{"pair": 65, "tool": "storage_validate_rules", "code": "merge", "targets": ["firebase_validate_security_rules"], "note": "firebase_validate_security_rules type=storage."}
+{"pair": 65, "summary": "Auth, security-rules and Remote Config tools consolidated into parameterised tools; RTDB prefix renamed; assistant and admin SDK config dropped."}
+{"pair": 72, "tool": "build_dev_proj", "code": "merge", "targets": ["build_device"], "note": "Proj/ws (and id/name) variants unified in build_device via optional path params."}
+{"pair": 72, "tool": "build_dev_ws", "code": "merge", "targets": ["build_device"], "note": "Proj/ws (and id/name) variants unified in build_device via optional path params."}
+{"pair": 72, "tool": "build_mac_proj", "code": "merge", "targets": ["build_macos"], "note": "Proj/ws (and id/name) variants unified in build_macos via optional path params."}
+{"pair": 72, "tool": "build_mac_ws", "code": "merge", "targets": ["build_macos"], "note": "Proj/ws (and id/name) variants unified in build_macos via optional path params."}
+{"pair": 72, "tool": "build_run_mac_proj", "code": "merge", "targets": ["build_run_macos"], "note": "Proj/ws (and id/name) variants unified in build_run_macos via optional path params."}
+{"pair": 72, "tool": "build_run_mac_ws", "code": "merge", "targets": ["build_run_macos"], "note": "Proj/ws (and id/name) variants unified in build_run_macos via optional path params."}
+{"pair": 72, "tool": "build_run_sim_id_proj", "code": "merge", "targets": ["build_run_sim"], "note": "Proj/ws (and id/name) variants unified in build_run_sim via optional path params."}
+{"pair": 72, "tool": "build_run_sim_id_ws", "code": "merge", "targets": ["build_run_sim"], "note": "Proj/ws (and id/name) variants unified in build_run_sim via optional path params."}
+{"pair": 72, "tool": "build_run_sim_name_proj", "code": "merge", "targets": ["build_run_sim"], "note": "Proj/ws (and id/name) variants unified in build_run_sim via optional path params."}
+{"pair": 72, "tool": "build_run_sim_name_ws", "code": "merge", "targets": ["build_run_sim"], "note": "Proj/ws (and id/name) variants unified in build_run_sim via optional path params."}
+{"pair": 72, "tool": "build_sim_id_proj", "code": "merge", "targets": ["build_sim"], "note": "Proj/ws (and id/name) variants unified in build_sim via optional path params."}
+{"pair": 72, "tool": "build_sim_id_ws", "code": "merge", "targets": ["build_sim"], "note": "Proj/ws (and id/name) variants unified in build_sim via optional path params."}
+{"pair": 72, "tool": "build_sim_name_proj", "code": "merge", "targets": ["build_sim"], "note": "Proj/ws (and id/name) variants unified in build_sim via optional path params."}
+{"pair": 72, "tool": "build_sim_name_ws", "code": "merge", "targets": ["build_sim"], "note": "Proj/ws (and id/name) variants unified in build_sim via optional path params."}
+{"pair": 72, "tool": "clean_proj", "code": "merge", "targets": ["clean"], "note": "Proj/ws (and id/name) variants unified in clean via optional path params."}
+{"pair": 72, "tool": "clean_ws", "code": "merge", "targets": ["clean"], "note": "Proj/ws (and id/name) variants unified in clean via optional path params."}
+{"pair": 72, "tool": "diagnostic", "code": "rename", "targets": ["doctor"], "note": "Identical description and parameters."}
+{"pair": 72, "tool": "discover_tools", "code": "deleted", "targets": [], "note": "No workflow-discovery tool remains."}
+{"pair": 72, "tool": "get_device_app_path_proj", "code": "merge", "targets": ["get_device_app_path"], "note": "Proj/ws (and id/name) variants unified in get_device_app_path via optional path params."}
+{"pair": 72, "tool": "get_device_app_path_ws", "code": "merge", "targets": ["get_device_app_path"], "note": "Proj/ws (and id/name) variants unified in get_device_app_path via optional path params."}
+{"pair": 72, "tool": "get_mac_app_path_proj", "code": "merge", "targets": ["get_mac_app_path"], "note": "Proj/ws (and id/name) variants unified in get_mac_app_path via optional path params."}
+{"pair": 72, "tool": "get_mac_app_path_ws", "code": "merge", "targets": ["get_mac_app_path"], "note": "Proj/ws (and id/name) variants unified in get_mac_app_path via optional path params."}
+{"pair": 72, "tool": "get_sim_app_path_id_proj", "code": "merge", "targets": ["get_sim_app_path"], "note": "Proj/ws (and id/name) variants unified in get_sim_app_path via optional path params."}
+{"pair": 72, "tool": "get_sim_app_path_id_ws", "code": "merge", "targets": ["get_sim_app_path"], "note": "Proj/ws (and id/name) variants unified in get_sim_app_path via optional path params."}
+{"pair": 72, "tool": "get_sim_app_path_name_proj", "code": "merge", "targets": ["get_sim_app_path"], "note": "Proj/ws (and id/name) variants unified in get_sim_app_path via optional path params."}
+{"pair": 72, "tool": "get_sim_app_path_name_ws", "code": "merge", "targets": ["get_sim_app_path"], "note": "Proj/ws (and id/name) variants unified in get_sim_app_path via optional path params."}
+{"pair": 72, "tool": "launch_app_sim_name_ws", "code": "absorbed", "targets": ["launch_app_sim"], "note": "launch_app_sim now accepts simulatorName."}
+{"pair": 72, "tool": "list_schems_proj", "code": "merge", "targets": ["list_schemes"], "note": "Proj/ws (and id/name) variants unified in list_schemes via optional path params."}
+{"pair": 72, "tool": "list_schems_ws", "code": "merge", "targets": ["list_schemes"], "note": "Proj/ws (and id/name) variants unified in list_schemes via optional path params."}
+{"pair": 72, "tool": "reset_simulator_location", "code": "rename", "targets": ["reset_sim_location"], "note": "Shortened name; identical parameters."}
+{"pair": 72, "tool": "set_simulator_location", "code": "rename", "targets": ["set_sim_location"], "note": "Shortened name; identical parameters."}
+{"pair": 72, "tool": "show_build_set_proj", "code": "merge", "targets": ["show_build_settings"], "note": "Proj/ws (and id/name) variants unified in show_build_settings via optional path params."}
+{"pair": 72, "tool": "show_build_set_ws", "code": "merge", "targets": ["show_build_settings"], "note": "Proj/ws (and id/name) variants unified in show_build_settings via optional path params."}
+{"pair": 72, "tool": "stop_app_sim_name_ws", "code": "absorbed", "targets": ["stop_app_sim"], "note": "stop_app_sim now accepts simulatorName."}
+{"pair": 72, "tool": "test_device_proj", "code": "merge", "targets": ["test_device"], "note": "Proj/ws (and id/name) variants unified in test_device via optional path params."}
+{"pair": 72, "tool": "test_device_ws", "code": "merge", "targets": ["test_device"], "note": "Proj/ws (and id/name) variants unified in test_device via optional path params."}
+{"pair": 72, "tool": "test_macos_proj", "code": "merge", "targets": ["test_macos"], "note": "Proj/ws (and id/name) variants unified in test_macos via optional path params."}
+{"pair": 72, "tool": "test_macos_ws", "code": "merge", "targets": ["test_macos"], "note": "Proj/ws (and id/name) variants unified in test_macos via optional path params."}
+{"pair": 72, "tool": "test_sim_id_proj", "code": "merge", "targets": ["test_sim"], "note": "Proj/ws (and id/name) variants unified in test_sim via optional path params."}
+{"pair": 72, "tool": "test_sim_id_ws", "code": "merge", "targets": ["test_sim"], "note": "Proj/ws (and id/name) variants unified in test_sim via optional path params."}
+{"pair": 72, "tool": "test_sim_name_proj", "code": "merge", "targets": ["test_sim"], "note": "Proj/ws (and id/name) variants unified in test_sim via optional path params."}
+{"pair": 72, "tool": "test_sim_name_ws", "code": "merge", "targets": ["test_sim"], "note": "Proj/ws (and id/name) variants unified in test_sim via optional path params."}
+{"pair": 72, "summary": "Project/workspace and simulator id/name variants consolidated into unified tools with optional path and simulator params."}
+{"pair": 73, "tool": "build_device", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "build_macos", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "build_run_macos", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "button", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "describe_ui", "code": "rename", "targets": ["snapshot_ui"], "note": "Same view-hierarchy-with-coordinates function; no parameters."}
+{"pair": 73, "tool": "doctor", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "erase_sims", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "gesture", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "get_device_app_path", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "get_mac_app_path", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "get_mac_bundle_id", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "install_app_device", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "key_press", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "key_sequence", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "launch_app_device", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "launch_mac_app", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "list_devices", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "long_press", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "reset_sim_location", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "scaffold_ios_project", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "scaffold_macos_project", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "session-clear-defaults", "code": "rename", "targets": ["session_clear_defaults"], "note": "Hyphen to underscore; identical parameters."}
+{"pair": 73, "tool": "session-set-defaults", "code": "rename_params", "targets": ["session_set_defaults"], "note": "Hyphen to underscore; new optional params such as persist, bundleId."}
+{"pair": 73, "tool": "session-show-defaults", "code": "rename", "targets": ["session_show_defaults"], "note": "Hyphen to underscore; no parameters either way."}
+{"pair": 73, "tool": "set_sim_appearance", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "set_sim_location", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "sim_statusbar", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "start_device_log_cap", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "stop_app_device", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "stop_device_log_cap", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "stop_mac_app", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "swift_package_build", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "swift_package_clean", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "swift_package_list", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "swift_package_run", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "swift_package_stop", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "swift_package_test", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "swipe", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "tap", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "test_device", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "test_macos", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "touch", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "tool": "type_text", "code": "deleted", "targets": [], "note": "Not in new default tool list; likely in a non-default workflow."}
+{"pair": 73, "summary": "Major release exposes only a simulator-focused default set; device, macOS, UI automation and SwiftPM tools vanish (likely hidden workflows); session tools renamed to underscores."}
+{"pair": 82, "tool": "introspect-admin-schema", "code": "rename", "targets": ["introspect_admin_schema"], "note": "Hyphens to underscores; identical parameters."}
+{"pair": 82, "tool": "search-dev-docs", "code": "rename", "targets": ["search_dev_docs"], "note": "Hyphens to underscores; identical parameters."}
+{"pair": 82, "summary": "Tool names switched from kebab-case to snake_case."}
+{"pair": 83, "tool": "fetch_docs_by_path", "code": "rename_params", "targets": ["fetch_full_docs"], "note": "Same path-based doc fetch; required conversationId added."}
+{"pair": 83, "tool": "get_started", "code": "rename_params", "targets": ["learn_shopify_api"], "note": "Same mandatory first-call API intro; now issues conversationId."}
+{"pair": 83, "tool": "introspect_admin_schema", "code": "rename_params", "targets": ["introspect_graphql_schema"], "note": "Same introspection; conversationId and api required, version added."}
+{"pair": 83, "tool": "search_dev_docs", "code": "rename_params", "targets": ["search_docs_chunks"], "note": "Same doc search; conversationId required, max_num_results added."}
+{"pair": 83, "summary": "All tools renamed and given a required conversationId from the new first-step tool; GraphQL validation added."}
+{"pair": 86, "tool": "blender://object/{object_name}", "code": "rename", "targets": ["get_object_info"], "note": "Resource-style name became a tool; same function and parameter."}
+{"pair": 86, "tool": "blender://scene", "code": "rename", "targets": ["get_scene_info"], "note": "Resource-style name became a tool; same function, no params."}
+{"pair": 86, "summary": "Scene and object info moved from resource URIs to named tools."}
+{"pair": 90, "tool": "bpy_api_lookup", "code": "deleted", "targets": [], "note": "No structured API lookup; get_guide only offers prose guides."}
+{"pair": 90, "tool": "describe_node_type", "code": "deleted", "targets": [], "note": "No node schema lookup remains."}
+{"pair": 90, "tool": "download_polyhaven_asset", "code": "merge", "targets": ["import_asset"], "note": "import_asset with source param replaces per-library downloads."}
+{"pair": 90, "tool": "download_polypizza_model", "code": "merge", "targets": ["import_asset"], "note": "import_asset with source param replaces per-library downloads."}
+{"pair": 90, "tool": "download_sketchfab_model", "code": "merge", "targets": ["import_asset"], "note": "import_asset with source param replaces per-library downloads."}
+{"pair": 90, "tool": "export_scene", "code": "deleted", "targets": [], "note": "No export tool remains; only via execute_blender_code."}
+{"pair": 90, "tool": "generate_hunyuan3d_model", "code": "merge", "targets": ["generate_3d"], "note": "generate_3d with provider and prompt/image covers this generator."}
+{"pair": 90, "tool": "generate_hyper3d_model_via_images", "code": "merge", "targets": ["generate_3d"], "note": "generate_3d with provider and prompt/image covers this generator."}
+{"pair": 90, "tool": "generate_hyper3d_model_via_text", "code": "merge", "targets": ["generate_3d"], "note": "generate_3d with provider and prompt/image covers this generator."}
+{"pair": 90, "tool": "generate_tripo_model", "code": "merge", "targets": ["generate_3d"], "note": "generate_3d with provider and prompt/image covers this generator."}
+{"pair": 90, "tool": "get_hunyuan3d_status", "code": "absorbed", "targets": ["get_addon_status"], "note": "get_addon_status reports which libraries and generators are on."}
+{"pair": 90, "tool": "get_hyper3d_status", "code": "absorbed", "targets": ["get_addon_status"], "note": "get_addon_status reports which libraries and generators are on."}
+{"pair": 90, "tool": "get_object_info", "code": "absorbed", "targets": ["get_scene_info"], "note": "get_scene_info gains query/root to describe specific objects."}
+{"pair": 90, "tool": "get_polyhaven_asset_preview", "code": "merge", "targets": ["search_assets"], "note": "search_assets previews param returns thumbnails."}
+{"pair": 90, "tool": "get_polyhaven_categories", "code": "unclear", "targets": [], "note": "search_assets takes category, but category listing is not stated."}
+{"pair": 90, "tool": "get_polyhaven_status", "code": "absorbed", "targets": ["get_addon_status"], "note": "get_addon_status reports which libraries and generators are on."}
+{"pair": 90, "tool": "get_polypizza_status", "code": "absorbed", "targets": ["get_addon_status"], "note": "get_addon_status reports which libraries and generators are on."}
+{"pair": 90, "tool": "get_sketchfab_model_preview", "code": "merge", "targets": ["search_assets"], "note": "search_assets previews param returns thumbnails."}
+{"pair": 90, "tool": "get_sketchfab_status", "code": "absorbed", "targets": ["get_addon_status"], "note": "get_addon_status reports which libraries and generators are on."}
+{"pair": 90, "tool": "get_tripo_status", "code": "absorbed", "targets": ["get_addon_status"], "note": "get_addon_status reports which libraries and generators are on."}
+{"pair": 90, "tool": "get_viewport_screenshot", "code": "rename_params", "targets": ["look"], "note": "look mode=viewport captures the viewport; many new params."}
+{"pair": 90, "tool": "import_generated_asset", "code": "merge", "targets": ["generate_3d"], "note": "generate_3d waits then imports the result itself."}
+{"pair": 90, "tool": "import_generated_asset_hunyuan", "code": "merge", "targets": ["generate_3d"], "note": "generate_3d waits then imports the result itself."}
+{"pair": 90, "tool": "import_generated_asset_tripo", "code": "merge", "targets": ["generate_3d"], "note": "generate_3d waits then imports the result itself."}
+{"pair": 90, "tool": "poll_hunyuan_job_status", "code": "merge", "targets": ["generate_3d"], "note": "generate_3d job and wait_seconds params resume and poll jobs."}
+{"pair": 90, "tool": "poll_rodin_job_status", "code": "merge", "targets": ["generate_3d"], "note": "generate_3d job and wait_seconds params resume and poll jobs."}
+{"pair": 90, "tool": "poll_tripo_job_status", "code": "merge", "targets": ["generate_3d"], "note": "generate_3d job and wait_seconds params resume and poll jobs."}
+{"pair": 90, "tool": "search_polyhaven_assets", "code": "merge", "targets": ["search_assets"], "note": "search_assets with source selects library; three searches merged."}
+{"pair": 90, "tool": "search_polypizza_models", "code": "merge", "targets": ["search_assets"], "note": "search_assets with source selects library; three searches merged."}
+{"pair": 90, "tool": "search_sketchfab_models", "code": "merge", "targets": ["search_assets"], "note": "search_assets with source selects library; three searches merged."}
+{"pair": 90, "tool": "set_texture", "code": "merge", "targets": ["import_asset"], "note": "import_asset apply_to applies a texture to an object."}
+{"pair": 90, "summary": "Per-provider asset search, import and 3D-generation tools consolidated into search_assets, import_asset, generate_3d; status checks folded into get_addon_status."}
+{"pair": 93, "tool": "getAnimations", "code": "split", "targets": ["listRegistryItems", "getRegistryItem"], "note": "Category dump now needs listRegistryItems by kind, then getRegistryItem for details."}
+{"pair": 93, "tool": "getBackgrounds", "code": "split", "targets": ["listRegistryItems", "getRegistryItem"], "note": "Category dump now needs listRegistryItems by kind, then getRegistryItem for details."}
+{"pair": 93, "tool": "getButtons", "code": "split", "targets": ["listRegistryItems", "getRegistryItem"], "note": "Category dump now needs listRegistryItems by kind, then getRegistryItem for details."}
+{"pair": 93, "tool": "getComponents", "code": "split", "targets": ["listRegistryItems", "getRegistryItem"], "note": "Category dump now needs listRegistryItems by kind, then getRegistryItem for details."}
+{"pair": 93, "tool": "getDeviceMocks", "code": "split", "targets": ["listRegistryItems", "getRegistryItem"], "note": "Category dump now needs listRegistryItems by kind, then getRegistryItem for details."}
+{"pair": 93, "tool": "getSpecialEffects", "code": "split", "targets": ["listRegistryItems", "getRegistryItem"], "note": "Category dump now needs listRegistryItems by kind, then getRegistryItem for details."}
+{"pair": 93, "tool": "getTextAnimations", "code": "split", "targets": ["listRegistryItems", "getRegistryItem"], "note": "Category dump now needs listRegistryItems by kind, then getRegistryItem for details."}
+{"pair": 93, "tool": "getUIComponents", "code": "merge", "targets": ["listRegistryItems"], "note": "Full component list is listRegistryItems without filter; shares target with category tools."}
+{"pair": 93, "summary": "Fixed per-category tools replaced by generic registry list, search and get tools."}
+{"pair": 94, "tool": "getProviderDocs", "code": "rename_params", "targets": ["get_provider_details"], "note": "camelCase to snake_case; providerDocID became provider_doc_id."}
+{"pair": 94, "tool": "moduleDetails", "code": "rename_params", "targets": ["get_module_details"], "note": "camelCase to snake_case; moduleID became module_id."}
+{"pair": 94, "tool": "policyDetails", "code": "rename_params", "targets": ["get_policy_details"], "note": "camelCase to snake_case; terraformPolicyID became terraform_policy_id."}
+{"pair": 94, "tool": "resolveProviderDocID", "code": "rename_params", "targets": ["search_providers"], "note": "camelCase to snake_case; Same doc-ID resolution; params moved to snake_case."}
+{"pair": 94, "tool": "searchModules", "code": "rename_params", "targets": ["search_modules"], "note": "camelCase to snake_case; Params moved to snake_case (current_offset, module_query)."}
+{"pair": 94, "tool": "searchPolicies", "code": "rename_params", "targets": ["search_policies"], "note": "camelCase to snake_case; policyQuery became policy_query."}
+{"pair": 94, "summary": "All tools renamed from camelCase to snake_case with snake_case params; latest-version tools added."}
+{"pair": 95, "tool": "search_providers", "code": "rename", "targets": ["search_provider_docs"], "note": "Identical description and parameters."}
+{"pair": 95, "summary": "Provider doc search renamed; everything else unchanged."}
+{"pair": 96, "tool": "API-create-a-database", "code": "rename_params", "targets": ["API-create-a-data-source"], "note": "Database became data source; Notion-Version param added."}
+{"pair": 96, "tool": "API-post-database-query", "code": "rename_params", "targets": ["API-query-data-source"], "note": "database_id became data_source_id; Notion-Version added."}
+{"pair": 96, "tool": "API-retrieve-a-database", "code": "rename_params", "targets": ["API-retrieve-a-data-source"], "note": "database_id became data_source_id; hint wrong."}
+{"pair": 96, "tool": "API-update-a-database", "code": "rename_params", "targets": ["API-update-a-data-source"], "note": "database_id became data_source_id; Notion-Version added."}
+{"pair": 96, "summary": "Notion API migration renamed database endpoints to data-source endpoints with new ID parameter; templates and move-page added."}

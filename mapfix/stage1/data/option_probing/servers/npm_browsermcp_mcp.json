@@ -1,0 +1,2066 @@
+{
+ "server": "npm:@browsermcp/mcp",
+ "stage": "stage2",
+ "version": "2.0.0",
+ "notes": [],
+ "updates": [
+  {
+   "from": "0.1.3",
+   "to": "2.0.0",
+   "dropped": 12,
+   "still_missing": 12
+  }
+ ],
+ "removed_names": [
+  "browser_click",
+  "browser_get_console_logs",
+  "browser_go_back",
+  "browser_go_forward",
+  "browser_hover",
+  "browser_navigate",
+  "browser_press_key",
+  "browser_screenshot",
+  "browser_select_option",
+  "browser_snapshot",
+  "browser_type",
+  "browser_wait"
+ ],
+ "fetch_failures": [],
+ "argset": [],
+ "default_tools": [
+  "browser"
+ ],
+ "default_network": "offline",
+ "removed_back_by_default_start": [],
+ "candidates_total": 22,
+ "candidates_history": 21,
+ "cut": [
+  {
+   "setting": "arg:--url",
+   "sources": [
+    "history 0.1.3->2.0.0",
+    "newest"
+   ],
+   "history": 1
+  }
+ ],
+ "cut_count": 1,
+ "accepted_by_no_start": [
+  "arg:--caps",
+  "arg:--stderr",
+  "arg:--full",
+  "arg:--body",
+  "arg:--button",
+  "arg:--config",
+  "arg:--depth",
+  "arg:--double",
+  "arg:--errors",
+  "arg:--gone",
+  "arg:--max",
+  "arg:--modifiers",
+  "arg:--slowly",
+  "arg:--static",
+  "arg:--submit",
+  "arg:--text",
+  "arg:--timeout",
+  "arg:--no"
+ ],
+ "status": "ok",
+ "switches": [],
+ "primary": null,
+ "starts": 112,
+ "starts_new": 111,
+ "settings_tested": 21,
+ "responsive": [],
+ "candidates_log": [
+  {
+   "setting": "arg:--caps",
+   "sources": [
+    "help",
+    "history 0.1.3->2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "close",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "cdp",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "mcp-server-browsermcp",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_get_console_logs",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:BROWSER_MCP_EXTENSION_IDS",
+   "sources": [
+    "history 0.1.3->2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env",
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "daemon.starting.json",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "daemon.log",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "hello",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "welcome",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "bin",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "marketing",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "bjfgambnhccakkhmkepdoekmckoijdlc",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "extension.config.ts",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "crypto",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "http",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "ws",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "localhost",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_click",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_get_console_logs",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:BROWSER_MCP_HOME",
+   "sources": [
+    "history 0.1.3->2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-env",
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "win32",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "daemon.json",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browsermcp",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "identity.json",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "daemon.starting.json",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "daemon.log",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "bin",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "marketing",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "bridge.test.ts",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "integration.test.ts",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fs",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "os",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "path",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_click",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_get_console_logs",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--stderr",
+   "sources": [
+    "history 0.1.3->2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "bin",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "marketing",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browsermcp-daemon",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_get_console_logs",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:RELAY_PORTS",
+   "sources": [
+    "history 0.1.3->2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "daemon.json",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browsermcp",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "browser_click",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_get_console_logs",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--full",
+   "sources": [
+    "history 0.1.3->2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "body",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "screenshot",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "eval",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_get_console_logs",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--body",
+   "sources": [
+    "history 0.1.3->2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "pending",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "request",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "styles",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_get_console_logs",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--button",
+   "sources": [
+    "history 0.1.3->2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "left",
+     "source": "code-list",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "right",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "middle",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_get_console_logs",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--config",
+   "sources": [
+    "history 0.1.3->2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "module",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "mcp-server-browsermcp",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "dist",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "playwright-core",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "workspace:*",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_get_console_logs",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--depth",
+   "sources": [
+    "history 0.1.3->2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "ref",
+     "source": "code-compare",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "new",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "select",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "close",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "hover",
+     "source": "code-list",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "drag",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "upload",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "dialog",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "console",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "errors",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "requests",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "request",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "styles",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "cdp",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "ai",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "snapshot",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "find",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_get_console_logs",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--double",
+   "sources": [
+    "history 0.1.3->2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "back",
+     "source": "code-compare",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "forward",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "reload",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "about:blank",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "commit",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "click",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "left",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "right",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_get_console_logs",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--errors",
+   "sources": [
+    "history 0.1.3->2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "error",
+     "source": "code-compare",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "console",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_get_console_logs",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--gone",
+   "sources": [
+    "history 0.1.3->2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "filechooser",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "wait",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_get_console_logs",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--max",
+   "sources": [
+    "history 0.1.3->2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "snapshot",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "find",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_get_console_logs",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--modifiers",
+   "sources": [
+    "history 0.1.3->2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "left",
+     "source": "code-list",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "right",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "middle",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "hover",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_get_console_logs",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--slowly",
+   "sources": [
+    "history 0.1.3->2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "type",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_get_console_logs",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--static",
+   "sources": [
+    "history 0.1.3->2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "errors",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "requests",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_get_console_logs",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--submit",
+   "sources": [
+    "history 0.1.3->2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fill",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "type",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "button",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "css",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "hover",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "drag",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "upload",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "dialog",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "console",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_get_console_logs",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--text",
+   "sources": [
+    "history 0.1.3->2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "hover",
+     "source": "code-list",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "drag",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "upload",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "dialog",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "console",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "errors",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "requests",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "request",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "styles",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "cdp",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "filechooser",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "wait",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "css",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_get_console_logs",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--timeout",
+   "sources": [
+    "history 0.1.3->2.0.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_get_console_logs",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--no",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser",
+     "source": "removed-prefix",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "module",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "mcp-server-browsermcp",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "dist",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "playwright-core",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "browser_click,browser_get_console_logs,browser_go_back,browser_go_forward,browser_hover,browser_navigate,browser_press_key,browser_screenshot,browser_select_option,browser_snapshot,browser_type,browser_wait",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "browser_click",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "browser_get_console_logs",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  }
+ ],
+ "removed_back": [],
+ "seconds": 83
+}

@@ -1,0 +1,741 @@
+{
+ "server": "npm:@notionhq/notion-mcp-server",
+ "stage": "stage2",
+ "version": "2.5.2",
+ "notes": [],
+ "updates": [
+  {
+   "from": "1.9.1",
+   "to": "2.0.0",
+   "dropped": 4,
+   "still_missing": 3
+  }
+ ],
+ "removed_names": [
+  "API-create-a-database",
+  "API-post-database-query",
+  "API-update-a-database"
+ ],
+ "fetch_failures": [],
+ "argset": [],
+ "default_tools": [
+  "API-create-a-comment",
+  "API-create-a-data-source",
+  "API-delete-a-block",
+  "API-get-block-children",
+  "API-get-self",
+  "API-get-user",
+  "API-get-users",
+  "API-list-data-source-templates",
+  "API-move-page",
+  "API-patch-block-children",
+  "API-patch-page",
+  "API-post-page",
+  "API-post-search",
+  "API-query-data-source",
+  "API-retrieve-a-block",
+  "API-retrieve-a-comment",
+  "API-retrieve-a-data-source",
+  "API-retrieve-a-database",
+  "API-retrieve-a-page",
+  "API-retrieve-a-page-property",
+  "API-retrieve-page-markdown",
+  "API-update-a-block",
+  "API-update-a-data-source",
+  "API-update-page-markdown"
+ ],
+ "default_network": "offline",
+ "removed_back_by_default_start": [],
+ "candidates_total": 8,
+ "candidates_history": 0,
+ "cut": [],
+ "cut_count": 0,
+ "accepted_by_no_start": [],
+ "status": "ok",
+ "switches": [],
+ "primary": null,
+ "starts": 37,
+ "starts_new": 36,
+ "settings_tested": 8,
+ "responsive": [],
+ "candidates_log": [
+  {
+   "setting": "env:OPENAPI_MCP_HEADERS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env",
+    "doc-env",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "replace_content",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "update_content",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "claude_desktop_config.json",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "settings.json",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "ntn_****",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "file-upload",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "parser",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "API-create-a-database,API-post-database-query,API-update-a-database",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "API-create-a-database",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "API-post-database-query",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:DEBUG",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "debug",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "u",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "env",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "tty",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "util",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "tty_wrap",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "fs",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "net",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "pipe",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "API-create-a-database,API-post-database-query,API-update-a-database",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "API-create-a-database",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "API-post-database-query",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:DEBUG_FD",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "util",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "colors",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "API-create-a-database,API-post-database-query,API-update-a-database",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "API-create-a-database",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "API-post-database-query",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:DEBUG_MIME",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "asf",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "asx",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "mng",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "vob",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "wm",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "wmv",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "wmx",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "wvx",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "avi",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "movie",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "smv",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "ice",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "path",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "fs",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "API-create-a-database,API-post-database-query,API-update-a-database",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "API-create-a-database",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "API-post-database-query",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--p",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "patch",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "minor",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "major",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "package.json",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "main",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "close",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "localhost",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "API-create-a-database,API-post-database-query,API-update-a-database",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "API-create-a-database",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "API-post-database-query",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:BASE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "localhost",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "stdio",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "http",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "API-create-a-database,API-post-database-query,API-update-a-database",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "API-create-a-database",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "API-post-database-query",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:NO_DEPRECATION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "deprecation",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "API-create-a-database,API-post-database-query,API-update-a-database",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "API-create-a-database",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "API-post-database-query",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:TRACE_DEPRECATION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "deprecation",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "API-create-a-database,API-post-database-query,API-update-a-database",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "API-create-a-database",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "API-post-database-query",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  }
+ ],
+ "removed_back": [],
+ "seconds": 106
+}

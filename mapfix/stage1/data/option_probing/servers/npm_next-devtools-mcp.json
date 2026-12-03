@@ -1,0 +1,473 @@
+{
+ "server": "npm:next-devtools-mcp",
+ "stage": "stage2",
+ "version": "0.4.0",
+ "notes": [],
+ "updates": [
+  {
+   "from": "0.0.12",
+   "to": "0.1.0",
+   "dropped": 1,
+   "still_missing": 1
+  },
+  {
+   "from": "0.3.4",
+   "to": "0.3.5",
+   "dropped": 1,
+   "still_missing": 1
+  },
+  {
+   "from": "0.3.10",
+   "to": "0.4.0",
+   "dropped": 3,
+   "still_missing": 3
+  }
+ ],
+ "removed_names": [
+  "enable_cache_components",
+  "init",
+  "nextjs_runtime",
+  "playwright",
+  "upgrade_nextjs_16"
+ ],
+ "fetch_failures": [
+  {
+   "update": "0.0.12->0.1.0",
+   "reason": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+  },
+  {
+   "update": "0.3.4->0.3.5",
+   "reason": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+  }
+ ],
+ "argset": [],
+ "default_tools": [
+  "browser_eval",
+  "nextjs_call",
+  "nextjs_docs",
+  "nextjs_index"
+ ],
+ "default_network": "offline",
+ "removed_back_by_default_start": [],
+ "candidates_total": 4,
+ "candidates_history": 1,
+ "cut": [],
+ "cut_count": 0,
+ "accepted_by_no_start": [],
+ "status": "ok",
+ "switches": [],
+ "primary": null,
+ "starts": 22,
+ "starts_new": 21,
+ "settings_tested": 4,
+ "responsive": [],
+ "candidates_log": [
+  {
+   "setting": "arg:--full",
+   "sources": [
+    "history 0.3.10->0.4.0",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "topic",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "project_path",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "agent-browser",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "task",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "next-devtools-mcp",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "nextjs_docs",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "browser_eval",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "enable_cache_components,init,nextjs_runtime,playwright,upgrade_nextjs_16",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "enable_cache_components",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "init",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:NEXT_TELEMETRY_DISABLED",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env",
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "telemetry-id",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "telemetry-salt",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "mcp.log",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "nextjs_index",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "nextjs_call",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "event-queue",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "flush-events",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "logger",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "mcp-telemetry-tracker",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "telemetry-dir",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "telemetry-events",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "telemetry-storage",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "content-type",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "enable_cache_components,init,nextjs_runtime,playwright,upgrade_nextjs_16",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "enable_cache_components",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "init",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:NEXT_DEVTOOLS_HOST",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "https",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "pid-port",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "child_process",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "util",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "undici",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "localhost",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "enable_cache_components,init,nextjs_runtime,playwright,upgrade_nextjs_16",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "enable_cache_components",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "init",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:ERR_MODULE_NOT_FOUND",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "telemetry-id",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "telemetry-salt",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "mcp.log",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "nextjs_index",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "nextjs_call",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "browser_eval",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "nextjs_docs",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "enable_cache_components,init,nextjs_runtime,playwright,upgrade_nextjs_16",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "enable_cache_components",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "init",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  }
+ ],
+ "removed_back": [],
+ "seconds": 266
+}

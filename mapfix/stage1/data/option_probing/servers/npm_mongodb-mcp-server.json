@@ -1,0 +1,1989 @@
+{
+ "server": "npm:mongodb-mcp-server",
+ "stage": "stage2",
+ "version": "3.1.0",
+ "notes": [],
+ "updates": [
+  {
+   "from": "0.0.4",
+   "to": "0.1.1",
+   "dropped": 10,
+   "still_missing": 10
+  }
+ ],
+ "removed_names": [
+  "atlas-create-access-list",
+  "atlas-create-db-user",
+  "atlas-create-free-cluster",
+  "atlas-create-project",
+  "atlas-inspect-access-list",
+  "atlas-inspect-cluster",
+  "atlas-list-clusters",
+  "atlas-list-db-users",
+  "atlas-list-orgs",
+  "atlas-list-projects"
+ ],
+ "fetch_failures": [],
+ "argset": [],
+ "default_tools": [
+  "aggregate",
+  "aggregate-db",
+  "collection-indexes",
+  "collection-schema",
+  "collection-storage-size",
+  "connect",
+  "count",
+  "create-collection",
+  "create-index",
+  "db-stats",
+  "delete-many",
+  "disconnect",
+  "drop-collection",
+  "drop-database",
+  "drop-index",
+  "explain",
+  "export",
+  "find",
+  "insert-many",
+  "list-collections",
+  "list-connections",
+  "list-databases",
+  "list-knowledge-sources",
+  "mongodb-logs",
+  "rename-collection",
+  "search-knowledge",
+  "update-many"
+ ],
+ "default_network": "offline",
+ "removed_back_by_default_start": [],
+ "candidates_total": 51,
+ "candidates_history": 3,
+ "cut": [
+  {
+   "setting": "env:MDB_MCP_HTTP_PORT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MDB_MCP_HTTP_RESPONSE_TYPE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MDB_MCP_IDLE_TIMEOUT_MS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MDB_MCP_INDEX_CHECK",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MDB_MCP_LOGGERS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MDB_MCP_MAX_ACTIVE_CONNECTIONS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MDB_MCP_MAX_BYTES_PER_QUERY",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MDB_MCP_MAX_DOCUMENTS_PER_QUERY",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MDB_MCP_MAX_SESSIONS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MDB_MCP_MAX_TIME_M_S",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MDB_MCP_MCP_CLIENT_LOG_LEVEL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MDB_MCP_MONITORING_SERVER_HOST",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MDB_MCP_MONITORING_SERVER_PORT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MDB_MCP_NOTIFICATION_TIMEOUT_MS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MDB_MCP_QUERY_COUNT_MAX_TIME_MS_CAP",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MDB_MCP_TRANSPORT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "arg:--tls",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MDB_MCP_API_CLIENT_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MDB_MCP_CONFIG",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MDB_MCP_CONNECTION_STRING",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:MDB_MCP_LOG_PATH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  }
+ ],
+ "cut_count": 21,
+ "accepted_by_no_start": [
+  "env:MDB_MCP_TELEMETRY",
+  "env:MDB_MCP_CONNECTION_SCOPE",
+  "env:MDB_MCP_MONITORING_SERVER_FEATURES",
+  "env:MDB_MCP_PREVIEW_FEATURES",
+  "env:MDB_MCP_AGGREGATION_COUNT_MAX_TIME_MS_CAP",
+  "env:MDB_MCP_ASSISTANT_BASE_URL",
+  "env:MDB_MCP_ATLAS_TEMPORARY_DATABASE_USER_LIFETIME_MS",
+  "env:MDB_MCP_CONNECTION_IDLE_TIMEOUT_MS",
+  "env:MDB_MCP_ELICITATION_TIMEOUT_MS",
+  "env:MDB_MCP_EVICTION_IDLE_GRACE_M_S",
+  "env:MDB_MCP_EXPORT_CLEANUP_INTERVAL_MS",
+  "env:MDB_MCP_EXPORT_TIMEOUT_MS",
+  "env:MDB_MCP_HEALTH_CHECK_HOST",
+  "env:MDB_MCP_HEALTH_CHECK_PORT",
+  "env:MDB_MCP_HTTP_BODY_LIMIT"
+ ],
+ "status": "ok",
+ "switches": [],
+ "primary": null,
+ "starts": 106,
+ "starts_new": 105,
+ "settings_tested": 30,
+ "responsive": [
+  "env:MDB_MCP_READ_ONLY",
+  "env:MDB_MCP_DRY_RUN"
+ ],
+ "candidates_log": [
+  {
+   "setting": "env:DO_NOT_TRACK",
+   "sources": [
+    "history 0.0.4->0.1.1",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "telemetry",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_TELEMETRY",
+   "sources": [
+    "history 0.0.4->0.1.1",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "telemetry",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_READ_ONLY",
+   "sources": [
+    "history 0.0.4->0.1.1",
+    "newest"
+   ],
+   "history": 1,
+   "evidence": [
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 9
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_ALLOW_REQUEST_OVERRIDES",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_CONFIRMATION_REQUIRED_TOOLS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_CONNECTION_SCOPE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_DISABLED_TOOLS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "atlas",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mongodb",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "create",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "update",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "delete",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "collectionSchema",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_DISABLE_SERVER_SIDE_JS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_DISABLE_UNTRUSTED_DATA_WARNING",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_EXTERNALLY_MANAGED_SESSIONS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_MONITORING_SERVER_FEATURES",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_PREVIEW_FEATURES",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "feature1",
+     "source": "doc",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "feature2",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:CLIENT_ID",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mongodb-atlas-mcp-remote",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MCP_SERVER_LIBRARY",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "aggregate",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "aggregate-db",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "collection-indexes",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "collection-schema",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "collection-storage-size",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "global",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_AGGREGATION_COUNT_MAX_TIME_MS_CAP",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_ASSISTANT_BASE_URL",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "init_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "init_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "init_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_ATLAS_TEMPORARY_DATABASE_USER_LIFETIME_MS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_CONNECTION_IDLE_TIMEOUT_MS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_DANGEROUS_HOST_BINDING",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "global",
+     "source": "doc",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "mcp-session-id",
+     "source": "doc",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_DRY_RUN",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_ELICITATION_TIMEOUT_MS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_EVICTION_IDLE_GRACE_M_S",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_EXPORTS_PATH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_EXPORT_CLEANUP_INTERVAL_MS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_EXPORT_TIMEOUT_MS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_HEALTH_CHECK_HOST",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_HEALTH_CHECK_PORT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_HTTP_BODY_LIMIT",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_HTTP_HEADERS",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:MDB_MCP_HTTP_HOST",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "doc",
+    "doc-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-access-list,atlas-create-db-user,atlas-create-free-cluster,atlas-create-project,atlas-inspect-access-list,atlas-inspect-cluster,atlas-list-clusters,atlas-list-db-users,atlas-list-orgs,atlas-list-projects",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "atlas-create-access-list",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "atlas-create-db-user",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  }
+ ],
+ "removed_back": [],
+ "seconds": 296
+}

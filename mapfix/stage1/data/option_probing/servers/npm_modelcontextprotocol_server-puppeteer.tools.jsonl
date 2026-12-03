@@ -1,0 +1,1 @@
+{"server": "npm:@modelcontextprotocol/server-puppeteer", "version": "2025.5.12", "label": "default", "env": {}, "args": [], "status": "ok", "network": "offline", "tools": ["puppeteer_click", "puppeteer_evaluate", "puppeteer_fill", "puppeteer_hover", "puppeteer_navigate", "puppeteer_screenshot", "puppeteer_select"]}

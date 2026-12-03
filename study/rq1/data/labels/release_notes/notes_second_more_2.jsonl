@@ -1,0 +1,41 @@
+{"file": "npm_firecrawl-mcp_1.12.0_2.0.0.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Only 'Updated to Firecrawl v2 API and added Streamable HTTP'; no tool removal mentioned."}
+{"file": "npm_firecrawl-mcp_1.7.2_1.8.0.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "Empty body, no notes found."}
+{"file": "npm_firecrawl-mcp_3.19.1_3.20.0.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "Empty body, no notes found."}
+{"file": "npm_firecrawl-mcp_3.27.1_3.27.2.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "Empty body, no notes found."}
+{"file": "npm_magicuidesign_mcp_1.0.6_2.0.0.md", "notice": "generic", "migration": "no", "breaking_label": "no", "note": "'remove hardcoded category layer from the MCP server'; category tools not named, no explicit replacement guidance."}
+{"file": "npm_mastra_mcp-docs-server_1.0.2_1.1.0.md", "notice": "named", "migration": "no", "breaking_label": "no", "note": "'Removed tools that sourced content from: Blog, Package changelog, Examples' maps to all three tools."}
+{"file": "npm_modelcontextprotocol_server-puppeteer_0.1.0_0.2.0.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "Empty body, no notes found."}
+{"file": "npm_next-devtools-mcp_0.0.12_0.1.0.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "Empty body, no notes found."}
+{"file": "npm_next-devtools-mcp_0.3.10_0.4.0.md", "notice": "named", "migration": "yes", "breaking_label": "no", "note": "'Removed the init, upgrade_nextjs_16, and enable_cache_components tools'; workflows now ship as agent skills; migration guide."}
+{"file": "npm_next-devtools-mcp_0.3.4_0.3.5.md", "notice": "generic", "migration": "no", "breaking_label": "no", "note": "'combining server and tool listing' implies merge; nextjs_runtime not named."}
+{"file": "npm_notionhq_notion-mcp-server_1.9.1_2.0.0.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "Empty body, no notes found."}
+{"file": "npm_nx-mcp_0.20.0_0.21.0.md", "notice": "generic", "migration": "no", "breaking_label": "no", "note": "'switch default behaviour of nx-mcp to have minimal tools'; removed tools not named, no flag given."}
+{"file": "npm_nx-mcp_0.5.0_0.6.0.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "Empty body, no notes found."}
+{"file": "npm_shopify_dev-mcp_1.0.1_1.0.2.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "Empty body, no notes found."}
+{"file": "npm_shopify_dev-mcp_1.1.0_1.2.0.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "Empty body, no notes found."}
+{"file": "npm_shopify_dev-mcp_1.11.0_1.12.0.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "Empty body, no notes found."}
+{"file": "npm_shopify_dev-mcp_1.15.4_1.16.0.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "Empty body, no notes found."}
+{"file": "npm_supabase_mcp-server-supabase_0.1.2_0.2.0.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Notes cover SDK v2 migration only; BREAKING label is about peer dependency, not enable_branching."}
+{"file": "npm_supabase_mcp-server-supabase_0.5.8_0.5.9.md", "notice": "named", "migration": "yes", "breaking_label": "no", "note": "'Replace get_anon_key with get_publishable_keys'."}
+{"file": "npm_supabase_mcp-server-supabase_0.9.0_0.10.0.md", "notice": "generic", "migration": "no", "breaking_label": "yes", "note": "'hide tools from tools/list'; get_logs not named; BREAKING on 'add query_logs tool', no explicit replacement."}
+{"file": "npm_task-master-ai_0.33.0_0.34.0.md", "notice": "named", "migration": "no", "breaking_label": "no", "note": "'Deprecated generate command' names the single removed tool; no alternative given."}
+{"file": "npm_task-master-ai_0.37.1_0.37.2.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Notes cover login fix and branch prefix only; no tool removal mentioned."}
+{"file": "npm_tavily-mcp_0.2.12_0.2.13.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "Empty body, no notes found."}
+{"file": "npm_upstash_context7-mcp_1.0.0_1.0.1.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Only 'Updated dependencies'; nothing about tools."}
+{"file": "npm_upstash_context7-mcp_1.0.33_2.0.0.md", "notice": "named", "migration": "yes", "breaking_label": "yes", "note": "Breaking Changes: 'Removed get-library-docs tool, replaced with new query-docs tool'."}
+{"file": "npm_xcodebuildmcp_1.0.2_1.1.0.md", "notice": "generic", "migration": "no", "breaking_label": "no", "note": "'Separate tools for iOS and macOS builds' implies split; removed tools not named, no mapping."}
+{"file": "npm_xcodebuildmcp_1.8.0_1.9.0.md", "notice": "generic", "migration": "yes", "breaking_label": "no", "note": "'Changed get_ios_bundle_id to get_app_bundle_id'; other tools only 'updated to be platform-agnostic'."}
+{"file": "pypi_blender-mcp_0.1.1_1.0.0.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "Empty body, no notes found."}
+{"file": "pypi_blender-mcp_1.0.2_1.1.0.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "Empty body, no notes found."}
+{"file": "pypi_blender-mcp_1.1.2_1.1.3.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "Empty body, no notes found."}
+{"file": "pypi_blender-mcp_1.8.1_1.8.2.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "Empty body, no notes found."}
+{"file": "pypi_blender-mcp_2.0.0_mcp-for-blender-2.1.7_2.0.0_mcp-for-blender-2.1.8.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "Empty body, no notes found."}
+{"file": "pypi_mcp-server-git_2025.7.1_2025.9.25.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Only lists updated packages; git_init removal not mentioned."}
+{"file": "npm_playwright_mcp_0.0.9_0.0.10.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Commit list ('group tools', 'capabilities argument') never says tools removed or disabled by default."}
+{"file": "npm_mongodb-mcp-server_0.0.4_0.1.1.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Six PR lists; only connect tool disabled/re-added; nothing says atlas-* tools removed or hidden."}
+{"file": "npm_playwright_mcp_0.0.68_0.0.69.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Lists new tools, improvements and fixes; browser_install removal not mentioned."}
+{"file": "npm_playwright_mcp_0.0.81_0.0.82.md", "notice": "named", "migration": "yes", "breaking_label": "no", "note": "webmcp_<tool> tools replace browser_webmcp_list / browser_webmcp_call, which are no longer exposed."}
+{"file": "npm_playwright_1.58.2_1.59.0.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Library release notes; Breaking Changes cover macOS 14, ct-svelte, junit; MCP tools not mentioned."}
+{"file": "npm_playwright_1.59.1_1.60.0.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Library notes; Breaking Changes list deprecated APIs only; browser_run_code not mentioned."}
+{"file": "npm_xcodebuildmcp_1.15.1_2.0.0.md", "notice": "generic", "migration": "yes", "breaking_label": "no", "note": "'Simulator tools are now the default workflow'; tools unnamed; enabledWorkflows config setting shown."}
+{"file": "npm_xcodebuildmcp_2.3.2_2.5.0.md", "notice": "named", "migration": "yes", "breaking_label": "yes", "note": "Breaking: standalone log-capture tools (all three named) removed; use build_run_sim or launch_app_sim."}

@@ -1,0 +1,2734 @@
+{
+ "server": "npm:nx-mcp",
+ "stage": "stage2",
+ "version": "0.25.0",
+ "notes": [],
+ "updates": [
+  {
+   "from": "0.5.0",
+   "to": "0.6.0",
+   "dropped": 2,
+   "still_missing": 2
+  },
+  {
+   "from": "0.20.0",
+   "to": "0.21.0",
+   "dropped": 6,
+   "still_missing": 6
+  }
+ ],
+ "removed_names": [
+  "nx_available_plugins",
+  "nx_current_running_task_output",
+  "nx_current_running_tasks_details",
+  "nx_generator_schema",
+  "nx_generators",
+  "nx_project_details",
+  "nx_workspace",
+  "nx_workspace_path"
+ ],
+ "fetch_failures": [
+  {
+   "update": "0.5.0->0.6.0",
+   "reason": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+  }
+ ],
+ "argset": [],
+ "default_tools": [
+  "nx_docs"
+ ],
+ "default_network": "offline",
+ "removed_back_by_default_start": [],
+ "candidates_total": 35,
+ "candidates_history": 1,
+ "cut": [
+  {
+   "setting": "env:TRACE_DEPRECATION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:YARGS_MIN_NODE_VERSION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:YARN_IS_TEST_ENV",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:YARN_ZIP_DATA_EPILOGUE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  },
+  {
+   "setting": "env:ZSH_NAME",
+   "sources": [
+    "newest"
+   ],
+   "history": 0
+  }
+ ],
+ "cut_count": 5,
+ "accepted_by_no_start": [
+  "arg:--get-yargs-completions"
+ ],
+ "status": "ok",
+ "switches": [],
+ "primary": null,
+ "starts": 158,
+ "starts_new": 157,
+ "settings_tested": 30,
+ "responsive": [
+  "arg:--tools"
+ ],
+ "candidates_log": [
+  {
+   "setting": "arg:--resume",
+   "sources": [
+    "history 0.20.0->0.21.0"
+   ],
+   "history": 1,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "text",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--tools",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "http",
+     "source": "code-compare",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "port",
+     "source": "code-near",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "p",
+     "source": "code-near",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "tools",
+     "source": "code-near",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "t",
+     "source": "code-near",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "cloud_*",
+     "source": "code-near",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "array",
+     "source": "code-near",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "minimal",
+     "source": "code-near",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "status": "list_error",
+     "gained": 0,
+     "lost": null
+    }
+   ]
+  },
+  {
+   "setting": "arg:--debug",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--disable",
+   "sources": [
+    "help"
+   ],
+   "history": 0,
+   "evidence": [
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--minimal",
+   "sources": [
+    "help",
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc",
+    "help"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "http",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "stdio",
+     "source": "code-compare",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "tools",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "t",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "cloud_*",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "array",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "minimal",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "sse",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--allow-empty-coverage",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "dts-check",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "standard",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "test:coverage",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "standard-version",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "git",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "dotenv",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "env",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "environment",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "variables",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "config",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "settings",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--debugLogs",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "port",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "p",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "tools",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "t",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "cloud_*",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "array",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "minimal",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--disableTelemetry",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "stdio",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "sse",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "http",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "w",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "transport",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "port",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "p",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "tools",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "t",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--package-lock-only",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "main",
+     "source": "directory",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "package",
+     "source": "directory",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "lerna",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "package.json",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "lerna.json",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "npx",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "path",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--show-full-coverage",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "dts-check",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "standard",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "test:coverage",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "standard-version",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "git",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "dotenv",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "env",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "environment",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "variables",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "config",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "settings",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:DEBUG",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "debug",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "u",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "env",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "tty",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "util",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "tty_wrap",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "fs",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "net",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "pipe",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:DEBUG_FD",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "util",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "colors",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:DEBUG_MIME",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "asf",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "asx",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "vob",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "wm",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "wmv",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "wmx",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "wvx",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "avi",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "movie",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "smv",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "ice",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "path",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "fs",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:YARGS_DISABLE_WRAP",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--no",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option",
+    "doc"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "tools",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "minimal",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "debugLogs",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "disableTelemetry",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "transport",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "port",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fs",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "path",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx-mcp-config.json",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "package.json",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--abbrev-ref",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "cipe",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "pipe",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--count",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "main",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "master",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "trunk",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "next",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "dev",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "development",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "stable",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "canary",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "authentication",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "network",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "other",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--get-yargs-completions",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "zsh",
+     "source": "code-compare",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "values",
+     "source": "code-near",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "get-yargs-completions",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "start_fail",
+     "gained": 0,
+     "lost": null
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--keepAliveInterval",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "stdio",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "sse",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "http",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "transport",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "port",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "p",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "tools",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "t",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "cloud_*",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "array",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--legacy-peer-deps",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "nx.json",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "lerna",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "package.json",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "lerna.json",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "npx",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "path",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--project",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "dotenv",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "dts-check",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "standard",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "test:coverage",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "standard-version",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "git",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "env",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--start",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--tag",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "npx",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "path",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "arg:--workspacePath",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-option"
+   ],
+   "values": [
+    {
+     "value": "(bare)",
+     "source": "bare-flag",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "stdio",
+     "source": "code-list",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "sse",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "http",
+     "source": "code-list",
+     "tested": false
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "f",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "w",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "transport",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "port",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "p",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:LANGUAGE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "f",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "unknown",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:NO_DEPRECATION",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "deprecation",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:NX_CLOUD_API",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx-cloud",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "nx-cloud.env",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "stream",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "zlib",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:NX_NO_CLOUD",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx-cloud",
+     "source": "code-compare",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "fs",
+     "source": "code-near",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "path",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "node:os",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nxcloud",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nxcloud.ini",
+     "source": "code-near",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:NX_PROJECT_GLOB_CACHE",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "setting": "env:NX_WORKSPACE_ROOT_PATH",
+   "sources": [
+    "newest"
+   ],
+   "history": 0,
+   "evidence": [
+    "code-env"
+   ],
+   "values": [
+    {
+     "value": "true",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "all",
+     "source": "generic",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "1",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "*",
+     "source": "generic",
+     "tested": false
+    },
+    {
+     "value": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path",
+     "source": "removed-names-all",
+     "status": "ok",
+     "gained": 0,
+     "lost": 0
+    },
+    {
+     "value": "nx_available_plugins",
+     "source": "removed-name",
+     "tested": false
+    },
+    {
+     "value": "nx_generator_schema",
+     "source": "removed-name",
+     "tested": false
+    }
+   ]
+  }
+ ],
+ "removed_back": [],
+ "seconds": 564
+}

@@ -1,0 +1,14 @@
+{"env": {}, "args": ["--list-tools"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--list-tools", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--list-tools", "auto"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--list-tools", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {"TAVILY_HUMAN_ID": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["tavily_crawl", "tavily_extract", "tavily_map", "tavily_research", "tavily_search"], "error": null}
+{"env": {"TAVILY_HUMAN_ID": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["tavily_crawl", "tavily_extract", "tavily_map", "tavily_research", "tavily_search"], "error": null}
+{"env": {"TAVILY_HUMAN_ID": "human_id"}, "args": [], "status": "ok", "network": "offline", "tools": ["tavily_crawl", "tavily_extract", "tavily_map", "tavily_research", "tavily_search"], "error": null}
+{"env": {"TAVILY_HUMAN_ID": "tavily-crawl,tavily-extract,tavily-map,tavily-search"}, "args": [], "status": "ok", "network": "offline", "tools": ["tavily_crawl", "tavily_extract", "tavily_map", "tavily_research", "tavily_search"], "error": null}
+{"env": {"TAVILY_HUMAN_ID": "axios"}, "args": [], "status": "ok", "network": "offline", "tools": ["tavily_crawl", "tavily_extract", "tavily_map", "tavily_research", "tavily_search"], "error": null}
+{"env": {"DEFAULT_PARAMETERS": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["tavily_crawl", "tavily_extract", "tavily_map", "tavily_research", "tavily_search"], "error": null}
+{"env": {"DEFAULT_PARAMETERS": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["tavily_crawl", "tavily_extract", "tavily_map", "tavily_research", "tavily_search"], "error": null}
+{"env": {"DEFAULT_PARAMETERS": "search_depth"}, "args": [], "status": "ok", "network": "offline", "tools": ["tavily_crawl", "tavily_extract", "tavily_map", "tavily_research", "tavily_search"], "error": null}
+{"env": {"DEFAULT_PARAMETERS": "tavily-crawl,tavily-extract,tavily-map,tavily-search"}, "args": [], "status": "ok", "network": "offline", "tools": ["tavily_crawl", "tavily_extract", "tavily_map", "tavily_research", "tavily_search"], "error": null}
+{"env": {}, "args": ["--list-tools", "tavily-crawl,tavily-extract,tavily-map,tavily-search"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}

@@ -1,0 +1,1 @@
+{"server": "npm:next-devtools-mcp", "version": "0.4.0", "label": "default", "env": {}, "args": [], "status": "ok", "network": "offline", "tools": ["browser_eval", "nextjs_call", "nextjs_docs", "nextjs_index"]}

@@ -1,0 +1,8 @@
+{
+ "repairs_timed": 218,
+ "load_tables_s": 0.56,
+ "mean_s": 0.306,
+ "max_s": 13.722,
+ "total_s": 66.7,
+ "note": "measurement reported in the paper, on the 218 without_config copies (same inputs as regenerate_repairs.py)"
+}

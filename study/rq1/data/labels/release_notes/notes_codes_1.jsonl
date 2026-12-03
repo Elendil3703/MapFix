@@ -1,0 +1,53 @@
+{"file": "docker_ghcr.io_github_github-mcp-server_v0.14.0_v0.15.0.md", "notice": "named", "migration": "yes", "breaking_label": "no", "note": "\"Updating tool get_pull_request_comments -> get_pull_request_review_comments\""}
+{"file": "docker_ghcr.io_github_github-mcp-server_v0.17.0_v0.17.1.md", "notice": "named", "migration": "no", "breaking_label": "no", "note": "\"We removed update_project_item tool\"; no replacement given"}
+{"file": "docker_ghcr.io_github_github-mcp-server_v0.17.1_v0.18.0.md", "notice": "generic", "migration": "yes", "breaking_label": "yes", "note": "PR tools named with pull_request_read mapping under Breaking; other toolsets only implied by new default toolset"}
+{"file": "git_https_github.com_oraios_serena_v0.1.4_v1.0.0.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Only ReplaceRegexTool replacement mentioned; nothing on activate_project or think_about_* tools"}
+{"file": "git_https_github.com_oraios_serena_v1.0.0_v1.1.0.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "No mention of find_file, list_dir or search_for_pattern disappearing"}
+{"file": "git_https_github.com_oraios_serena_v1.3.0_v1.5.0.md", "notice": "named", "migration": "yes", "breaking_label": "no", "note": "\"Delete check_onboarding_performed tool (instead extend project activation message)\""}
+{"file": "git_https_github.com_oraios_serena_v1.7.0_v2.0.0.md", "notice": "generic", "migration": "yes", "breaking_label": "no", "note": "Serena REPL added, \"reducing the tool set to a minimum\"; no tool named"}
+{"file": "npm_21st-dev_magic_0.0.16_0.0.19.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "No notes found"}
+{"file": "npm_angular_cli_20.1.3_20.1.4.md", "notice": "generic", "migration": "no", "breaking_label": "no", "note": "\"skip workspace-specific tools when outside a workspace\"; list_projects not named"}
+{"file": "npm_angular_cli_22.0.7_22.0.8.md", "notice": "named", "migration": "no", "breaking_label": "no", "note": "\"update MCP devserver tool names to conform to spec regex\"; group named, new names not given"}
+{"file": "npm_azure-devops_mcp_1.0.0_1.1.0.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Only \"changed tool to allow for bulk create child items\"; no rename/removal stated"}
+{"file": "npm_azure-devops_mcp_1.2.0_1.2.1.md", "notice": "named", "migration": "no", "breaking_label": "no", "note": "\"Remove deprecated close_and_link_workitem_duplicates tool and its tests\""}
+{"file": "npm_azure-devops_mcp_1.2.1_1.3.0.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "\"Add pull request update tool\" only; removal of repo_update_pull_request_status not stated"}
+{"file": "npm_azure-devops_mcp_2.0.0_2.2.0.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Only \"Move builds to pipelines.ts\" (code file move); no tool rename/removal stated"}
+{"file": "npm_azure-devops_mcp_2.8.1_2.9.0.md", "notice": "generic", "migration": "no", "breaking_label": "no", "note": "\"Tool consolidation\" for wiki, pipeline, test-plan, work items, repos; no tools named, work_* uncovered"}
+{"file": "npm_azure_mcp_0.2.3_0.2.4.md", "notice": "named", "migration": "yes", "breaking_label": "yes", "note": "Breaking: changed azmcp-monitor-log-query to azmcp-monitor-workspace-logs-query"}
+{"file": "npm_azure_mcp_0.3.2_0.4.0.md", "notice": "generic", "migration": "yes", "breaking_label": "yes", "note": "Breaking: only sql-server-entraadmin-list rename named; ~70 other removed tools unmentioned"}
+{"file": "npm_azure_mcp_0.4.0_0.4.1.md", "notice": "named", "migration": "yes", "breaking_label": "yes", "note": "Breaking: \"Renamed azmcp-bestpractices-get to azmcp-bestpractices-general-get\""}
+{"file": "npm_azure_mcp_0.5.11_0.5.12.md", "notice": "named", "migration": "no", "breaking_label": "no", "note": "\"Added a verb to the namespace name for bestpractices\"; new name not given"}
+{"file": "npm_azure_mcp_0.8.4_0.8.5.md", "notice": "generic", "migration": "yes", "breaking_label": "yes", "note": "Breaking: azuremanagedlustre renamed to managedlustre; group and subscription removals unmentioned"}
+{"file": "npm_chrome-devtools-mcp_0.9.0_0.10.0.md", "notice": "generic", "migration": "no", "breaking_label": "no", "note": "\"merge emulate tools into one\"; target unnamed, navigate_page_history unmentioned"}
+{"file": "npm_claude-flow_cli_3.6.10_3.6.11.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "No notes found"}
+{"file": "npm_exa-mcp-server_0.3.6_0.3.7.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "No notes found"}
+{"file": "npm_exa-mcp-server_2.0.1_2.0.2.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "No notes found"}
+{"file": "npm_exa-mcp-server_3.1.8_3.1.9.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "No notes found"}
+{"file": "npm_figma-developer-mcp_0.1.5_0.1.6.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "No notes found"}
+{"file": "npm_firebase-tools_14.15.1_14.15.2.md", "notice": "generic", "migration": "yes", "breaking_label": "no", "note": "\"Consolidated Data Connect MCP tools into dataconnect_info tool\"; individual tools not named"}
+{"file": "npm_firecrawl-mcp_1.12.0_2.0.0.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Only \"Updated to Firecrawl v2 API and added Streamable HTTP\""}
+{"file": "npm_firecrawl-mcp_1.7.2_1.8.0.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "No notes found"}
+{"file": "npm_firecrawl-mcp_3.19.1_3.20.0.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "No notes found"}
+{"file": "npm_magicuidesign_mcp_1.0.6_2.0.0.md", "notice": "generic", "migration": "no", "breaking_label": "no", "note": "\"remove hardcoded category layer from the MCP server\"; category tools not named"}
+{"file": "npm_mongodb-mcp-server_0.0.4_0.1.1.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Atlas tool changes mentioned (structure, flex clusters) but no removal or disabling of atlas tools"}
+{"file": "npm_next-devtools-mcp_0.3.4_0.3.5.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Only \"combining server and tool listing\"; no tool removal or merge stated"}
+{"file": "npm_notionhq_notion-mcp-server_1.9.1_2.0.0.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "No notes found"}
+{"file": "npm_nx-mcp_0.20.0_0.21.0.md", "notice": "generic", "migration": "no", "breaking_label": "no", "note": "\"switch default behaviour of nx-mcp to have minimal tools\"; tools not named, no opt-in flag given"}
+{"file": "npm_nx-mcp_0.5.0_0.6.0.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "No notes found"}
+{"file": "npm_playwright_1.58.2_1.59.0.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Breaking section covers WebKit/macOS, ct-svelte, junit only; browser_install/browser_open not mentioned"}
+{"file": "npm_playwright_mcp_0.0.22_0.0.24.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Only \"feat(wait): allow waiting for given text\"; browser_wait removal not stated"}
+{"file": "npm_playwright_mcp_0.0.30_0.0.31.md", "notice": "named", "migration": "yes", "breaking_label": "yes", "note": "Breaking: remove generate_test tool; browser_pdf_save moved behind --caps=pdf"}
+{"file": "npm_playwright_mcp_0.0.71_0.0.72.md", "notice": "named", "migration": "yes", "breaking_label": "no", "note": "\"browser_run_code -> browser_run_code_unsafe — Renamed\" under Tool Improvements"}
+{"file": "npm_playwright_mcp_0.0.9_0.0.10.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Only \"introduce capabilities argument\" and \"group tools\"; no removal or hiding stated"}
+{"file": "npm_shopify_dev-mcp_1.1.0_1.2.0.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "No notes found"}
+{"file": "npm_supabase_mcp-server-supabase_0.1.2_0.2.0.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Breaking label is about MCP SDK v2 migration only; enable_branching not mentioned"}
+{"file": "npm_task-master-ai_0.33.0_0.34.0.md", "notice": "named", "migration": "no", "breaking_label": "no", "note": "\"Deprecated generate command\"; no replacement given"}
+{"file": "npm_task-master-ai_0.37.1_0.37.2.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Only login fix and autopilot branch prefix; nothing on removed tools"}
+{"file": "npm_tavily-mcp_0.2.12_0.2.13.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "No notes found"}
+{"file": "npm_upstash_context7-mcp_1.0.33_2.0.0.md", "notice": "named", "migration": "yes", "breaking_label": "yes", "note": "Breaking: \"Removed get-library-docs tool, replaced with new query-docs tool\""}
+{"file": "npm_xcodebuildmcp_1.11.2_1.12.0.md", "notice": "generic", "migration": "yes", "breaking_label": "no", "note": "\"Unify project/workspace and sim id/name tools\"; only diagnostic->doctor rename named"}
+{"file": "npm_xcodebuildmcp_2.3.2_2.5.0.md", "notice": "named", "migration": "yes", "breaking_label": "yes", "note": "Breaking: log-capture tools named as removed; use build_run_sim or launch_app_sim"}
+{"file": "pypi_blender-mcp_0.1.1_1.0.0.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "No notes found"}
+{"file": "pypi_blender-mcp_1.0.2_1.1.0.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "No notes found"}
+{"file": "pypi_blender-mcp_1.8.1_1.8.2.md", "notice": "none", "migration": "no", "breaking_label": "no", "note": "No notes found"}
+{"file": "pypi_mcp-server-git_2025.7.1_2025.9.25.md", "notice": "silent", "migration": "no", "breaking_label": "no", "note": "Only lists updated packages; git_init removal not mentioned"}

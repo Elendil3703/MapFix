@@ -1,0 +1,154 @@
+"""Reproduce the tables and numbers of RQ4 (Section 8, "Comparison with Agent Repair") and the two RQ4 numbers of the
+Threats to Validity from the case-level data of the replication package.
+
+Run from the repository root:  python3 study/rq4/reproduce_tables.py
+Python 3.11 or newer, standard library only.
+
+Inputs (repository paths):
+  study/rq4/task_reruns/results/task_cases.jsonl          230 task cases of sample G, final label after each repair
+  study/rq4/task_reruns/results/task_case_labels.jsonl    the 460 labelled task runs with both labelers' labels
+  study/rq4/mapfix_repairs/results/mapfix_repairs.jsonl   218 repair groups of sample F, MapFix side
+  study/rq4/mapfix_repairs/results/mapfix_repair_tools.jsonl   1,682 stale tools, per-tool labels of the MapFix repair
+  study/rq4/mapfix_repairs/results/repair_time_paper_run.json   time of a MapFix repair, the measurement in the paper
+  study/rq4/mapfix_repairs/results/repair_time.json       the same timing repeated by regenerate_repairs.py
+  study/rq4/mapfix_repairs/results/server_option_probing.jsonl   time of starting each server with its options
+  study/rq3/agent_repairs/results/agent_repair_runs.jsonl      218 agent repairs: time, cost, permission label
+  study/rq3/agent_repairs/results/agent_repair_tools.jsonl     1,682 stale tools, per-tool labels of the agent repair
+
+Every line prints the value computed from these files, the value printed in the paper, and MATCH or MISMATCH.
+The accuracy of the tool mapping table (Section 8.1) is reproduced elsewhere and is not covered here.
+"""
+import collections, json, math, os, statistics
+
+ROOT = os.getcwd()
+P = lambda *a: os.path.join(ROOT, *a)
+jl = lambda p: [json.loads(l) for l in open(p, encoding="utf-8") if l.strip()]
+RQ4, RQ3 = P("study", "rq4"), P("study", "rq3", "agent_repairs", "results")
+results = []
+
+
+def pct(a, b):
+    return f"{100 * a / b:.1f}%"
+
+
+def cell(a, b):
+    return f"{a:,} ({pct(a, b)})"
+
+
+def report(where, value, paper):
+    ok = value == paper
+    results.append(ok)
+    print(f"{'MATCH   ' if ok else 'MISMATCH'} | {where}: {value}" + ("" if ok else f"   [paper: {paper}]"))
+
+
+def kappa(pairs):
+    n = len(pairs)
+    po = sum(a == b for a, b in pairs) / n
+    ca, cb = collections.Counter(a for a, _ in pairs), collections.Counter(b for _, b in pairs)
+    pe = sum(ca[k] * cb[k] for k in ca) / n / n
+    return (po - pe) / (1 - pe)
+
+
+# ------------------------------------------------------------------ task cases (Table: task cases of sample G)
+cases = jl(os.path.join(RQ4, "task_reruns", "results", "task_cases.jsonl"))
+labels = {l["label_id"]: l for l in jl(os.path.join(RQ4, "task_reruns", "results", "task_case_labels.jsonl"))}
+for c in cases:   # the case file and the label file must agree
+    for rep in ("agent_repair", "mapfix"):
+        assert labels[c[f"label_id_{rep}"]]["outcome"] == c[f"outcome_{rep}"], (c["agent"], c["task_case"], rep)
+done = lambda rows, rep: sum(r[f"outcome_{rep}"] == "done_right" for r in rows)
+ROWS = [("Rename", lambda r: r["drift_category"] == "Rename"), ("Merge", lambda r: r["drift_category"] == "Merge"),
+        ("Regroup", lambda r: r["drift_category"] == "Regroup"), ("Deletion", lambda r: r["drift_category"] == "Deletion"),
+        ("Disabled by default", lambda r: r["deletion_kind"] == "disabled_by_default"),
+        ("Deleted from the source code", lambda r: r["deletion_kind"] == "deleted_from_source"),
+        ("Any category", lambda r: True)]
+PAPER_T = {"Rename": (68, "66 (97.1%)", "64 (94.1%)"), "Merge": (64, "48 (75.0%)", "47 (73.4%)"), "Regroup": (11, "10 (90.9%)", "6 (54.5%)"),
+           "Deletion": (87, "50 (57.5%)", "60 (69.0%)"), "Disabled by default": (67, "34 (50.7%)", "43 (64.2%)"),
+           "Deleted from the source code": (20, "16 (80.0%)", "17 (85.0%)"), "Any category": (230, "174 (75.7%)", "177 (77.0%)")}
+print("== Table 6 'Task Cases of Sample G That Are Completed Correctly after Each Kind of Repair'")
+for name, sel in ROWS:
+    g = [r for r in cases if sel(r)]
+    report(f"Table 6, row {name}, column Task Cases", len(g), PAPER_T[name][0])
+    report(f"Table 6, row {name}, column Agent Repair", cell(done(g, "agent_repair"), len(g)), PAPER_T[name][1])
+    report(f"Table 6, row {name}, column MapFix", cell(done(g, "mapfix"), len(g)), PAPER_T[name][2])
+used = [labels[i] for i in sorted(labels)]
+k_task = kappa([(l["outcome_a"], l["outcome_b"]) for l in used])
+report(f"Sec 8.2, task-case labels, Cohen's kappa (over {len(used)} labelled runs)",
+       f"{k_task:.2f}", "0.86")
+n, a, m = len(cases), done(cases, "agent_repair"), done(cases, "mapfix")
+report("Sec 8.2 text and Summary, task cases completed correctly after MapFix", pct(m, n), "77.0%")
+report("Sec 8.2 text and Summary, task cases completed correctly after agent repair", pct(a, n), "75.7%")
+report("Sec 8.2 text, number of task cases", n, 230)
+# exact McNemar test (two-sided) on the task cases that only one kind of repair completes correctly
+only_a = sum(r["outcome_agent_repair"] == "done_right" and r["outcome_mapfix"] != "done_right" for r in cases)
+only_m = sum(r["outcome_mapfix"] == "done_right" and r["outcome_agent_repair"] != "done_right" for r in cases)
+p_mc = min(1.0, 2 * sum(math.comb(only_a + only_m, k) for k in range(min(only_a, only_m) + 1)) / 2 ** (only_a + only_m))
+report(f"Sec 8.2 text, McNemar's test on the two rates (correct only after agent repair {only_a}, only after MapFix {only_m})",
+       f"p = {p_mc:.2f}", "p = 0.71")
+dis = [r for r in cases if r["deletion_kind"] == "disabled_by_default"]
+report("Sec 8.2 Third, task cases that require a tool that is only disabled by default", len(dis), 67)
+report("Sec 8.2 Third, completed correctly after agent repair (of these)", pct(done(dis, "agent_repair"), len(dis)), "50.7%")
+report("Sec 8.2 Third, completed correctly after MapFix (of these)", pct(done(dis, "mapfix"), len(dis)), "64.2%")
+
+# ------------------------------------------------------------------ repair groups, permissions, time, cost
+mf = {g["group"]: g for g in jl(os.path.join(RQ4, "mapfix_repairs", "results", "mapfix_repairs.jsonl"))}
+ag = {g["group"]: g for g in jl(os.path.join(RQ3, "agent_repair_runs.jsonl"))}
+assert set(mf) == set(ag) and len(mf) == 218
+report("Sec 8.2 text, repair groups of sample F", len(mf), 218)
+perm = sorted(k for k, g in mf.items() if g["permission_related"])
+report("Sec 8.2 Second and table caption, permission-related groups", len(perm), 72)
+print("== Table 7 'Permissions after the Repair in the 72 Permission-Related Groups of Sample F'")
+PAPER_P = {"same": ("Unchanged", "48 (66.7%)", "52 (72.2%)"), "expanded": ("Expanded", "19 (26.4%)", "0 (0.0%)"),
+           "narrowed": ("Narrowed", "3 (4.2%)", "11 (15.3%)"), "untouched": ("No field edited", "2 (2.8%)", "9 (12.5%)")}
+for lab, (row, pa, pm) in PAPER_P.items():
+    report(f"Table 7, row {row}, column Agent Repair", cell(sum(ag[k]["permission"] == lab for k in perm), len(perm)), pa)
+    report(f"Table 7, row {row}, column MapFix", cell(sum(mf[k]["permission"] == lab for k in perm), len(perm)), pm)
+pairs = [(ag[k]["scope_a"], ag[k]["scope_b"]) for k in perm] + [(mf[k]["scope_a"], mf[k]["scope_b"]) for k in perm]
+report(f"Sec 8.2 Second, permission labels, Cohen's kappa ({len(pairs)} repairs: 72 agent repairs and 72 MapFix repairs)",
+       f"{kappa(pairs):.2f}", "0.80")
+report("Sec 8.2 Second, agent repair expands permissions in", pct(sum(ag[k]["permission"] == "expanded" for k in perm), len(perm)), "26.4%")
+report("Sec 8.2 Second and Summary, MapFix repairs that expand permissions", sum(mf[k]["permission"] == "expanded" for k in perm), 0)
+
+t = [float(g["time_s"]) for g in ag.values() if g["time_s"] is not None]
+c = [float(g["cost_usd"]) for g in ag.values() if g["cost_usd"] is not None]
+report(f"Sec 8.2 First and Summary, mean time of an agent repair in seconds ({len(t)} repairs with a recorded time)", f"{statistics.mean(t):.0f}", "190")
+report(f"Sec 8.2 First and Summary, mean cost of an agent repair in US$ ({len(c)} repairs with a usage record)", f"{statistics.mean(c):.2f}", "0.55")
+rt = json.load(open(os.path.join(RQ4, "mapfix_repairs", "results", "repair_time_paper_run.json")))
+report(f"Sec 8.2 First and Summary, mean time of a MapFix repair in seconds (measurement of the paper, {rt['repairs_timed']} repairs: "
+       f"{rt['mean_s']:.3f} s, max {rt['max_s']:.1f} s)", f"{rt['mean_s']:.1f}", "0.3")
+rg = json.load(open(os.path.join(RQ4, "mapfix_repairs", "results", "repair_time.json")))
+print(f"info     | the same timing repeated by regenerate_repairs.py: mean {rg['mean_s']:.3f} s, max {rg['max_s']:.1f} s "
+      f"over {rg['repairs_timed']} repairs (machine-dependent; not compared)")
+probe = [r["seconds"] for r in jl(os.path.join(RQ4, "mapfix_repairs", "results", "server_option_probing.jsonl")) if r["run"] == "held_out_run"]
+med = statistics.median(probe) / 60
+report(f"Sec 8.2 First, median time of starting a server with each of its options (held-out run, {len(probe)} servers: "
+       f"{statistics.median(probe):.0f} s = {med:.1f} min), rounded to whole minutes", f"about {round(med)} minutes", "about 4 minutes")
+report("Sec 8.2 Third, repair groups in which MapFix adds a server option to the MCP configuration file",
+       sum(g["wrote_server_option"] for g in mf.values()), 67)
+report("Sec 8.2 Third, agent repairs that add a server option", sum(str(g["wrote_server_option"]) == "True" for g in ag.values()), 0)
+
+# ------------------------------------------------------------------ stale tools (per-tool labels of both kinds of repair)
+at = jl(os.path.join(RQ3, "agent_repair_tools.jsonl"))
+mt = jl(os.path.join(RQ4, "mapfix_repairs", "results", "mapfix_repair_tools.jsonl"))
+assert sorted((r["group"], r["tool"]) for r in at) == sorted((r["group"], r["tool"]) for r in mt)
+ok = lambda rows: sum(r["outcome"] == "correctly_modified" for r in rows)
+report(f"Sec 8.2, per-tool labels of the MapFix repairs, Cohen's kappa ({len(mt):,} stale tools)",
+       f"{kappa([(r['action_a'], r['action_b']) for r in mt]):.2f}", "0.99")
+report("Sec 8.2 text, stale tools", f"{len(mt):,}", "1,682")
+report("Sec 8.2 text, stale tools that MapFix correctly modifies", pct(ok(mt), len(mt)), "67.7%")
+report("Sec 8.2 text, stale tools that agent repair correctly modifies", pct(ok(at), len(at)), "23.7%")
+dis_m = [r for r in mt if r["deletion_kind"] == "disabled_by_default"]
+dis_a = [r for r in at if r["deletion_kind"] == "disabled_by_default"]
+report("Sec 8.2 Third, disabled tools", f"{len(dis_m):,}", "1,197")
+report("Sec 8.2 Third, disabled tools that MapFix correctly modifies", pct(ok(dis_m), len(dis_m)), "81.2%")
+report("Sec 8.2 Third, disabled tools that agent repair correctly modifies", pct(ok(dis_a), len(dis_a)), "2.1%")
+
+# ------------------------------------------------------------------ Threats to Validity
+dtools = [r for r in at if r["deletion_kind"] == "disabled_by_default"]
+report("Threats (External), stale tools that are only disabled by default", f"{len(dtools):,}", "1,197")
+report("Threats (External), of these from task-master-ai", f"{sum(r['server'] == 'npm:task-master-ai' for r in dtools):,}", "1,058")
+rest = [r for r in cases if r["server"] != "npm:task-master-ai"]
+report("Threats (External), task cases without task-master-ai", len(rest), 189)
+report("Threats (External), completed correctly after MapFix without task-master-ai", pct(done(rest, "mapfix"), len(rest)), "77.8%")
+report("Threats (External), completed correctly after agent repair without task-master-ai", pct(done(rest, "agent_repair"), len(rest)), "81.0%")
+
+print(f"\n{sum(results)} of {len(results)} values match, {len(results) - sum(results)} do not.")

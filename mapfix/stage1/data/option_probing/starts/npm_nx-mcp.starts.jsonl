@@ -1,0 +1,157 @@
+{"env": {}, "args": ["--resume", "true"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--resume"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--resume", "text"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--resume", "all"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--tools", "true"], "status": "list_error", "network": "online", "tools": [], "error": "{'code': -32601, 'message': 'Method not found'}"}
+{"env": {}, "args": ["--tools", "all"], "status": "list_error", "network": "online", "tools": [], "error": "{'code': -32601, 'message': 'Method not found'}"}
+{"env": {}, "args": ["--tools", "http"], "status": "list_error", "network": "online", "tools": [], "error": "{'code': -32601, 'message': 'Method not found'}"}
+{"env": {}, "args": ["--tools", "port"], "status": "list_error", "network": "online", "tools": [], "error": "{'code': -32601, 'message': 'Method not found'}"}
+{"env": {}, "args": ["--tools", "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"], "status": "list_error", "network": "online", "tools": [], "error": "{'code': -32601, 'message': 'Method not found'}"}
+{"env": {}, "args": ["--resume", "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--tools"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--debug"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--debug", "true"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--debug", "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--debug", "all"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--disable"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--disable", "true"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--disable", "all"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--disable", "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--minimal"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--minimal", "true"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--minimal", "all"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--minimal", "http"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--minimal", "tools"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--minimal", "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--allow-empty-coverage"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--allow-empty-coverage", "true"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--allow-empty-coverage", "all"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--allow-empty-coverage", "dts-check"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--debugLogs"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--allow-empty-coverage", "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--debugLogs", "true"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--debugLogs", "all"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--debugLogs", "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--debugLogs", "port"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--disableTelemetry"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--disableTelemetry", "true"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--disableTelemetry", "all"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--disableTelemetry", "stdio"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--disableTelemetry", "w"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--disableTelemetry", "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--package-lock-only"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--package-lock-only", "true"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--package-lock-only", "all"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--package-lock-only", "main"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--package-lock-only", "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--package-lock-only", "lerna"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--show-full-coverage"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--show-full-coverage", "true"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--show-full-coverage", "all"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--show-full-coverage", "dts-check"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--show-full-coverage", "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"DEBUG": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"DEBUG": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"DEBUG": "debug"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"DEBUG": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"DEBUG_FD": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"DEBUG_FD": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"DEBUG_FD": "util"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"DEBUG_FD": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"DEBUG_MIME": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"DEBUG_MIME": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"DEBUG_MIME": "asf"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"DEBUG_MIME": "vob"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"DEBUG_MIME": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"YARGS_DISABLE_WRAP": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"YARGS_DISABLE_WRAP": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"YARGS_DISABLE_WRAP": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--no"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--no", "true"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--no", "all"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--no", "tools"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--no", "fs"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--abbrev-ref"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--no", "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--abbrev-ref", "true"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--abbrev-ref", "all"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--abbrev-ref", "pipe"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--abbrev-ref", "cipe"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--abbrev-ref", "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--count"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--count", "all"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--count", "true"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--count", "main"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--count", "authentication"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--get-yargs-completions"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--get-yargs-completions", "true"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--get-yargs-completions", "all"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--get-yargs-completions", "zsh"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--get-yargs-completions", "values"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--get-yargs-completions", "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"], "status": "start_fail", "network": "online", "tools": [], "error": "EOFError: server exited"}
+{"env": {}, "args": ["--count", "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--keepAliveInterval"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--keepAliveInterval", "true"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--keepAliveInterval", "all"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--keepAliveInterval", "stdio"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--keepAliveInterval", "transport"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--keepAliveInterval", "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--legacy-peer-deps"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--legacy-peer-deps", "true"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--legacy-peer-deps", "all"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--legacy-peer-deps", "nx.json"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--legacy-peer-deps", "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--project"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--project", "true"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--project", "all"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--project", "dotenv"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--project", "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--start"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--start", "true"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--start", "all"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--start", "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--tag"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--tag", "true"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--tag", "all"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--tag", "npx"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--tag", "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--workspacePath"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--workspacePath", "true"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--workspacePath", "all"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--workspacePath", "stdio"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--workspacePath", "f"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--workspacePath", "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"LANGUAGE": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"LANGUAGE": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"LANGUAGE": "f"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"LANGUAGE": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"NO_DEPRECATION": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"NO_DEPRECATION": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"NO_DEPRECATION": "deprecation"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"NO_DEPRECATION": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"NX_CLOUD_API": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"NX_CLOUD_API": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"NX_CLOUD_API": "nx-cloud"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"NX_CLOUD_API": "nx-cloud.env"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"NX_CLOUD_API": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"NX_NO_CLOUD": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"NX_NO_CLOUD": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"NX_NO_CLOUD": "nx-cloud"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"NX_NO_CLOUD": "fs"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"NX_NO_CLOUD": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"NX_PROJECT_GLOB_CACHE": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"NX_PROJECT_GLOB_CACHE": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"NX_PROJECT_GLOB_CACHE": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"NX_WORKSPACE_ROOT_PATH": "true"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"NX_WORKSPACE_ROOT_PATH": "all"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {"NX_WORKSPACE_ROOT_PATH": "nx_available_plugins,nx_current_running_task_output,nx_current_running_tasks_details,nx_generator_schema,nx_generators,nx_project_details,nx_workspace,nx_workspace_path"}, "args": [], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
+{"env": {}, "args": ["--tools", "1"], "status": "list_error", "network": "online", "tools": [], "error": "{'code': -32601, 'message': 'Method not found'}"}
+{"env": {}, "args": ["--tools", "p"], "status": "list_error", "network": "online", "tools": [], "error": "{'code': -32601, 'message': 'Method not found'}"}
+{"env": {}, "args": ["--tools", "tools"], "status": "list_error", "network": "online", "tools": [], "error": "{'code': -32601, 'message': 'Method not found'}"}
+{"env": {}, "args": ["--tools", "t"], "status": "list_error", "network": "online", "tools": [], "error": "{'code': -32601, 'message': 'Method not found'}"}
+{"env": {}, "args": ["--tools", "cloud_*"], "status": "list_error", "network": "online", "tools": [], "error": "{'code': -32601, 'message': 'Method not found'}"}
+{"env": {}, "args": ["--tools", "array"], "status": "list_error", "network": "online", "tools": [], "error": "{'code': -32601, 'message': 'Method not found'}"}
+{"env": {}, "args": ["--tools", "minimal"], "status": "list_error", "network": "online", "tools": [], "error": "{'code': -32601, 'message': 'Method not found'}"}
+{"env": {}, "args": ["--tools", "nx_available_plugins"], "status": "list_error", "network": "online", "tools": [], "error": "{'code': -32601, 'message': 'Method not found'}"}
+{"env": {}, "args": ["--tools", "nx_generator_schema"], "status": "list_error", "network": "online", "tools": [], "error": "{'code': -32601, 'message': 'Method not found'}"}
+{"env": {}, "args": ["--tools", "*"], "status": "ok", "network": "offline", "tools": ["nx_docs"], "error": null}
