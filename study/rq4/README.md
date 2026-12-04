@@ -43,9 +43,11 @@ The second script also reads the agent-repair results in [`study/rq3/agent_repai
 
 | Path | Content |
 |---|---|
-| `results/task_cases.jsonl` | The 230 task cases with the final label after agent repair and after MapFix |
-| `results/task_case_labels.jsonl` | The 460 labeled runs with the labels and short reasons of the two labelers |
+| `results/task_cases.jsonl` | The 230 task cases with the final label without a repair, after agent repair and after MapFix |
+| `results/task_case_labels.jsonl` | The 660 labeled runs with the labels and short reasons of the two labelers |
 | `codebooks/` | The labeling instructions |
+
+The runs without a repair are the runs of RQ2 with the newest release. They are labeled again with the instructions in this folder, so their labels can differ from those in `study/rq2/`. When a repair changes nothing that affects a task case, the case has no new run and uses the label of the run without a repair.
 
 The task texts are in [`study/rq2/tasks/task_cases.jsonl`](../rq2/tasks/task_cases.jsonl).
 

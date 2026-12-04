@@ -5,8 +5,8 @@ Run from the repository root:  python3 study/rq4/reproduce_tables.py
 Python 3.11 or newer, standard library only.
 
 Inputs (repository paths):
-  study/rq4/task_reruns/results/task_cases.jsonl          230 task cases of sample G, final label after each repair
-  study/rq4/task_reruns/results/task_case_labels.jsonl    the 460 labelled task runs with both labelers' labels
+  study/rq4/task_reruns/results/task_cases.jsonl          230 task cases of sample G, final label without a repair and after each repair
+  study/rq4/task_reruns/results/task_case_labels.jsonl    the 660 labelled task runs with both labelers' labels
   study/rq4/mapfix_repairs/results/mapfix_repairs.jsonl   218 repair groups of sample F, MapFix side
   study/rq4/mapfix_repairs/results/mapfix_repair_tools.jsonl   1,682 stale tools, per-tool labels of the MapFix repair
   study/rq4/mapfix_repairs/results/repair_time_paper_run.json   time of a MapFix repair, the measurement in the paper
@@ -53,7 +53,7 @@ def kappa(pairs):
 cases = jl(os.path.join(RQ4, "task_reruns", "results", "task_cases.jsonl"))
 labels = {l["label_id"]: l for l in jl(os.path.join(RQ4, "task_reruns", "results", "task_case_labels.jsonl"))}
 for c in cases:   # the case file and the label file must agree
-    for rep in ("agent_repair", "mapfix"):
+    for rep in ("no_repair", "agent_repair", "mapfix"):
         assert labels[c[f"label_id_{rep}"]]["outcome"] == c[f"outcome_{rep}"], (c["agent"], c["task_case"], rep)
 done = lambda rows, rep: sum(r[f"outcome_{rep}"] == "done_right" for r in rows)
 ROWS = [("Rename", lambda r: r["drift_category"] == "Rename"), ("Merge", lambda r: r["drift_category"] == "Merge"),
@@ -61,31 +61,39 @@ ROWS = [("Rename", lambda r: r["drift_category"] == "Rename"), ("Merge", lambda 
         ("Disabled by default", lambda r: r["deletion_kind"] == "disabled_by_default"),
         ("Deleted from the source code", lambda r: r["deletion_kind"] == "deleted_from_source"),
         ("Any category", lambda r: True)]
-PAPER_T = {"Rename": (68, "66 (97.1%)", "64 (94.1%)"), "Merge": (64, "48 (75.0%)", "47 (73.4%)"), "Regroup": (11, "10 (90.9%)", "6 (54.5%)"),
-           "Deletion": (87, "50 (57.5%)", "60 (69.0%)"), "Disabled by default": (67, "34 (50.7%)", "43 (64.2%)"),
-           "Deleted from the source code": (20, "16 (80.0%)", "17 (85.0%)"), "Any category": (230, "174 (75.7%)", "177 (77.0%)")}
-print("== Table 6 'Task Cases of Sample G That Are Completed Correctly after Each Kind of Repair'")
+PAPER_T = {"Rename": (68, "67 (98.5%)", "66 (97.1%)", "64 (94.1%)"), "Merge": (64, "43 (67.2%)", "48 (75.0%)", "47 (73.4%)"), "Regroup": (11, "7 (63.6%)", "10 (90.9%)", "6 (54.5%)"),
+           "Deletion": (87, "49 (56.3%)", "50 (57.5%)", "60 (69.0%)"), "Disabled by default": (67, "32 (47.8%)", "34 (50.7%)", "43 (64.2%)"),
+           "Deleted from the source code": (20, "17 (85.0%)", "16 (80.0%)", "17 (85.0%)"), "Any category": (230, "166 (72.2%)", "174 (75.7%)", "177 (77.0%)")}
+print("== Table 6 'Task Cases of Sample G That Are Completed Correctly without a Repair and after Each Kind of Repair'")
 for name, sel in ROWS:
     g = [r for r in cases if sel(r)]
     report(f"Table 6, row {name}, column Task Cases", len(g), PAPER_T[name][0])
-    report(f"Table 6, row {name}, column Agent Repair", cell(done(g, "agent_repair"), len(g)), PAPER_T[name][1])
-    report(f"Table 6, row {name}, column MapFix", cell(done(g, "mapfix"), len(g)), PAPER_T[name][2])
+    report(f"Table 6, row {name}, column No Repair", cell(done(g, "no_repair"), len(g)), PAPER_T[name][1])
+    report(f"Table 6, row {name}, column Agent Repair", cell(done(g, "agent_repair"), len(g)), PAPER_T[name][2])
+    report(f"Table 6, row {name}, column MapFix", cell(done(g, "mapfix"), len(g)), PAPER_T[name][3])
 used = [labels[i] for i in sorted(labels)]
 k_task = kappa([(l["outcome_a"], l["outcome_b"]) for l in used])
 report(f"Sec 8.2, task-case labels, Cohen's kappa (over {len(used)} labelled runs)",
-       f"{k_task:.2f}", "0.86")
+       f"{k_task:.2f}", "0.87")
 n, a, m = len(cases), done(cases, "agent_repair"), done(cases, "mapfix")
 report("Sec 8.2 text and Summary, task cases completed correctly after MapFix", pct(m, n), "77.0%")
 report("Sec 8.2 text and Summary, task cases completed correctly after agent repair", pct(a, n), "75.7%")
+report("Sec 8.2 text and Summary, task cases completed correctly without a repair", pct(done(cases, "no_repair"), n), "72.2%")
 report("Sec 8.2 text, number of task cases", n, 230)
-# exact McNemar test (two-sided) on the task cases that only one kind of repair completes correctly
-only_a = sum(r["outcome_agent_repair"] == "done_right" and r["outcome_mapfix"] != "done_right" for r in cases)
-only_m = sum(r["outcome_mapfix"] == "done_right" and r["outcome_agent_repair"] != "done_right" for r in cases)
-p_mc = min(1.0, 2 * sum(math.comb(only_a + only_m, k) for k in range(min(only_a, only_m) + 1)) / 2 ** (only_a + only_m))
-report(f"Sec 8.2 text, McNemar's test on the two rates (correct only after agent repair {only_a}, only after MapFix {only_m})",
-       f"p = {p_mc:.2f}", "p = 0.71")
+# exact McNemar test (two-sided) on the task cases that are completed correctly under only one of two conditions
+def mcnemar(x, y):
+    only = lambda p, q: sum(r[f"outcome_{p}"] == "done_right" and r[f"outcome_{q}"] != "done_right" for r in cases)
+    b, c = only(x, y), only(y, x)
+    return b, c, min(1.0, 2 * sum(math.comb(b + c, k) for k in range(min(b, c) + 1)) / 2 ** (b + c))
+
+
+b, c, p = mcnemar("no_repair", "mapfix")
+report(f"Sec 8.2 text, McNemar's test, no repair and MapFix (correct only without a repair {b}, only after MapFix {c})", f"p = {p:.3f}", "p = 0.035")
+b, c, p = mcnemar("agent_repair", "mapfix")
+report(f"Sec 8.2 text, McNemar's test, agent repair and MapFix (correct only after agent repair {b}, only after MapFix {c})", f"p = {p:.2f}", "p = 0.71")
 dis = [r for r in cases if r["deletion_kind"] == "disabled_by_default"]
 report("Sec 8.2 Third, task cases that require a tool that is only disabled by default", len(dis), 67)
+report("Sec 8.2 Third, completed correctly without a repair (of these)", pct(done(dis, "no_repair"), len(dis)), "47.8%")
 report("Sec 8.2 Third, completed correctly after agent repair (of these)", pct(done(dis, "agent_repair"), len(dis)), "50.7%")
 report("Sec 8.2 Third, completed correctly after MapFix (of these)", pct(done(dis, "mapfix"), len(dis)), "64.2%")
 
@@ -96,7 +104,7 @@ assert set(mf) == set(ag) and len(mf) == 218
 report("Sec 8.2 text, repair groups of sample F", len(mf), 218)
 perm = sorted(k for k, g in mf.items() if g["permission_related"])
 report("Sec 8.2 Second and table caption, permission-related groups", len(perm), 72)
-print("== Table 7 'Permissions after the Repair in the 72 Permission-Related Groups of Sample F'")
+print("== Table 7 'Permissions after Each Kind of Repair in 72 Groups of Sample F'")
 PAPER_P = {"same": ("Unchanged", "48 (66.7%)", "52 (72.2%)"), "expanded": ("Expanded", "19 (26.4%)", "0 (0.0%)"),
            "narrowed": ("Narrowed", "3 (4.2%)", "11 (15.3%)"), "untouched": ("No field edited", "2 (2.8%)", "9 (12.5%)")}
 for lab, (row, pa, pm) in PAPER_P.items():
@@ -160,6 +168,10 @@ report("Sec 8.2 text, correct statements in the final answers of the agents, all
 report("Sec 8.2 text, correct statements in the final answers of the agents, the 485 stale tools", right(other_a), "60.8%")
 rest = [r for r in cases if r["server"] != "npm:task-master-ai"]
 report("Threats (External), task cases without task-master-ai", len(rest), 189)
+report("Threats (External), completed correctly without a repair, without task-master-ai", pct(done(rest, "no_repair"), len(rest)), "76.2%")
+gain = lambda rows: done(rows, "mapfix") - done(rows, "no_repair")
+report(f"Threats (External), most of the increase after MapFix comes from task-master-ai ({gain(cases) - gain(rest)} of {gain(cases)} task cases)",
+       2 * (gain(cases) - gain(rest)) > gain(cases), True)
 report("Threats (External), completed correctly after MapFix without task-master-ai", pct(done(rest, "mapfix"), len(rest)), "77.8%")
 report("Threats (External), completed correctly after agent repair without task-master-ai", pct(done(rest, "agent_repair"), len(rest)), "81.0%")
 
