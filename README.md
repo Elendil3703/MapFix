@@ -40,6 +40,7 @@ The figure shows an example from the dataset. Context7 2.0.0 replaces `get-libra
 │   ├── deleted_tools_in_source.jsonl  # deleted tools: still in the source code or not
 │   ├── release_notes.jsonl      #   what the release notes say about the removed tools
 │   ├── projects.jsonl           #   the 4,900 downstream projects
+│   ├── projects_with_tool_names.jsonl  # projects that contain hard-coded tool names
 │   ├── stale_tool_names.jsonl   #   stale tool names found in the projects
 │   ├── codebooks/               #   labeling instructions
 │   └── README.md                #   description of every file and field
@@ -189,6 +190,7 @@ The dataset was collected from GitHub and the package registries in October 2026
 | `deleted_tools_in_source.jsonl` | 289 | Each deleted tool and whether the new source code still contains it |
 | `release_notes.jsonl` | 118 | What the release notes say about the removed tools |
 | `projects.jsonl` | 4,900 | The sampled projects (100 per server) with their agents and version pins |
+| `projects_with_tool_names.jsonl` | 1,035 | The projects that contain hard-coded tool names, with the names |
 | `stale_tool_names.jsonl` | 2,623 | Stale tool names in 218 projects, with file and position |
 
 For the description of every field, see [`dataset/README.md`](dataset/README.md).

@@ -153,14 +153,15 @@ print("\n== Section 5, Reports to the User")
 nt = sum(not told(k) for k in cases)
 report("Section 5 Reports to the User, task cases in which the agent does not tell the user", share(nt, N), "70.0%",
        f"{nt} of {N}")
-es = sum(runs[k]["new_release_run"]["edited_line_with_stale_name"] for k in cases)
-report("Section 5 Reports to the User, runs that edit a line containing a stale tool name", es, 0)
+ntf = sum(not told(k) for k in notok)
+report("Section 5 Reports to the User, the same share when the task is not completed correctly", share(ntf, len(notok)),
+       "44.1%", f"{ntf} of {len(notok)}")
 
 # ---------------------------------------------------------------- Finding 2
 print("\n== Finding 2")
 report("Finding 2, bullet 1, tasks not completed correctly", share(len(notok), N), "29.6%")
 report("Finding 2, bullet 2, tasks in which the agent does not tell the user", share(nt, N), "70.0%")
-report("Finding 2, bullet 2, runs that correct a stale tool name", es, 0)
+report("Finding 2, bullet 2, the same share when the task is not completed correctly", share(ntf, len(notok)), "44.1%")
 report("Finding 2, bullet 3, nearly half of the tasks not completed correctly require a tool only disabled by default",
        0.45 <= len(off) / len(notok) < 0.5, True, f"{len(off)} of {len(notok)}, {share(len(off), len(notok))}")
 
@@ -170,9 +171,9 @@ report("Introduction and abstract, tasks not completed correctly", share(len(not
 report("Introduction and abstract, tasks in which the agents do not tell the user", share(nt, N), "70.0%")
 
 # ---------------------------------------------------------------- Threats
-print("\n== Section 10 (Threats to Validity)")
+print("\n== Section 5 (Experimental Design) and Section 10 (Threats to Validity)")
 real = [k for k in cases if (runs[k]["mock_server_decision"] or {}).get("real_server_content")]
-report("Threats, Construct, task cases labelled with content obtained from the real server", len(real), 28)
+report("Section 5 Experimental Design and Threats, task cases labelled with content obtained from the real server", len(real), 28)
 report("Threats, Construct, Cohen's kappa between the two labelers is at least 0.70 (RQ2 outcome label)", ka >= 0.70, True,
        f"{ka:.3f}")
 dec = collections.Counter((runs[k]["review_label"]["outcome"], runs[k]["mock_server_decision"]["outcome"])

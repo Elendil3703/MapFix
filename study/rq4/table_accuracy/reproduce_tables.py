@@ -62,6 +62,9 @@ for v, rows in by_var.items():
     ok = sum(WEIGHT[k[0]] for k, r in rows.items() if r["pred"] == labels[k]["class"])
     acc[v] = (ok, n_b)
 report("Section 8.1: table assigns the labeled drift category (930 removed tools)", f"{acc['full'][0]} of {n_b} = {pct(*acc['full'])}", "90.0%")
+tgt = sum(WEIGHT[k[0]] for k, r in by_var["full"].items()
+          if r["pred"] == labels[k]["class"] and set(r["targets"]) == set(labels[k]["targets"] or []))
+report("Section 8.1: table also has the labeled replacement tools", f"{tgt} of {n_b} = {pct(tgt, n_b)}", "88.0%")
 report("Section 8.1: rule-based matching alone", f"{acc['rules_only'][0]} of {n_b} = {pct(*acc['rules_only'])}", "78.5%")
 report("Section 8.1: description matching alone", f"{acc['no_rules'][0]} of {n_b} = {pct(*acc['no_rules'])}", "86.5%")
 for v in sorted(acc):

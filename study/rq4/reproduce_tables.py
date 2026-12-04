@@ -133,6 +133,8 @@ assert sorted((r["group"], r["tool"]) for r in at) == sorted((r["group"], r["too
 ok = lambda rows: sum(r["outcome"] == "correctly_modified" for r in rows)
 report(f"Sec 8.2, per-tool labels of the MapFix repairs, Cohen's kappa ({len(mt):,} stale tools)",
        f"{kappa([(r['action_a'], r['action_b']) for r in mt]):.2f}", "0.99")
+report("Sec 8.2, labels of what the report of MapFix states, Cohen's kappa at least 0.99",
+       kappa([(r["told_a"], r["told_b"]) for r in mt]) >= 0.99, True)
 report("Sec 8.2 text, stale tools", f"{len(mt):,}", "1,682")
 report("Sec 8.2 text, stale tools that MapFix correctly modifies", pct(ok(mt), len(mt)), "67.7%")
 report("Sec 8.2 text, stale tools that agent repair correctly modifies", pct(ok(at), len(at)), "23.7%")
@@ -148,9 +150,14 @@ report("Threats (External), stale tools that are only disabled by default", f"{l
 report("Threats (External), of these from task-master-ai", f"{sum(r['server'] == 'npm:task-master-ai' for r in dtools):,}", "1,058")
 other_m = [r for r in mt if r["deletion_kind"] != "disabled_by_default"]
 other_a = [r for r in at if r["deletion_kind"] != "disabled_by_default"]
-report("Threats (External), other stale tools", len(other_m), 485)
-report("Threats (External), other stale tools that MapFix correctly modifies", pct(ok(other_m), len(other_m)), "34.2%")
-report("Threats (External), other stale tools that agent repair correctly modifies", pct(ok(other_a), len(other_a)), "77.1%")
+report("Sec 8.2 text, stale tools that are not only disabled by default", len(other_m), 485)
+report("Sec 8.2 text, of these, stale tools that MapFix correctly modifies", pct(ok(other_m), len(other_m)), "34.2%")
+report("Sec 8.2 text, of these, stale tools that agent repair correctly modifies", pct(ok(other_a), len(other_a)), "77.1%")
+right = lambda rows: pct(sum(r["told"] == "accurate" for r in rows), len(rows))
+report("Sec 8.2 text and Summary, correct statements in the report of MapFix, all stale tools", right(mt), "93.6%")
+report("Sec 8.2 text, correct statements in the report of MapFix, the 485 stale tools", right(other_m), "81.0%")
+report("Sec 8.2 text, correct statements in the final answers of the agents, all stale tools", right(at), "17.8%")
+report("Sec 8.2 text, correct statements in the final answers of the agents, the 485 stale tools", right(other_a), "60.8%")
 rest = [r for r in cases if r["server"] != "npm:task-master-ai"]
 report("Threats (External), task cases without task-master-ai", len(rest), 189)
 report("Threats (External), completed correctly after MapFix without task-master-ai", pct(done(rest, "mapfix"), len(rest)), "77.8%")

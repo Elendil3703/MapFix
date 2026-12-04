@@ -131,6 +131,16 @@ One row per (server, project) pair: 4,900 rows from 4,535 repositories, 100 proj
 | `pin` | Version pin of the server: `exact`, `range`, `latest-tag` (`@latest`), `no-version`, or `remote` (a remote server cannot be pinned). When the files disagree, the tightest pin is kept |
 | `pins` | The pin in each file |
 
+### `projects_with_tool_names.jsonl`
+
+One row per project whose files contain at least one tool name of its server (1,035 rows).
+
+| Field | Meaning |
+|---|---|
+| `server`, `repo` | The project |
+| `positions` | Where the names are written. The values are those of `position` in `stale_tool_names.jsonl`, and also `ask` and `deny` (ask and deny rules) |
+| `tools` | The tool names |
+
 ### `stale_tool_names.jsonl`
 
 One row per stale tool name and file (2,623 rows in 218 projects). A tool name is stale when the newest release of the server no longer provides the tool by default, the project does not pin the server, and an agent of the project loads the file.

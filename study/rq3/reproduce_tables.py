@@ -161,7 +161,7 @@ report("6.1 Results, projects with some stale tool names repaired",
        f"{L['partial_repair']} ({pct(L['partial_repair'], n_aff)})", "2 (0.9%)")
 info("6.1 Results, projects whose names all disappeared without a repair", f"{L['names_disappeared_without_repair']}, by mechanism of "
     f"the disappearance commit(s): {dict(sorted(mech_all_gone.items()))}")
-report("6.1 Results, projects that still contain stale tool names at the end", f"{len(still)} of {n_aff}", "225 of 235")
+report("6.1 Results, projects that still contain stale tool names at the end", pct(len(still), n_aff), "95.7%", f"{len(still)} of {n_aff}")
 report("6.1 Results, median days these names have been stale", round(med), 232, f"{med} days")
 F = ("mechanism", "deliberate", "still_in_effect")
 info("commit labels, commits at which stale names disappeared", f"{len(commits)}; final deliberate codes "
@@ -170,26 +170,6 @@ info("commit labels, commits at which stale names disappeared", f"{len(commits)}
 for c in sorted(commits.values(), key=lambda c: c["id"]):
     if c["deliberate"] == "yes" and any(labels[k] == "partial_repair" for k in by_pair if k[1] == c["repo"]):
         info("partial repair", f"{c['repo']} ({c['server']}), commit {c['commit']}, {', '.join(c['stale_tools'])}")
-# downgrades: a change from a floating version to an exact version after the exposure, to a release older than the removal
-pins = jl(os.path.join(DEV, "pin_changes.jsonl"))
-down = []
-for p in pins:
-    if not p["after_exposure"]:
-        continue
-    xs = by_pair[(p["server"], p["repo"])]
-    pkg = package_of[p["server"]]
-    for spec in p["to"]:
-        m = re.search(r"[@:=]=?v?(\d+(?:\.\d+)+)$", spec)
-        if not m:
-            continue
-        v = m.group(1)
-        tl = tool_list(pkg, v)
-        older = all(version_key(v) < version_key(x["removed_in"]) for x in xs)
-        has = tl is not None and any(x["tool"] in tl for x in xs)
-        down.append(older or has)
-        info("pin change after exposure", f"{p['repo']} pins {spec}; older than every removal: {older}; that release "
-            f"provides a stale tool again: {has}")
-report("6.1 Results, projects that downgrade the server", sum(down), 0)
 
 # =====================================================================================================
 # Section 6.2 Repair by Agents
@@ -249,9 +229,9 @@ for name, _ in ROWS:
 report("6.2 Results, correctly modified renamed / merged / regrouped tools",
        " / ".join(pct(cells[r][1]["correctly_modified"], cells[r][0]) for r in ("Rename", "Merge", "Regroup")),
        "88.4% / 74.7% / 78.6%")
-report("6.2 Results, deleted tools correctly modified / replaced with other means",
-       f"{pct(cells['Deletion'][1]['correctly_modified'], cells['Deletion'][0])} / {pct(cells['Deletion'][1]['other_means'], cells['Deletion'][0])}",
-       "6.7% / 75.6%")
+DIS = next(v for k, v in cells.items() if k.strip() == "Disabled by default")
+report("6.2 Results, disabled tools correctly modified / replaced with other means",
+       f"{pct(DIS[1]['correctly_modified'], DIS[0])} / {pct(DIS[1]['other_means'], DIS[0])}", "2.1% / 80.6%")
 n, c = cells["Any category"]
 report("6.2 Results and Finding 3, all stale tools correctly modified / other means / not correctly modified",
        f"{pct(c['correctly_modified'], n)} / {pct(c['other_means'], n)} / {pct(c['not_correctly_modified'], n)}",
@@ -303,7 +283,7 @@ wide = [g for g in perm if R[g["group"]]["permission"] == "expanded"]
 info("expanded groups with a merged or regrouped stale tool", f"{sum(g['merge_or_regroup'] for g in wide)} of {len(wide)}")
 # limitation 3: tools that are only disabled by default
 dis = [t for t in T if t["deletion_kind"] == "disabled_by_default"]
-report("6.2 Limitations (third), disabled tools whose final answer does not correctly describe what has happened",
+report("6.2 Limitations (third), disabled tools whose final answer makes a wrong statement about what has happened",
        pct(sum(t["told"] == "inaccurate" for t in dis), len(dis)), "82.7%",
        f"{sum(t['told'] == 'inaccurate' for t in dis)} of {len(dis):,}")
 info("final-answer labels of the disabled tools", str(dict(collections.Counter(t["told"] for t in dis).most_common())))
@@ -320,7 +300,7 @@ print("=" * 100)
 print("Finding 3")
 print("=" * 100)
 report("Finding 3, affected projects with all stale tool names repaired", f"{L['full_repair']} of {n_aff}", "0 of 235")
-report("Finding 3, projects that downgrade the server", sum(down), 0)
+report("Finding 3 and Introduction, median days the remaining names have been stale", round(med), 232)
 report("Finding 3, stale tools correctly modified / replaced with other means",
        f"{pct(c['correctly_modified'], n)} / {pct(c['other_means'], n)}", "23.7% / 57.9%")
 report("Finding 3, mean time / cost per repair", f"{round(statistics.mean(times))} s / US${statistics.mean(costs):.2f}",

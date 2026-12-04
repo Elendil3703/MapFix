@@ -433,7 +433,11 @@ for r in unfiltered:
 check("4.2.1, dataset/stale_tool_names.jsonl = unfiltered stale names minus pinned projects, enabled tools, "
       "and files no configured agent reads", kept == stale, f"({len(unfiltered)} -> {len(kept)} rows)")
 check("4.2.1, no project in E pins an exact version", all(r["pin"] != "exact" for r in stale))
+named = {(r["server"], r["repo"]) for r in map(json.loads, open(os.path.join(DS, "projects_with_tool_names.jsonl")))}
+report("4.2.1, projects that contain hard-coded tool names", f"{len(named):,}", "1,035")
+check("4.2.1, every project with stale tool names is one of them", set(e_projects) <= named)
 report("4.2.1, projects with at least one stale tool name", len(e_projects), 218)
+report("4.2.1, share of the projects with hard-coded tool names (%)", pct(len(e_projects), len(named)), "21.1")
 report("4.2.1, share of all 4,900 projects (%)", pct(len(e_projects), len(projects)), "4.4")
 report("4.2.1, servers of these projects", f"{len({s for s, _ in e_projects})} of {len(SERVERS)}", "26 of 49")
 
@@ -464,9 +468,7 @@ section("Finding 1 (and the same numbers in the Introduction)")
 report("Finding 1, bullet 1, servers that remove tools at least once (%)", pct(len(srv_rem), len(SERVERS)), "69.4")
 report("Finding 1, bullet 1, updates that remove tools and list the removed tools (%)", pct(nc["named"], m), "28.0")
 report("Finding 1, bullet 2, deleted tools only disabled by default (%)", pct(dis, len(deleted)), "72.9")
-report("Finding 1, bullet 3, servers with stale tool names in their projects (%; 'more than half')",
-       pct(len({s for s, _ in e_projects}), len(SERVERS)), None)
-check("Finding 1, bullet 3, more than half of the servers", 2 * len({s for s, _ in e_projects}) > len(SERVERS))
+report("Finding 1, bullet 3, projects with stale tool names among those with hard-coded tool names (%)", pct(len(e_projects), len(named)), "21.1")
 check("Finding 1, bullet 3, natural-language instructions are the most frequent location",
       max(pos, key=lambda p: len(pos[p])) == "text")
 
