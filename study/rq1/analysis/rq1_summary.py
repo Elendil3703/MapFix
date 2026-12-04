@@ -13,7 +13,7 @@ evolution_stats.py). The labeling itself is per package (106 updates, 851 remove
 930 removed tools per server).
 
 Reads the local file names rq1_coded.jsonl, rq1_hidden.jsonl, rq1_notice.jsonl and evolution_stats.json
-(published as dataset/removed_tools.jsonl and dataset/deleted_tools_in_source.jsonl; rq1_notice.jsonl is
+(published as dataset/removed_tools.jsonl and dataset/deleted_tools.jsonl; rq1_notice.jsonl is
 staged as study/rq1/data/release_notes_collected.jsonl) and CODES_DIR (study/rq1/data/labels/release_notes/).
 Writes rq1_notes_coded.jsonl (published as dataset/release_notes.jsonl), rq1_stats.json and
 logs/rq1_notes_agreement.txt.

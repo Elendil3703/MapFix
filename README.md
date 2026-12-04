@@ -37,7 +37,7 @@ The figure shows an example from the dataset. Context7 2.0.0 replaces `get-libra
 │   ├── updates.jsonl            #   pairs of consecutive releases
 │   ├── tool_changes.jsonl       #   what changed in the tool list in each update
 │   ├── removed_tools.jsonl      #   each removed tool, its replacement and its drift category
-│   ├── deleted_tools_in_source.jsonl  # deleted tools: still in the source code or not
+│   ├── deleted_tools.jsonl      #   deleted tools: disabled by default or fully removed
 │   ├── release_notes.jsonl      #   what the release notes say about the removed tools
 │   ├── projects.jsonl           #   the 4,900 downstream projects
 │   ├── projects_with_tool_names.jsonl  # projects that contain hard-coded tool names
@@ -187,7 +187,7 @@ The dataset was collected from GitHub and the package registries in October 2026
 | `updates.jsonl` | 2,220 | Pairs of consecutive releases |
 | `tool_changes.jsonl` | 8,248 | Tools and parameters added, removed or changed in each update |
 | `removed_tools.jsonl` | 851 | Each removed tool, the tools that replace it and its drift category |
-| `deleted_tools_in_source.jsonl` | 289 | Each deleted tool and whether the new source code still contains it |
+| `deleted_tools.jsonl` | 289 | Each deleted tool and the option that makes it available again, if there is one |
 | `release_notes.jsonl` | 118 | What the release notes say about the removed tools |
 | `projects.jsonl` | 4,900 | The sampled projects (100 per server) with their agents and version pins |
 | `projects_with_tool_names.jsonl` | 1,035 | The projects that contain hard-coded tool names, with the names |

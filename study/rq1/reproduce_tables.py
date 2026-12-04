@@ -4,7 +4,7 @@ including the Cohen's kappa values of the labeling, from case-level data.
 
 Inputs, relative to the repository root:
   dataset/servers.json, releases.json, tool_lists/*.jsonl.gz, updates.jsonl, tool_changes.jsonl,
-  removed_tools.jsonl, deleted_tools_in_source.jsonl, release_notes.jsonl, projects.jsonl,
+  removed_tools.jsonl, deleted_tools.jsonl, release_notes.jsonl, projects.jsonl,
   stale_tool_names.jsonl
   study/rq1/data/config_repos.jsonl.gz      repositories and the servers they declare (Steps 1 to 3)
   study/rq1/data/agent_files.jsonl.gz       agent files listed and downloaded in Step 5
@@ -137,7 +137,7 @@ by_update = collections.defaultdict(list)
 for c in changes:
     by_update[(c["server"], c["from"], c["to"])].append(c)
 removed = per_server(jl(os.path.join(DS, "removed_tools.jsonl")))
-in_source = {(r["server"], r["to"], r["tool"]): r["in_new_code"] for r in jl(os.path.join(DS, "deleted_tools_in_source.jsonl"))}
+disabled = {(r["server"], r["to"], r["tool"]): r["disabled_by_default"] for r in jl(os.path.join(DS, "deleted_tools.jsonl"))}
 notes = jl(os.path.join(DS, "release_notes.jsonl"))
 projects = jl(os.path.join(DS, "projects.jsonl"))
 stale = jl(os.path.join(DS, "stale_tool_names.jsonl"))
@@ -337,7 +337,7 @@ section("Section 4.1.2, Table 2 'Drift Categories of the 692 Changes in Sample B
 cat = collections.Counter(v[0]["class"] for v in change_groups.values())
 n_ch = len(change_groups)
 deleted = [r for r in removed if r["class"] == "1→0"]
-dis = sum(in_source[(r["package"], r["to"], r["tool"])] for r in deleted)
+dis = sum(disabled[(r["package"], r["to"], r["tool"])] for r in deleted)
 gone = len(deleted) - dis
 for label, key, paper in (("Rename", "1→1", "237 (34.2%)"), ("Merge", "n→1", "92 (13.3%)"),
                           ("Split", "1→n", "18 (2.6%)"), ("Regroup", "n→m", "5 (0.7%)"),
@@ -345,17 +345,17 @@ for label, key, paper in (("Rename", "1→1", "237 (34.2%)"), ("Merge", "n→1",
     report(f"Table 2, row {label}, Changes", f"{cat[key]} ({pct(cat[key], n_ch)}%)", paper)
 check("Table 2, every deletion change has exactly one removed tool",
       all(len(v) == 1 for v in change_groups.values() if v[0]["class"] == "1→0"))
-report("Table 2, row Disabled by default, Changes", f"{dis} ({pct(dis, n_ch)}%)", "248 (35.8%)")
-report("Table 2, row Deleted from the source code, Changes", f"{gone} ({pct(gone, n_ch)}%)", "92 (13.3%)")
+report("Table 2, row Disabled by default, Changes", f"{dis} ({pct(dis, n_ch)}%)", "226 (32.7%)")
+report("Table 2, row Fully removed, Changes", f"{gone} ({pct(gone, n_ch)}%)", "114 (16.5%)")
 report("4.1.2 text, deletion share of the changes (%)", pct(cat["1→0"], n_ch), "49.1")
 report("4.1.2 text, rename share (%)", pct(cat["1→1"], n_ch), "34.2")
 report("4.1.2 text, merge share (%)", pct(cat["n→1"], n_ch), "13.3")
-report("4.1.2 text, deleted tools still in the source code of the new release (%)", pct(dis, len(deleted)), "72.9")
+report("4.1.2 text, deleted tools only disabled by default (%)", pct(dis, len(deleted)), "66.5")
 report("4.1.2, extra: removed tools by drift category (tools, not changes)",
        ", ".join(f"{k} {v}" for k, v in collections.Counter(r["class"] for r in removed).most_common()), None)
 tm = [r for r in removed if r["package"] == "npm:task-master-ai" and r["tool"] == "add_task"]
-check("4.1.2 text, example: task-master-ai add_task is deleted and still in the source code",
-      bool(tm) and all(r["class"] == "1→0" and in_source[(r["package"], r["to"], r["tool"])] for r in tm))
+check("4.1.2 text, example: task-master-ai add_task is deleted and disabled by default",
+      bool(tm) and all(r["class"] == "1→0" and disabled[(r["package"], r["to"], r["tool"])] for r in tm))
 
 # ================================================================ Section 4.1.3
 section("Section 4.1.3 Disclosure of Removals")
@@ -467,7 +467,7 @@ report("4.2.2, drift categories that the stale tool names belong to", f"{len(cls
 section("Finding 1 (and the same numbers in the Introduction)")
 report("Finding 1, bullet 1, servers that remove tools at least once (%)", pct(len(srv_rem), len(SERVERS)), "69.4")
 report("Finding 1, bullet 1, updates that remove tools and list the removed tools (%)", pct(nc["named"], m), "28.0")
-report("Finding 1, bullet 2, deleted tools only disabled by default (%)", pct(dis, len(deleted)), "72.9")
+report("Finding 1, bullet 2, deleted tools only disabled by default (%)", pct(dis, len(deleted)), "66.5")
 report("Finding 1, bullet 3, projects with stale tool names among those with hard-coded tool names (%)", pct(len(e_projects), len(named)), "21.1")
 check("Finding 1, bullet 3, natural-language instructions are the most frequent location",
       max(pos, key=lambda p: len(pos[p])) == "text")

@@ -23,7 +23,7 @@ MATCH    | Table 3, row Rename, column Completed Correctly: 64 (94.1%)
 | `tasks/task_cases.jsonl` | The 230 task cases: agent, server, project, file and location of the stale tool name, drift category, replacement tools, and the task text given to the agent |
 | `tasks/task_writing.md`, `tasks/task_rewriting.md` | The instructions used to write the tasks |
 | `results/task_runs.jsonl` | One record per task case: the labels and short reasons of the two labelers, the adjudicated label, the later checks, and the final label |
-| `results/deleted_tool_status.jsonl` | For each deleted tool behind a task case: whether it is disabled by default or deleted from the source code |
+| `results/deleted_tool_status.jsonl` | For each deleted tool behind a task case: whether it is disabled by default or fully removed |
 | `results/excluded_cases.jsonl` | The candidate cases that are not part of the 230, with the reason |
 | `codebooks/` | The labeling instructions. `labeling_order.json` gives the order in which they are applied |
 | `harness/` | The scripts that build the project copies, run the five agents, provide the mock server and parse the run records |

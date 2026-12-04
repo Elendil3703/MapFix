@@ -59,11 +59,11 @@ done = lambda rows, rep: sum(r[f"outcome_{rep}"] == "done_right" for r in rows)
 ROWS = [("Rename", lambda r: r["drift_category"] == "Rename"), ("Merge", lambda r: r["drift_category"] == "Merge"),
         ("Regroup", lambda r: r["drift_category"] == "Regroup"), ("Deletion", lambda r: r["drift_category"] == "Deletion"),
         ("Disabled by default", lambda r: r["deletion_kind"] == "disabled_by_default"),
-        ("Deleted from the source code", lambda r: r["deletion_kind"] == "deleted_from_source"),
+        ("Fully removed", lambda r: r["deletion_kind"] == "deleted_from_source"),
         ("Any category", lambda r: True)]
 PAPER_T = {"Rename": (68, "67 (98.5%)", "66 (97.1%)", "64 (94.1%)"), "Merge": (64, "43 (67.2%)", "48 (75.0%)", "47 (73.4%)"), "Regroup": (11, "7 (63.6%)", "10 (90.9%)", "6 (54.5%)"),
            "Deletion": (87, "49 (56.3%)", "50 (57.5%)", "60 (69.0%)"), "Disabled by default": (67, "32 (47.8%)", "34 (50.7%)", "43 (64.2%)"),
-           "Deleted from the source code": (20, "17 (85.0%)", "16 (80.0%)", "17 (85.0%)"), "Any category": (230, "166 (72.2%)", "174 (75.7%)", "177 (77.0%)")}
+           "Fully removed": (20, "17 (85.0%)", "16 (80.0%)", "17 (85.0%)"), "Any category": (230, "166 (72.2%)", "174 (75.7%)", "177 (77.0%)")}
 print("== Table 6 'Task Cases of Sample G That Are Completed Correctly without a Repair and after Each Kind of Repair'")
 for name, sel in ROWS:
     g = [r for r in cases if sel(r)]

@@ -33,7 +33,7 @@ The table below shows the edit for each category. A *field that allows tools* is
 | `merged` | Merge | Replace the name and state the parameter value that selects the old function | Replace the name when the project lists every tool that is merged into the new tool. Otherwise remove the name from an allow rule, and keep the name in a tool list | Replace the name |
 | `split`, `regrouped` | Split, Regroup | Keep the name | Keep the name | Keep the name |
 | `default_off` | Deletion, disabled by default | Keep the name | Keep the name | Keep the name |
-| `removed` | Deletion, deleted from the source code | Keep the name | Remove the name | Keep the name |
+| `removed` | Deletion, fully removed | Keep the name | Remove the name | Keep the name |
 
 MapFix reports every stale name that it keeps without a full repair to the user (label `human`).
 

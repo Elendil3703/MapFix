@@ -99,9 +99,18 @@ One row per removed tool (851 rows). Two labelers label the tools of the new rel
 | `n→m` | Regroup | 2 or more | 2 or more |
 | `1→0` | Deletion | 1 | 0 |
 
-### `deleted_tools_in_source.jsonl`
+### `deleted_tools.jsonl`
 
-One row per deleted tool (289 rows, the `1→0` rows above). `in_new_code` is `true` when the source code of the new release still contains the tool, which means the tool is only disabled by default. It is `false` when the tool is deleted from the source code. `code_size` is the size of the source code that is searched, in characters.
+One row per deleted tool (289 rows, the `1→0` rows above).
+
+| Field | Meaning |
+|---|---|
+| `server`, `from`, `to`, `tool` | The update and the deleted tool |
+| `disabled_by_default` | `true` when a configuration option of the new release makes the tool available again. `false` when the tool is fully removed |
+| `option` | The option, or `null` |
+| `evidence` | The place in the code or the documentation of the new release that shows the option, or `null` |
+| `in_new_code` | Whether the code of the new release contains the name of the tool as a quoted string |
+| `code_size` | Size of the code that is searched for the name, in characters |
 
 ### `release_notes.jsonl`
 

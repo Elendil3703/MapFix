@@ -102,7 +102,7 @@ PAPER_T3 = {  # Table 3 as printed in the paper: task cases, completed correctly
     "Regroup": (11, "5 (45.5%)", "3 (27.3%)", "3 (27.3%)"),
     "Deletion": (87, "51 (58.6%)", "27 (31.0%)", "9 (10.3%)"),
     "Deletion / Disabled by default": (67, "34 (50.7%)", "24 (35.8%)", "9 (13.4%)"),
-    "Deletion / Deleted from the source code": (20, "17 (85.0%)", "3 (15.0%)", "0 (0.0%)"),
+    "Deletion / Fully removed": (20, "17 (85.0%)", "3 (15.0%)", "0 (0.0%)"),
     "Any category": (230, "162 (70.4%)", "47 (20.4%)", "21 (9.1%)"),
 }
 ROWS = [("Rename", lambda c: c["drift_category"] == "rename"),
@@ -110,7 +110,7 @@ ROWS = [("Rename", lambda c: c["drift_category"] == "rename"),
         ("Regroup", lambda c: c["drift_category"] == "regroup"),
         ("Deletion", lambda c: c["drift_category"] == "deletion"),
         ("Deletion / Disabled by default", lambda c: c["drift_category"] == "deletion" and c["deleted_tool_status"] == "disabled_by_default"),
-        ("Deletion / Deleted from the source code", lambda c: c["drift_category"] == "deletion" and c["deleted_tool_status"] != "disabled_by_default"),
+        ("Deletion / Fully removed", lambda c: c["drift_category"] == "deletion" and c["deleted_tool_status"] != "disabled_by_default"),
         ("Any category", lambda c: True)]
 other = [c for c in cases.values() if c["drift_category"] not in ("rename", "merge", "regroup", "deletion")]
 assert not other, "unexpected drift category"

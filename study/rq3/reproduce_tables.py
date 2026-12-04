@@ -199,7 +199,7 @@ NAMES = {"correctly_modified": "Correctly Modified", "other_means": "Other Means
 ROWS = [("Rename", lambda t: t["category"] == "Rename"), ("Merge", lambda t: t["category"] == "Merge"),
         ("Regroup", lambda t: t["category"] == "Regroup"), ("Deletion", lambda t: t["category"] == "Deletion"),
         ("  Disabled by default", lambda t: t["deletion_kind"] == "disabled_by_default"),
-        ("  Deleted from the source code", lambda t: t["deletion_kind"] == "deleted_from_source"),
+        ("  Fully removed", lambda t: t["deletion_kind"] == "deleted_from_source"),
         ("Any category", lambda t: True)]
 PAPER_T4 = {  # Table 4 as printed in the paper: stale tools, correctly modified, other means, not correctly modified
     "Rename": ("95", "84 (88.4%)", "2 (2.1%)", "9 (9.5%)"),
@@ -207,7 +207,7 @@ PAPER_T4 = {  # Table 4 as printed in the paper: stale tools, correctly modified
     "Regroup": ("14", "11 (78.6%)", "0 (0.0%)", "3 (21.4%)"),
     "Deletion": ("1,281", "86 (6.7%)", "968 (75.6%)", "227 (17.7%)"),
     "Disabled by default": ("1,197", "25 (2.1%)", "965 (80.6%)", "207 (17.3%)"),
-    "Deleted from the source code": ("84", "61 (72.6%)", "3 (3.6%)", "20 (23.8%)"),
+    "Fully removed": ("84", "61 (72.6%)", "3 (3.6%)", "20 (23.8%)"),
     "Any category": ("1,682", "399 (23.7%)", "974 (57.9%)", "309 (18.4%)"),
 }
 cells = {}

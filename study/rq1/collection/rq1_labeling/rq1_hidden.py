@@ -1,5 +1,6 @@
-"""Paper Section 4.1.2 (deleted tools): is a "deleted" tool gone from the code, or only no longer listed
-by default (disabled by default)? Output published as dataset/deleted_tools_in_source.jsonl.
+"""Deleted tools, first pass: does the code of the new release still contain the name of the deleted tool?
+Output published as the field in_new_code of dataset/deleted_tools.jsonl. deleted_tool_options.py then
+determines which deleted tools an option makes available again (paper Section 4.1.2).
 
 For every tool classed 1→0 (deleted) in rq1_coded.jsonl, download the new version's
 code into WORK_DIR without installing it (npm pack, pip download, or the
