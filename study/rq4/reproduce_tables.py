@@ -146,6 +146,11 @@ report("Sec 8.2 Third, disabled tools that agent repair correctly modifies", pct
 dtools = [r for r in at if r["deletion_kind"] == "disabled_by_default"]
 report("Threats (External), stale tools that are only disabled by default", f"{len(dtools):,}", "1,197")
 report("Threats (External), of these from task-master-ai", f"{sum(r['server'] == 'npm:task-master-ai' for r in dtools):,}", "1,058")
+other_m = [r for r in mt if r["deletion_kind"] != "disabled_by_default"]
+other_a = [r for r in at if r["deletion_kind"] != "disabled_by_default"]
+report("Threats (External), other stale tools", len(other_m), 485)
+report("Threats (External), other stale tools that MapFix correctly modifies", pct(ok(other_m), len(other_m)), "34.2%")
+report("Threats (External), other stale tools that agent repair correctly modifies", pct(ok(other_a), len(other_a)), "77.1%")
 rest = [r for r in cases if r["server"] != "npm:task-master-ai"]
 report("Threats (External), task cases without task-master-ai", len(rest), 189)
 report("Threats (External), completed correctly after MapFix without task-master-ai", pct(done(rest, "mapfix"), len(rest)), "77.8%")
