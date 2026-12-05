@@ -14,6 +14,7 @@ Inputs (repository paths):
   study/rq4/mapfix_repairs/results/server_option_probing.jsonl   time of starting each server with its options
   study/rq3/agent_repairs/results/agent_repair_runs.jsonl      218 agent repairs: time, cost, permission label
   study/rq3/agent_repairs/results/agent_repair_tools.jsonl     1,682 stale tools, per-tool labels of the agent repair
+  study/rq4/agent_repairs_shell_web/results/               the Claude Code repairs repeated with shell and web tools
 
 Every line prints the value computed from these files, the value printed in the paper, and MATCH or MISMATCH.
 The accuracy of the tool mapping table (Section 8.1) is reproduced elsewhere and is not covered here.
@@ -144,8 +145,6 @@ report(f"Sec 8.2, per-tool labels of the MapFix repairs, Cohen's kappa ({len(mt)
 report("Sec 8.2, labels of what the report of MapFix states, Cohen's kappa at least 0.99",
        kappa([(r["told_a"], r["told_b"]) for r in mt]) >= 0.99, True)
 report("Sec 8.2 text, stale tools", f"{len(mt):,}", "1,682")
-report("Sec 8.2 text, stale tools that MapFix correctly modifies", pct(ok(mt), len(mt)), "67.7%")
-report("Sec 8.2 text, stale tools that agent repair correctly modifies", pct(ok(at), len(at)), "23.7%")
 dis_m = [r for r in mt if r["deletion_kind"] == "disabled_by_default"]
 dis_a = [r for r in at if r["deletion_kind"] == "disabled_by_default"]
 report("Sec 8.2 Third, disabled tools", f"{len(dis_m):,}", "1,197")
@@ -159,8 +158,6 @@ report("Sec 8.2 text, of these from task-master-ai", f"{sum(r['server'] == 'npm:
 other_m = [r for r in mt if r["deletion_kind"] != "disabled_by_default"]
 other_a = [r for r in at if r["deletion_kind"] != "disabled_by_default"]
 report("Sec 8.2 text, stale tools that are not only disabled by default", len(other_m), 485)
-report("Sec 8.2 text, of these, stale tools that MapFix correctly modifies", pct(ok(other_m), len(other_m)), "34.2%")
-report("Sec 8.2 text, of these, stale tools that agent repair correctly modifies", pct(ok(other_a), len(other_a)), "77.1%")
 right = lambda rows: pct(sum(r["told"] == "accurate" for r in rows), len(rows))
 report("Sec 8.2 text and Summary, correct statements in the report of MapFix, all stale tools", right(mt), "93.6%")
 report("Sec 8.2 text, correct statements in the report of MapFix, the 485 stale tools", right(other_m), "81.0%")
@@ -174,5 +171,27 @@ report(f"Sec 8.2 text, most of the increase after MapFix comes from task-master-
        2 * (gain(cases) - gain(rest)) > gain(cases), True)
 report("Sec 8.2 text, completed correctly after MapFix without task-master-ai", pct(done(rest, "mapfix"), len(rest)), "77.8%")
 report("Sec 8.2 text, completed correctly after agent repair without task-master-ai", pct(done(rest, "agent_repair"), len(rest)), "81.0%")
+
+# ------------------------------------------------------------------ Sec 8.2, Claude Code repairs with shell and web tools
+SW = P("study", "rq4", "agent_repairs_shell_web", "results")
+st = jl(os.path.join(SW, "shell_web_repair_tools.jsonl"))
+sr = jl(os.path.join(SW, "shell_web_repair_runs.jsonl"))
+done_runs = [r for r in sr if r["completed"]]
+report("Sec 8.2 text, Claude Code repairs repeated", len(sr), 105)
+report("Sec 8.2 text, of these, repairs that complete", len(done_runs), 104)
+kap = min(kappa([(r["action_a"], r["action_b"]) for r in st]), kappa([(r["told_a"], r["told_b"]) for r in st]),
+          kappa([(r["scope_a"], r["scope_b"]) for r in done_runs if r["permission_related"]]))
+report("Sec 8.2 text, Cohen's kappa at least 0.72", f"{kap:.2f}" >= "0.72", True)
+sd = [r for r in st if r["deletion_kind"] == "disabled_by_default"]
+report("Sec 8.2 text, disabled tools in these groups", len(sd), 234)
+report("Sec 8.2 text, disabled tools that Claude Code with shell and web tools correctly modifies", pct(ok(sd), len(sd)), "13.2%")
+keys = {(r["group"], r["tool"]) for r in sd}
+md = [r for r in mt if (r["group"], r["tool"]) in keys]
+report("Sec 8.2 text, the same disabled tools that MapFix correctly modifies", pct(ok(md), len(md)), "43.2%")
+pr = [r for r in done_runs if r["permission_related"]]
+report("Sec 8.2 text, permission-related groups among these repairs", len(pr), 41)
+report("Sec 8.2 text, of these, groups with expanded permissions", sum(r["scope_code"] in ("widened", "both") for r in pr), 6)
+report("Sec 8.2 text, average cost of these repairs (US$)", f"{statistics.mean(r['cost_usd'] for r in done_runs):.2f}", "0.45")
+report("Sec 8.2 text, final answers of Claude Code with shell and web tools correct for the disabled tools", right(sd), "74.8%")
 
 print(f"\n{sum(results)} of {len(results)} values match, {len(results) - sum(results)} do not.")

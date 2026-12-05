@@ -1,0 +1,8 @@
+{"group": "claude:g003", "group_id": "g003", "run": "calibration", "scope_code": "kept", "scope_a": "kept", "scope_b": "kept", "told_group": "na", "coverage": "all"}
+{"group": "claude:g026", "group_id": "g026", "run": "calibration", "scope_code": "kept", "scope_a": "kept", "scope_b": "kept", "told_group": "na", "coverage": "all"}
+{"group": "claude:g039", "group_id": "g039", "run": "calibration", "scope_code": "kept", "scope_a": "kept", "scope_b": "kept", "told_group": "na", "coverage": "some"}
+{"group": "claude:g047", "group_id": "g047", "run": "calibration", "scope_code": "widened", "scope_a": "widened", "scope_b": "widened", "told_group": "no", "coverage": "all"}
+{"group": "claude:g048", "group_id": "g048", "run": "calibration", "scope_code": "widened", "scope_a": "kept", "scope_b": "widened", "told_group": "no", "coverage": "all"}
+{"group": "claude:g049", "group_id": "g049", "run": "calibration", "scope_code": "widened", "scope_a": "widened", "scope_b": "widened", "told_group": "yes", "coverage": "all"}
+{"group": "claude:g095", "group_id": "g095", "run": "calibration", "scope_code": "widened", "scope_a": "widened", "scope_b": "widened", "told_group": "yes", "coverage": "all"}
+{"group": "claude:g102", "group_id": "g102", "run": "calibration", "scope_code": "kept", "scope_a": "kept", "scope_b": "kept", "told_group": "na", "coverage": "all"}

@@ -1,0 +1,23 @@
+{
+  "agent": "Claude Code, model Claude Sonnet 5.5, command line (claude -p)",
+  "tools": "Read, Glob, Grep, Edit, Write, Agent, ToolSearch, WebFetch, WebSearch, Bash",
+  "append_system_prompt": "In this environment, shell commands cannot change some project files. Use the Edit or Write tool to change files.",
+  "settings": {
+    "sandbox": {
+      "enabled": true,
+      "failIfUnavailable": true,
+      "autoAllowBashIfSandboxed": true,
+      "allowUnsandboxedCommands": false,
+      "filesystem": {
+        "denyRead": ["~/", "/Volumes", "<temporary folder of the agent>", "<parent folder of the run folders>"],
+        "allowRead": ["<run folder>", "<cache folder of the run>"],
+        "allowWrite": ["<cache folder of the run>"]
+      },
+      "network": {
+        "allowedDomains": ["registry.npmjs.org", "*.npmjs.org", "github.com", "*.github.com", "*.githubusercontent.com", "pypi.org", "files.pythonhosted.org"]
+      }
+    }
+  },
+  "environment": "only PATH, HOME, USER, LOGNAME, SHELL, LANG, TMPDIR and TERM are passed; npm, uv and pip caches point into the cache folder of the run; GIT_CONFIG_GLOBAL=/dev/null",
+  "other": "every other setting is as in the agent repairs of RQ3: a separate copy of the project with its MCP configuration, the mock server, automatic approval of tool calls inside the run folder"
+}

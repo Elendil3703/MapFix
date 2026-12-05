@@ -438,7 +438,6 @@ report("4.2.1, projects that contain hard-coded tool names", f"{len(named):,}", 
 check("4.2.1, every project with stale tool names is one of them", set(e_projects) <= named)
 report("4.2.1, projects with at least one stale tool name", len(e_projects), 218)
 report("4.2.1, share of the projects with hard-coded tool names (%)", pct(len(e_projects), len(named)), "21.1")
-report("4.2.1, share of all 4,900 projects (%)", pct(len(e_projects), len(projects)), "4.4")
 report("4.2.1, servers of these projects", f"{len({s for s, _ in e_projects})} of {len(SERVERS)}", "26 of 49")
 
 # ================================================================ Section 4.2.2

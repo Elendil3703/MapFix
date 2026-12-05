@@ -51,6 +51,19 @@ The runs without a repair are the runs of RQ2 with the newest release. They are 
 
 The task texts are in [`study/rq2/tasks/task_cases.jsonl`](../rq2/tasks/task_cases.jsonl).
 
+## Claude Code repairs with shell and web tools (`agent_repairs_shell_web/`)
+
+Section 8.2 also repeats the 105 Claude Code repairs of sample F with the shell and web tools of the agent. The other runs disable these tools.
+
+| Path | Content |
+|---|---|
+| `results/shell_web_repair_tools.jsonl` | One record per stale tool of the 104 repairs that complete (499 rows), with the same fields and labels as `agent_repair_tools.jsonl` of RQ3 |
+| `results/shell_web_repair_runs.jsonl` | One record per repair group: time, cost and the permission label. Group g008 did not complete, because the model provider stopped the run twice |
+| `results/calibration_tools.jsonl`, `results/calibration_permissions.jsonl` | 20 repairs and 8 permission-related groups of RQ3, mixed into the same labeling. The labelers were not told which setting a repair comes from |
+| `prompts/` | The repair prompt, which is the same as in RQ3, and the settings of the runs |
+
+The labels follow the codebooks in [`study/rq3/agent_repairs/codebooks/`](../rq3/agent_repairs/codebooks/).
+
 ## Notes
 
 - The value `without_config` of a run in this folder is the same as `original` in `study/rq3/`. See the `run` field in [`study/rq3/README.md`](../rq3/README.md).
