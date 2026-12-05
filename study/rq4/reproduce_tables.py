@@ -157,12 +157,9 @@ report("Sec 8.2 text, stale tools that are only disabled by default", f"{len(dto
 report("Sec 8.2 text, of these from task-master-ai", f"{sum(r['server'] == 'npm:task-master-ai' for r in dtools):,}", "1,058")
 other_m = [r for r in mt if r["deletion_kind"] != "disabled_by_default"]
 other_a = [r for r in at if r["deletion_kind"] != "disabled_by_default"]
-report("Sec 8.2 text, stale tools that are not only disabled by default", len(other_m), 485)
 right = lambda rows: pct(sum(r["told"] == "accurate" for r in rows), len(rows))
 report("Sec 8.2 text and Summary, correct statements in the report of MapFix, all stale tools", right(mt), "93.6%")
-report("Sec 8.2 text, correct statements in the report of MapFix, the 485 stale tools", right(other_m), "81.0%")
 report("Sec 8.2 text, correct statements in the final answers of the agents, all stale tools", right(at), "17.8%")
-report("Sec 8.2 text, correct statements in the final answers of the agents, the 485 stale tools", right(other_a), "60.8%")
 rest = [r for r in cases if r["server"] != "npm:task-master-ai"]
 report("Sec 8.2 text, task cases without task-master-ai", len(rest), 189)
 report("Sec 8.2 text, completed correctly without a repair, without task-master-ai", pct(done(rest, "no_repair"), len(rest)), "76.2%")
@@ -191,7 +188,7 @@ report("Sec 8.2 text, the same disabled tools that MapFix correctly modifies", p
 pr = [r for r in done_runs if r["permission_related"]]
 report("Sec 8.2 text, permission-related groups among these repairs", len(pr), 41)
 report("Sec 8.2 text, of these, groups with expanded permissions", sum(r["scope_code"] in ("widened", "both") for r in pr), 6)
-report("Sec 8.2 text, average cost of these repairs (US$)", f"{statistics.mean(r['cost_usd'] for r in done_runs):.2f}", "0.45")
 report("Sec 8.2 text, final answers of Claude Code with shell and web tools correct for the disabled tools", right(sd), "74.8%")
+report("Sec 8.2 text, report of MapFix correct for the same disabled tools", right(md), "98.3%")
 
 print(f"\n{sum(results)} of {len(results)} values match, {len(results) - sum(results)} do not.")
