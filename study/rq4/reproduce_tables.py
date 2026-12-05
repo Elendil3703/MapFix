@@ -130,7 +130,7 @@ print(f"info     | the same timing repeated by regenerate_repairs.py: mean {rg['
 probe = [r["seconds"] for r in jl(os.path.join(RQ4, "mapfix_repairs", "results", "server_option_probing.jsonl")) if r["run"] == "held_out_run"]
 med = statistics.median(probe) / 60
 report(f"Sec 8.2 First, median time of starting a server with each of its options (held-out run, {len(probe)} servers: "
-       f"{statistics.median(probe):.0f} s = {med:.1f} min), rounded to whole minutes", f"about {round(med)} minutes", "about 4 minutes")
+       f"{statistics.median(probe):.0f} s)", f"{med:.1f} minutes", "4.2 minutes")
 report("Sec 8.2 Third, repair groups in which MapFix adds a server option to the MCP configuration file",
        sum(g["wrote_server_option"] for g in mf.values()), 67)
 report("Sec 8.2 Third, agent repairs that add a server option", sum(str(g["wrote_server_option"]) == "True" for g in ag.values()), 0)
@@ -154,7 +154,7 @@ report("Sec 8.2 Third, disabled tools that agent repair correctly modifies", pct
 # ------------------------------------------------------------------ Sec 8.2, remaining numbers
 dtools = [r for r in at if r["deletion_kind"] == "disabled_by_default"]
 report("Sec 8.2 text, stale tools that are only disabled by default", f"{len(dtools):,}", "1,197")
-report("Threats (External), of these from task-master-ai", f"{sum(r['server'] == 'npm:task-master-ai' for r in dtools):,}", "1,058")
+report("Threats (External), stale tools of task-master-ai that are disabled by default, of all stale tools", f"{sum(r['server'] == 'npm:task-master-ai' for r in dtools):,} of {len(at):,}", "1,058 of 1,682")
 other_m = [r for r in mt if r["deletion_kind"] != "disabled_by_default"]
 other_a = [r for r in at if r["deletion_kind"] != "disabled_by_default"]
 right = lambda rows: pct(sum(r["told"] == "accurate" for r in rows), len(rows))
@@ -183,8 +183,13 @@ md = [r for r in mt if (r["group"], r["tool"]) in keys]
 report("Sec 8.2 text, the same disabled tools that MapFix correctly modifies", pct(ok(md), len(md)), "43.2%")
 pr = [r for r in done_runs if r["permission_related"]]
 report("Sec 8.2 text, permission-related groups among these repairs", len(pr), 41)
-report("Sec 8.2 text, of these, groups with expanded permissions", sum(r["scope_code"] in ("widened", "both") for r in pr), 6)
+report("Sec 8.2 shell and web, of these, groups with expanded permissions", sum(r["scope_code"] in ("widened", "both") for r in pr), 6)
 report("Sec 8.2 text, final answers of Claude Code with shell and web tools correct for the disabled tools", right(sd), "74.8%")
 report("Sec 8.2 text, report of MapFix correct for the same disabled tools", right(md), "98.3%")
+
+# ------------------------------------------------------------------ Sec 8.2 Second, reverted edits
+regen = [json.loads(l) for l in open(P("study", "rq4", "mapfix_repairs", "results", "regenerated_reports.jsonl"))]
+report("Sec 8.2 Second, repairs by MapFix in which the permission check reverts an edit",
+       sum(1 for r in regen if r.get("used_in_paper") and r["report"]["rolled_back"]), 0)
 
 print(f"\n{sum(results)} of {len(results)} values match, {len(results) - sum(results)} do not.")
