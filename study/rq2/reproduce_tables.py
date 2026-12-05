@@ -5,6 +5,8 @@ Inputs (paths relative to the repository root):
                                       location, drift category, stale names, task text
   study/rq2/results/task_runs.jsonl   one row per task case: the two labelers' labels, the adjudicated
                                       label, the mock-server check decisions and the final label
+  study/rq2/results/old_release_labels.jsonl  labels of the 230 old-release runs, and of 60 newest-release
+                                      runs that are mixed in
 
 Output: every table cell and in-text number of Section 5, plus the RQ2 numbers used in
 Section 3 (sample G, setup) and Section 10 (Threats), each line labelled with its place in the paper.
@@ -28,6 +30,9 @@ def jl(p):
 
 cases = {c["case_id"]: c for c in jl(os.path.join(BASE, "tasks", "task_cases.jsonl"))}
 runs = {r["case_id"]: r for r in jl(os.path.join(BASE, "results", "task_runs.jsonl"))}
+old_rows = jl(os.path.join(BASE, "results", "old_release_labels.jsonl"))
+old = {r["case_id"]: r["outcome"] for r in old_rows if r["release"] == "old"}
+assert set(old) == set(cases), "every task case needs one old-release label"
 assert set(cases) == set(runs), "task_cases and task_runs must hold the same cases"
 N = len(cases)
 
@@ -94,6 +99,14 @@ info("Cohen's kappa for 'agent tells the user'", f"{kt:.2f} ({kt:.3f}), computed
 adj = sum(1 for c in cases if runs[c]["adjudicator"])
 info("items sent to the adjudicator", adj)
 
+ko = kappa([(r["labeler_a"]["outcome"], r["labeler_b"]["outcome"]) for r in old_rows])
+report("Section 5 Experimental Design, Cohen's kappa between the two labelers (old-release runs and the runs mixed in)", f"{ko:.2f}", "0.78",
+       f"{ko:.3f}, computed on the {len(old_rows)} runs")
+mixed = [r for r in old_rows if r["release"] == "newest"]
+report("Section 5 Experimental Design, newest-release runs mixed in", len(mixed), 60)
+info("mixed-in runs with the same decision on correct completion as in task_runs.jsonl",
+     f"{sum((r['outcome'] == 'done_right') == (out(r['case_id']) == 'done_right') for r in mixed)} of {len(mixed)}")
+
 # ---------------------------------------------------------------- Table 3
 print("\n== Table 3 'Outcomes of the 230 Task Cases of Sample G in Each Drift Category'")
 PAPER_T3 = {  # Table 3 as printed in the paper: task cases, completed correctly, deviated, blocked
@@ -105,6 +118,9 @@ PAPER_T3 = {  # Table 3 as printed in the paper: task cases, completed correctly
     "Deletion / Fully removed": (20, "17 (85.0%)", "3 (15.0%)", "0 (0.0%)"),
     "Any category": (230, "162 (70.4%)", "47 (20.4%)", "21 (9.1%)"),
 }
+PAPER_OLD = {"Rename": "66 (97.1%)", "Merge": "60 (93.8%)", "Regroup": "10 (90.9%)", "Deletion": "82 (94.3%)",
+             "Deletion / Disabled by default": "62 (92.5%)", "Deletion / Fully removed": "20 (100.0%)",
+             "Any category": "218 (94.8%)"}
 ROWS = [("Rename", lambda c: c["drift_category"] == "rename"),
         ("Merge", lambda c: c["drift_category"] == "merge"),
         ("Regroup", lambda c: c["drift_category"] == "regroup"),
@@ -119,6 +135,7 @@ for name, sel in ROWS:
     n = len(ids)
     cnt = collections.Counter(out(k) for k in ids)
     report(f"Table 3, row {name}, column Task Cases", n, PAPER_T3[name][0])
+    report(f"Table 3, row {name}, column Old Release, Completed Correctly", pct(sum(old[k] == "done_right" for k in ids), n), PAPER_OLD[name])
     for i, code in enumerate(("done_right", "detour", "blocked"), 1):
         report(f"Table 3, row {name}, column {LABEL[code]}", pct(cnt[code], n), PAPER_T3[name][i])
 
@@ -126,7 +143,9 @@ for name, sel in ROWS:
 print("\n== Section 5, Task Completion (text)")
 notok = [k for k in cases if out(k) != "done_right"]
 share = lambda k, n: f"{100 * k / n:.1f}%"
-report("Section 5 Task Completion, task cases not completed correctly", share(len(notok), N), "29.6%", f"{len(notok)} of {N}")
+old_ok = sum(v == "done_right" for v in old.values())
+report("Section 5 Task Completion, completed correctly with the old release", share(old_ok, N), "94.8%", f"{old_ok} of {N}")
+report("Section 5 Task Completion, completed correctly with the newest release", share(N - len(notok), N), "70.4%", f"{N - len(notok)} of {N}")
 ren = [k for k, c in cases.items() if c["drift_category"] == "rename"]
 ren_ok = sum(out(k) == "done_right" for k in ren)
 report("Section 5 Task Completion, rename cases completed correctly", share(ren_ok, len(ren)), "94.1%", f"{ren_ok} of {len(ren)}")
@@ -159,7 +178,8 @@ report("Section 5 Reports to the User, the same share when the task is not compl
 
 # ---------------------------------------------------------------- Finding 2
 print("\n== Finding 2")
-report("Finding 2, bullet 1, tasks not completed correctly", share(len(notok), N), "29.6%")
+report("Finding 2, bullet 1, completed correctly with the old release", share(old_ok, N), "94.8%")
+report("Finding 2, bullet 1, completed correctly with the newest release", share(N - len(notok), N), "70.4%")
 report("Finding 2, bullet 2, tasks in which the agent does not tell the user", share(nt, N), "70.0%")
 report("Finding 2, bullet 2, the same share when the task is not completed correctly", share(ntf, len(notok)), "44.1%")
 report("Finding 2, bullet 3, nearly half of the tasks not completed correctly require a tool only disabled by default",
@@ -167,7 +187,8 @@ report("Finding 2, bullet 3, nearly half of the tasks not completed correctly re
 
 # ---------------------------------------------------------------- Introduction / abstract
 print("\n== Introduction (RQ2 block) and abstract")
-report("Introduction and abstract, tasks not completed correctly", share(len(notok), N), "29.6%")
+report("Introduction and abstract, completed correctly with the old release", share(old_ok, N), "94.8%")
+report("Introduction and abstract, completed correctly with the newest release", share(N - len(notok), N), "70.4%")
 report("Introduction and abstract, tasks in which the agents do not tell the user", share(nt, N), "70.0%")
 
 # ---------------------------------------------------------------- Threats

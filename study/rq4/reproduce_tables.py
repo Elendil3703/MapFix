@@ -152,10 +152,10 @@ report("Sec 8.2 Third, disabled tools", f"{len(dis_m):,}", "1,197")
 report("Sec 8.2 Third, disabled tools that MapFix correctly modifies", pct(ok(dis_m), len(dis_m)), "81.2%")
 report("Sec 8.2 Third, disabled tools that agent repair correctly modifies", pct(ok(dis_a), len(dis_a)), "2.1%")
 
-# ------------------------------------------------------------------ Threats to Validity
+# ------------------------------------------------------------------ Sec 8.2, remaining numbers
 dtools = [r for r in at if r["deletion_kind"] == "disabled_by_default"]
-report("Threats (External), stale tools that are only disabled by default", f"{len(dtools):,}", "1,197")
-report("Threats (External), of these from task-master-ai", f"{sum(r['server'] == 'npm:task-master-ai' for r in dtools):,}", "1,058")
+report("Sec 8.2 text, stale tools that are only disabled by default", f"{len(dtools):,}", "1,197")
+report("Sec 8.2 text, of these from task-master-ai", f"{sum(r['server'] == 'npm:task-master-ai' for r in dtools):,}", "1,058")
 other_m = [r for r in mt if r["deletion_kind"] != "disabled_by_default"]
 other_a = [r for r in at if r["deletion_kind"] != "disabled_by_default"]
 report("Sec 8.2 text, stale tools that are not only disabled by default", len(other_m), 485)
@@ -167,12 +167,12 @@ report("Sec 8.2 text, correct statements in the report of MapFix, the 485 stale 
 report("Sec 8.2 text, correct statements in the final answers of the agents, all stale tools", right(at), "17.8%")
 report("Sec 8.2 text, correct statements in the final answers of the agents, the 485 stale tools", right(other_a), "60.8%")
 rest = [r for r in cases if r["server"] != "npm:task-master-ai"]
-report("Threats (External), task cases without task-master-ai", len(rest), 189)
-report("Threats (External), completed correctly without a repair, without task-master-ai", pct(done(rest, "no_repair"), len(rest)), "76.2%")
+report("Sec 8.2 text, task cases without task-master-ai", len(rest), 189)
+report("Sec 8.2 text, completed correctly without a repair, without task-master-ai", pct(done(rest, "no_repair"), len(rest)), "76.2%")
 gain = lambda rows: done(rows, "mapfix") - done(rows, "no_repair")
-report(f"Threats (External), most of the increase after MapFix comes from task-master-ai ({gain(cases) - gain(rest)} of {gain(cases)} task cases)",
+report(f"Sec 8.2 text, most of the increase after MapFix comes from task-master-ai ({gain(cases) - gain(rest)} of {gain(cases)} task cases)",
        2 * (gain(cases) - gain(rest)) > gain(cases), True)
-report("Threats (External), completed correctly after MapFix without task-master-ai", pct(done(rest, "mapfix"), len(rest)), "77.8%")
-report("Threats (External), completed correctly after agent repair without task-master-ai", pct(done(rest, "agent_repair"), len(rest)), "81.0%")
+report("Sec 8.2 text, completed correctly after MapFix without task-master-ai", pct(done(rest, "mapfix"), len(rest)), "77.8%")
+report("Sec 8.2 text, completed correctly after agent repair without task-master-ai", pct(done(rest, "agent_repair"), len(rest)), "81.0%")
 
 print(f"\n{sum(results)} of {len(results)} values match, {len(results) - sum(results)} do not.")

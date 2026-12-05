@@ -24,5 +24,6 @@
     {"step": 11, "codebook": null, "scope": "all task cases", "labelers": "none (script: enabled_check.py of the dataset stage, applied by sample_exclusions.py)",
      "effect": "task cases whose stale name the project's own configuration still loads are excluded (reason \"project's own configuration still loads the tool (not stale)\"); 230 task cases remain"}
   ],
+  "old_release_runs": "The runs with the old release are labeled once, with old_release_codebook.md, by two LLM labelers and a blind adjudicator. 60 newest-release runs are mixed in, and the items do not state the release. The labels are in study/rq2/results/old_release_labels.jsonl and do not change the labels of the steps above.",
   "final_label": "final.outcome = mock_server_decision.outcome if present, else manual_override.outcome if present, else review_label.outcome; final.told_user = review_label.told_user"
 }
