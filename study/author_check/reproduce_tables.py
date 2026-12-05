@@ -1,4 +1,4 @@
-"""Reproduce the agreement between one author and the LLM labels (Section 10, Construct Validity).
+"""Reproduce the agreement between one author and the LLM labels (Section 3.3).
 
 Run from the repository root:  python3 study/author_check/reproduce_tables.py
 Python 3.11 or newer, standard library only.
@@ -25,7 +25,7 @@ def kappa(pairs):
     return 1.0 if pe == 1 else (po - pe) / (1 - pe)
 
 
-report("Threats (Construct), items that one author labels", len(rows), 240)
+report("Sec 3.3, items that one author labels", len(rows), 240)
 pairs = collections.defaultdict(list)
 for r in rows:
     for field, v in r["labels"].items():
@@ -36,6 +36,11 @@ for (label_set, field), p in pairs.items():
     lowest = min(lowest, k)
     agree = sum(a == b for a, b in p)
     print(f"info     | {label_set}, {field}: {agree} of {len(p)} labels agree ({100 * agree / len(p):.1f}%), Cohen's kappa {k:.2f}")
-report(f"Threats (Construct), Cohen's kappa between the author and the LLM labels is at least 0.57 (lowest: {lowest:.3f})", lowest >= 0.57, True)
+ks = [kappa(p) for p in pairs.values()]
+agree_all = sum(a == b for p in pairs.values() for a, b in p)
+n_all = sum(len(p) for p in pairs.values())
+report("Sec 3.3, labels of the sampled items", n_all, 420)
+report("Sec 3.3, labels on which the author agrees with the LLM labels (%)", f"{100 * agree_all / n_all:.1f}", "86.7")
+report(f"Sec 3.3, mean Cohen's kappa over the {len(ks)} labels (lowest {lowest:.2f})", f"{sum(ks) / len(ks):.2f}", "0.80")
 
 print(f"\n{sum(results)} of {len(results)} values match, {len(results) - sum(results)} do not.")

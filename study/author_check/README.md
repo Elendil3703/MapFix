@@ -1,6 +1,6 @@
 # Label check by one author
 
-This folder covers the check in the Threats to Validity (Section 10, Construct Validity). One author labels a sample of 240 items without seeing the LLM labels.
+This folder covers the check of the LLM labels in Section 3.3. One author labels a sample of 240 items without seeing the LLM labels.
 
 ## Reproduce the number
 
